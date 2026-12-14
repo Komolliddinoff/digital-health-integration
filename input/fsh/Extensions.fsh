@@ -1,3 +1,24 @@
+Extension: FundingSourceExtension
+Id: funding-source
+Title: "Funding Source Extension"
+Description: "Funding source for the inventory item lot."
+Context: InventoryItem.extension, SupplyRequest.extension
+* ^status = #draft
+* ^experimental = true
+* value[x] only CodeableConcept
+* valueCodeableConcept from FinancingSourceVS (required)
+
+
+Extension: SupplyDeliveryReturnReason
+Id: return-reason
+Title: "Supply Delivery Return Reason"
+Description: "Return reason as free text for supplied item line in return transactions."
+Context: SupplyDelivery.suppliedItem
+* ^status = #draft
+* ^experimental = true
+* value[x] only string
+* value[x] 0..1 MS
+
 Extension: AdmissionOrigin
 Id: admission-origin
 Title: "Admission Origin"
