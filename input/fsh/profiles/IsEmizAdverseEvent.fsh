@@ -1,0 +1,87 @@
+Profile: IsEmizAdverseEvent
+Parent: UZCoreAdverseEvent
+Id: is-emiz-adverse-event
+Title: "IS EMIZ AdverseEvent"
+Description: "UZ Core AdverseEvent profile for exposure or disease-source information confirmed by the IS EMIZ public health notification system."
+* ^status = #active
+* ^experimental = true
+* ^publisher = "Uzinfocom"
+* obeys is-emiz-ae-subject-1
+
+* identifier 1..* MS
+* identifier ^slicing.discriminator.type = #value
+* identifier ^slicing.discriminator.path = "system"
+* identifier ^slicing.rules = #open
+* identifier ^slicing.description = "Identifiers for source system records"
+* identifier ^slicing.ordered = false
+* identifier contains isEmiz 1..1 MS
+* identifier[isEmiz].system 1..1
+* identifier[isEmiz].system = $is-emiz
+* identifier[isEmiz].use 1..1
+* identifier[isEmiz].use = #official
+* identifier[isEmiz].value 1..1
+
+* status 1..1 MS
+* status = $event-status#completed
+* actuality 1..1 MS
+* actuality = $adverse-event-actuality#actual
+
+* subject 1..1 MS
+* subject only Reference(UZCorePatient)
+* subject.reference 0..1 MS
+* subject.identifier 0..1 MS
+* subject.identifier.system 1..1 MS
+* subject.identifier.system = $is-emiz
+* subject.identifier.value 1..1 MS
+
+* occurrence[x] 0..1 MS
+* occurrence[x] only dateTime
+* recordedDate 1..1 MS
+* resultingEffect 1..* MS
+* resultingEffect only Reference(UZCoreCondition)
+* note 0..* MS
+
+Invariant: is-emiz-ae-subject-1
+Description: "Subject must use a Patient reference or an IS EMIZ TEMP-{id} logical identifier"
+Severity: #error
+Expression: "subject.reference.exists() xor (subject.identifier.exists() and subject.identifier.system = 'https://terminology.dhp.uz/fhir/core/NamingSystem/is-emiz' and subject.identifier.value.startsWith('TEMP-'))"
+
+
+
+Instance: example-is-emiz-058-adverse-event
+InstanceOf: IsEmizAdverseEvent
+Title: "Example IS EMIZ 058 AdverseEvent"
+Description: "Disease exposure associated with confirmed rotavirus enteritis reported by IS EMIZ notification 058-273."
+Usage: #example
+
+* language = #uz
+* identifier[isEmiz].system = $is-emiz
+* identifier[isEmiz].use = #official
+* identifier[isEmiz].value = "058-273"
+* status = $event-status#completed
+* actuality = $adverse-event-actuality#actual
+* subject = Reference(Patient/example-salim)
+* resultingEffect = Reference(Condition/example-is-emiz-058-condition)
+* recordedDate = "2026-12-03T17:05:12+05:00"
+* note[0].text = "Bog‘cha oshxonasidagi sut mahsuloti"
+
+
+
+Instance: example-is-emiz-058-1-adverse-event
+InstanceOf: IsEmizAdverseEvent
+Title: "Example IS EMIZ 058-1 AdverseEvent"
+Description: "Animal contact reported by IS EMIZ notification 058-1-3."
+Usage: #example
+
+* language = #uz
+* identifier[isEmiz].system = $is-emiz
+* identifier[isEmiz].use = #official
+* identifier[isEmiz].value = "058-1-3"
+* status = $event-status#completed
+* actuality = $adverse-event-actuality#actual
+* subject = Reference(Patient/example-salim)
+* occurrenceDateTime = "2026-11-20T09:40:00+05:00"
+* resultingEffect = Reference(Condition/example-is-emiz-058-1-condition)
+* recordedDate = "2026-11-21T16:20:05+05:00"
+* note[0].text = "Hayvon turi: Kemiruvchilar"
+* note[1].text = "Hodisa joyi: Toshkent shahri, Chilonzor tumani, Bunyodkor ko‘chasi"

@@ -6,6 +6,8 @@
 
 [DMED InventoryItem](StructureDefinition-dmed-inventory-item.html), [InventoryReport](StructureDefinition-dmed-inventory-report.html), [SupplyRequest](StructureDefinition-dmed-supply-request.html) and [SupplyDelivery](StructureDefinition-dmed-supply-delivery.html) carry DMED Sklad warehouse data: stock lots with their warehouse and funding source, stock snapshots after each operation, department requisition lines and transfers or returns between warehouses. Stocked items reference Pharmacommittee registry medications already in DHP. Quantities use the DMED [package units](ValueSet-unit-of-package-vs.html). Each inventory report is identified by its DMED transaction in the new [inventory report number](NamingSystem-uzb-inventory-report-number.html) naming system.
 
+[IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) and [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverse-event.html) model confirmed 058 and 058-1 public health notifications: the confirmed ICD-10 diagnosis, patient or temporary foreign-patient reference, animal exposure details, disease-source notes and the IS EMIZ notification identifier from the new [IS EMIZ notification](NamingSystem-is-emiz-notification.html) naming system.
+
 <!-- CORE-RELEASE #200 -->
 
 DMED source code systems and [ConceptMaps](form-066-mapping.html) for Form 066 map medical care form, delay to admission, bed type, health state at discharge, payment type, social status, benefit category and tuberculosis drug resistance to the codes the document sends. Treatment result and diagnosis type reuse the Form 003 and Form 027 maps. DMED `insurance_17_decree` maps to the single general PF-17 coverage code `covtp-0001-00015`; no specific fund is inferred.

@@ -209,6 +209,25 @@ Usage: #definition
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sickleave"
 * uniqueId[=].preferred = true
 
+Instance: is-emiz-notification
+InstanceOf: NamingSystem
+Description: "ИС ЭМИЗ notification identifiers for public health Forms 058 and 058-1"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/core/NamingSystem/is-emiz"
+* name = "IsEmizNotificationSystem"
+* status = #active
+* kind = #identifier
+* publisher = "Uzinfocom"
+* responsible = "ИС ЭМИЗ"
+* date = "2026-12-16"
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used to identify 058 and 058-1 public health notifications in Condition and AdverseEvent resources. The value is 058-{id} or 058-1-{id}; TEMP-{id} identifies a foreign patient by a temporary logical reference."
+* description = "Business identifier system for 058 and 058-1 notifications created or processed by ИС ЭМИЗ"
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://terminology.dhp.uz/fhir/core/NamingSystem/is-emiz"
+* uniqueId[=].preferred = true
+* uniqueId[=].comment = "Canonical URI for ИС ЭМИЗ notification identifiers"
+
 Instance: narko-identifier
 InstanceOf: NamingSystem
 Description: "Identifier system for NARKO registration numbers in Uzbekistan"

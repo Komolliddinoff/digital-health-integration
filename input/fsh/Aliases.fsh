@@ -171,6 +171,10 @@ Alias: $mimetypes = http://hl7.org/fhir/ValueSet/mimetypes
 Alias: $drs-vs = http://hl7.org/fhir/ValueSet/document-reference-status
 Alias: $position-and-profession-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/position-and-profession-cs
 Alias: $diagnostic-report-status-vs = https://terminology.dhp.uz/fhir/core/ValueSet/diagnostic-report-status-vs
+Alias: $is-emiz = https://terminology.dhp.uz/fhir/core/NamingSystem/is-emiz
+Alias: $condition-code-vs = https://terminology.dhp.uz/fhir/core/ValueSet/condition-code-vs
+Alias: $event-status = http://hl7.org/fhir/event-status
+Alias: $adverse-event-actuality = http://hl7.org/fhir/adverse-event-actuality
 
 Alias: $specimen-role = http://hl7.org/fhir/specimen-role
 
