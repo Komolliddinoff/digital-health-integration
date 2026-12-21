@@ -1,6 +1,6 @@
 Profile: IsEmizAdverseEvent
 Parent: UZCoreAdverseEvent
-Id: is-emiz-adverse-event
+Id: is-emiz-adverseevent
 Title: "IS EMIZ AdverseEvent"
 Description: "UZ Core AdverseEvent profile for exposure or disease-source information confirmed by the IS EMIZ public health notification system."
 * ^status = #active
@@ -31,7 +31,7 @@ Description: "UZ Core AdverseEvent profile for exposure or disease-source inform
 * subject.reference 0..1 MS
 * subject.identifier 0..1 MS
 * subject.identifier.system 1..1 MS
-* subject.identifier.system = $is-emiz
+* subject.identifier.system = $is-emiz-temp-patient
 * subject.identifier.value 1..1 MS
 
 * occurrence[x] 0..1 MS
@@ -44,7 +44,7 @@ Description: "UZ Core AdverseEvent profile for exposure or disease-source inform
 Invariant: is-emiz-ae-subject-1
 Description: "Subject must use a Patient reference or an IS EMIZ TEMP-{id} logical identifier"
 Severity: #error
-Expression: "subject.reference.exists() xor (subject.identifier.exists() and subject.identifier.system = 'https://terminology.dhp.uz/fhir/core/NamingSystem/is-emiz' and subject.identifier.value.startsWith('TEMP-'))"
+Expression: "subject.reference.exists() xor (subject.identifier.exists() and subject.identifier.system = 'https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp' and subject.identifier.value.startsWith('TEMP-'))"
 
 
 
@@ -85,3 +85,21 @@ Usage: #example
 * recordedDate = "2026-11-21T16:20:05+05:00"
 * note[0].text = "Hayvon turi: Kemiruvchilar"
 * note[1].text = "Hodisa joyi: Toshkent shahri, Chilonzor tumani, Bunyodkor ko‘chasi"
+
+Instance: example-is-emiz-058-foreign-patient-adverseevent
+InstanceOf: IsEmizAdverseEvent
+Title: "Example IS EMIZ AdverseEvent - Foreign Patient"
+Description: "Disease source of a foreign patient without a Patient resource, identified by a temporary IS EMIZ identifier, reported by notification 058-274."
+Usage: #example
+
+* language = #uz
+* identifier[isEmiz].system = $is-emiz
+* identifier[isEmiz].use = #official
+* identifier[isEmiz].value = "058-274"
+* status = $event-status#completed
+* actuality = $adverse-event-actuality#actual
+* subject.identifier.system = $is-emiz-temp-patient
+* subject.identifier.value = "TEMP-274"
+* resultingEffect = Reference(Condition/example-is-emiz-058-foreign-patient-condition)
+* recordedDate = "2026-12-04T11:20:00+05:00"
+* note[0].text = "Mehmonxona oshxonasidagi ovqat"

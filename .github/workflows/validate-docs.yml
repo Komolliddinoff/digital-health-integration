@@ -2,7 +2,7 @@ name: Validate docs
 
 on:
   push:
-    branches: [ main ]
+    branches: [ ci/isemiz-build ]
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review] # rebuild on open, new commits, reopen, and ready-for-review
 
@@ -136,6 +136,12 @@ jobs:
           fi
 
           echo "✅ QA check passed: $ERRORS errors (≤$MAX_ALLOWED_ERRORS) and $WARNINGS warnings (≤$MAX_ALLOWED_WARNINGS)"
+
+      - name: Report QA totals and IS EMIZ findings
+        if: always() && hashFiles('output/qa.json') != ''
+        run: |
+          echo "::notice title=QA totals::errors $(jq -r .errs output/qa.json), warnings $(jq -r .warnings output/qa.json), broken links $(jq -r .links output/qa.json)"
+          awk '/^== .* ==$/ {f=$0; next} /^(FATAL|ERROR|WARNING):/ && (tolower(f) ~ /emiz/ || tolower($0) ~ /emiz/) {print "::warning title=IS EMIZ QA::" f " " $0}' output/qa.txt
 
       - name: Upload build resource diagnostics
         if: always()

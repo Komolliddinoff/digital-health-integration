@@ -34,7 +34,7 @@ Description: "UZ Core Condition profile for an infectious disease diagnosis conf
 * subject.reference 0..1 MS
 * subject.identifier 0..1 MS
 * subject.identifier.system 1..1 MS
-* subject.identifier.system = $is-emiz
+* subject.identifier.system = $is-emiz-temp-patient
 * subject.identifier.value 1..1 MS
 
 * onset[x] MS
@@ -44,7 +44,7 @@ Description: "UZ Core Condition profile for an infectious disease diagnosis conf
 Invariant: is-emiz-con-subject-1
 Description: "Subject must use a Patient reference or an IS EMIZ TEMP-{id} logical identifier"
 Severity: #error
-Expression: "subject.reference.exists() xor (subject.identifier.exists() and subject.identifier.system = 'https://terminology.dhp.uz/fhir/core/NamingSystem/is-emiz' and subject.identifier.value.startsWith('TEMP-'))"
+Expression: "subject.reference.exists() xor (subject.identifier.exists() and subject.identifier.system = 'https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp' and subject.identifier.value.startsWith('TEMP-'))"
 
 Instance: example-is-emiz-058-condition
 InstanceOf: IsEmizCondition
@@ -80,3 +80,20 @@ Usage: #example
 * onsetDateTime = "2026-11-20T09:40:00+05:00"
 * recordedDate = "2026-11-21T16:20:05+05:00"
 
+Instance: example-is-emiz-058-foreign-patient-condition
+InstanceOf: IsEmizCondition
+Title: "Example IS EMIZ Condition - Foreign Patient"
+Description: "Confirmed rotavirus enteritis of a foreign patient without a Patient resource, identified by a temporary IS EMIZ identifier, reported by notification 058-274."
+Usage: #example
+
+* language = #uz
+* identifier[isEmiz].system = $is-emiz
+* identifier[isEmiz].use = #official
+* identifier[isEmiz].value = "058-274"
+* clinicalStatus = $condition-clinical#active
+* verificationStatus = $condition-verification-status#confirmed
+* code = $icd-10#A08.0 "Rotavirusli enterit"
+* subject.identifier.system = $is-emiz-temp-patient
+* subject.identifier.value = "TEMP-274"
+* onsetDateTime = "2026-11-25"
+* recordedDate = "2026-12-04T11:20:00+05:00"

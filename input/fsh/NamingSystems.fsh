@@ -211,22 +211,39 @@ Usage: #definition
 
 Instance: is-emiz-notification
 InstanceOf: NamingSystem
-Description: "ИС ЭМИЗ notification identifiers for public health Forms 058 and 058-1"
+Description: "IS EMIZ notification identifiers for public health Forms 058 and 058-1"
 Usage: #definition
-* url = "https://terminology.dhp.uz/fhir/core/NamingSystem/is-emiz"
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/is-emiz-notification"
 * name = "IsEmizNotificationSystem"
 * status = #active
 * kind = #identifier
 * publisher = "Uzinfocom"
-* responsible = "ИС ЭМИЗ"
-* date = "2026-12-16"
+* responsible = "IS EMIZ"
+* date = "2026-12-21"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
-* usage = "Used to identify 058 and 058-1 public health notifications in Condition and AdverseEvent resources. The value is 058-{id} or 058-1-{id}; TEMP-{id} identifies a foreign patient by a temporary logical reference."
-* description = "Business identifier system for 058 and 058-1 notifications created or processed by ИС ЭМИЗ"
+* usage = "Used in Condition.identifier and AdverseEvent.identifier to identify the notification the resource comes from"
+* description = "Identifiers of Form 058 and 058-1 public health notifications assigned by IS EMIZ. The value is 058-{id} or 058-1-{id}, where {id} is the notification number in IS EMIZ."
 * uniqueId[0].type = #uri
-* uniqueId[=].value = "https://terminology.dhp.uz/fhir/core/NamingSystem/is-emiz"
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/is-emiz"
 * uniqueId[=].preferred = true
-* uniqueId[=].comment = "Canonical URI for ИС ЭМИЗ notification identifiers"
+
+Instance: is-emiz-temporary-patient
+InstanceOf: NamingSystem
+Description: "IS EMIZ temporary identifiers for foreign patients"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/is-emiz-temporary-patient"
+* name = "IsEmizTemporaryPatientSystem"
+* status = #active
+* kind = #identifier
+* publisher = "Uzinfocom"
+* responsible = "IS EMIZ"
+* date = "2026-12-21"
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in Condition.subject.identifier and AdverseEvent.subject.identifier when the subject is not a reference to a Patient resource"
+* description = "Temporary identifiers assigned by IS EMIZ to foreign patients who have no Patient resource to reference. The value is TEMP-{id}, where {id} is the number in IS EMIZ."
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp"
+* uniqueId[=].preferred = true
 
 Instance: narko-identifier
 InstanceOf: NamingSystem
