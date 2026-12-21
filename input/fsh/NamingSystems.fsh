@@ -240,7 +240,7 @@ Usage: #definition
 * date = "2026-12-21"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * usage = "Used in Condition.subject.identifier and AdverseEvent.subject.identifier when the subject is not a reference to a Patient resource"
-* description = "Temporary identifiers assigned by IS EMIZ to foreign patients who have no Patient resource to reference. The value is TEMP-{id}, where {id} is the number in IS EMIZ."
+* description = "Temporary identifiers assigned by IS EMIZ to patients identified by a foreign passport, who are not looked up in the DHP. The value is TEMP-{id}, where {id} is the number in IS EMIZ."
 * uniqueId[0].type = #uri
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp"
 * uniqueId[=].preferred = true

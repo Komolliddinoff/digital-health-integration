@@ -34,11 +34,11 @@
 | Биометрический паспорт для выезда за границу | `TPPN` | `https://dhp.uz/fhir/core/sid/pid/uz/ppn/intl` | `identifier[passportInternational]` |
 | Свидетельство о рождении | `BCT` | `https://dhp.uz/fhir/core/sid/pid/uz/bct` | `identifier[birthCertificate]` |
 | Водительское удостоверение | `DL` | `https://dhp.uz/fhir/core/sid/pid/uz/dl` | `identifier[driversLicense]` |
-| Иностранный паспорт | `FPPN` | `https://dhp.uz/fhir/core/sid/pid/[country]/ppn`, где `[country]` - код страны выдачи по ISO 3166-1 | `identifier[passportForeign]` |
+| Иностранный паспорт | `FPPN` | Поиск не выполняется, вместо него передаётся временный идентификатор | - |
 
 Поиск выполняется запросом `GET [base]/Patient?identifier=[system]%7C[number]`. ID-карта и паспорт хранятся в DHP в одной системе идентификаторов, поэтому ищутся одинаково.
 
-Иностранный пациент, для которого в DHP нет ресурса Patient, обозначается [временным идентификатором ИС ЭМИЗ](NamingSystem-is-emiz-temporary-patient.html): `subject.identifier` с системой `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` и значением, которое начинается с `TEMP-`. В `subject` передаётся либо ссылка, либо этот идентификатор, но не оба сразу. См. [example-is-emiz-058-foreign-patient-condition](Condition-example-is-emiz-058-foreign-patient-condition.html).
+Пациент с иностранным паспортом в DHP не ищется. Вместо ссылки в Condition и AdverseEvent передаётся [временный идентификатор ИС ЭМИЗ](NamingSystem-is-emiz-temporary-patient.html): `subject.identifier` с системой `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` и значением, которое начинается с `TEMP-`. В `subject` передаётся либо ссылка, либо этот идентификатор, но не оба сразу. См. [example-is-emiz-058-foreign-patient-condition](Condition-example-is-emiz-058-foreign-patient-condition.html).
 
 ### Запись подтверждённого диагноза (Condition) {#recording-the-diagnosis}
 
@@ -66,6 +66,8 @@ DHP не ищет повторяющиеся диагнозы, поэтому п
 
 - Если диагноз найден, например из DMED, обновите его. Добавьте номер извещения к его идентификаторам и заполните только пустые элементы. Значения, введённые другой системой, не заменяются, а более ранние `onsetDateTime` и `recordedDate` остаются.
 - Если не найден, создайте новый Condition.
+
+Для пациента с иностранным паспортом нет ресурса Patient, по которому можно искать, поэтому Condition создаётся без этого поиска.
 
 ИС ЭМИЗ хранит дату и время укуса без часового пояса, поэтому добавляется смещение Ташкента `+05:00`.
 
@@ -113,7 +115,7 @@ DHP не ищет повторяющиеся диагнозы, поэтому п
 | :--- | :--- |
 | Извещение новое, отправлено, принято или к нему прикреплены карты (`NEW`, `SENT`, `ACCEPTED`, `CARD_LINKED`) | Ничего, диагноз ещё не подтверждён |
 | Извещение отменено (`CANCELED`) или удалено | Ничего |
-| Извещение утверждено (`APPROVED`) | Поиск Patient, затем Condition, затем AdverseEvent |
+| Извещение утверждено (`APPROVED`) | Поиск Patient (кроме иностранного паспорта), затем Condition, затем AdverseEvent |
 | Утверждена эпидемиологическая карта извещения по форме 058 (`APPROVED`) | Новое примечание в AdverseEvent |
 | Извещение пришло из DMED (`source` = `DMED`) | Ничего, диагноз передаёт сам DMED |
 | Извещение пришло из другого источника (`INTEGRATION`, `LOCAL`, `HEPATITIS`) | Ничего |

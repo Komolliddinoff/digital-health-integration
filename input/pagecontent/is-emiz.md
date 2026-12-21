@@ -32,11 +32,11 @@ Example: [example-salim](Patient-example-salim.html)
 | Biometric passport for travel abroad | `TPPN` | `https://dhp.uz/fhir/core/sid/pid/uz/ppn/intl` | `identifier[passportInternational]` |
 | Birth certificate | `BCT` | `https://dhp.uz/fhir/core/sid/pid/uz/bct` | `identifier[birthCertificate]` |
 | Driver's license | `DL` | `https://dhp.uz/fhir/core/sid/pid/uz/dl` | `identifier[driversLicense]` |
-| Foreign passport | `FPPN` | `https://dhp.uz/fhir/core/sid/pid/[country]/ppn`, where `[country]` is the ISO 3166-1 code of the issuing country | `identifier[passportForeign]` |
+| Foreign passport | `FPPN` | Not searched, a temporary identifier is sent instead | - |
 
 The search is `GET [base]/Patient?identifier=[system]%7C[number]`. The ID card and the passport share one identifier system in the DHP, so both are searched in the same way.
 
-A foreign patient who has no Patient in the DHP is identified by a [temporary IS EMIZ identifier](NamingSystem-is-emiz-temporary-patient.html) instead: `subject.identifier` with the system `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` and a value that starts with `TEMP-`. `subject` carries either the reference or this identifier, never both. See [example-is-emiz-058-foreign-patient-condition](Condition-example-is-emiz-058-foreign-patient-condition.html).
+A patient identified by a foreign passport is not looked up in the DHP. The Condition and the AdverseEvent carry a [temporary IS EMIZ identifier](NamingSystem-is-emiz-temporary-patient.html) instead of a reference: `subject.identifier` with the system `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` and a value that starts with `TEMP-`. `subject` carries either the reference or this identifier, never both. See [example-is-emiz-058-foreign-patient-condition](Condition-example-is-emiz-058-foreign-patient-condition.html).
 
 ### Recording the confirmed diagnosis (Condition) {#recording-the-diagnosis}
 
@@ -64,6 +64,8 @@ The DHP does not look for duplicate diagnoses, so before creating a Condition, s
 
 - If one is found, for example from DMED, update it. Add the notification number to its identifiers and fill in only the elements that are empty. Values another system entered are not replaced, and an earlier `onsetDateTime` or `recordedDate` stays.
 - If none is found, create a new Condition.
+
+For a patient with a foreign passport there is no Patient to search by, so the Condition is created without this search.
 
 IS EMIZ stores the date and time of the bite without a time zone, so the Tashkent offset `+05:00` is added.
 
@@ -111,7 +113,7 @@ Only notifications created in IS EMIZ itself (`source` = `MANUAL`) are sent, aut
 | :--- | :--- |
 | Notification is new, sent, accepted or has cards attached (`NEW`, `SENT`, `ACCEPTED`, `CARD_LINKED`) | Nothing, the diagnosis is not confirmed yet |
 | Notification is cancelled (`CANCELED`) or deleted | Nothing |
-| Notification is approved (`APPROVED`) | Patient search, then Condition, then AdverseEvent |
+| Notification is approved (`APPROVED`) | Patient search (except for a foreign passport), then Condition, then AdverseEvent |
 | Epidemiological card of a Form 058 notification is approved (`APPROVED`) | New note in the AdverseEvent |
 | Notification came from DMED (`source` = `DMED`) | Nothing, DMED sends the diagnosis itself |
 | Notification came from another source (`INTEGRATION`, `LOCAL`, `HEPATITIS`) | Nothing |

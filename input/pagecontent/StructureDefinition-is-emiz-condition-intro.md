@@ -126,9 +126,9 @@ Add the start of the disease in `onsetDateTime` and the name of the diagnosis fr
 }
 ```
 
-#### A foreign patient without a Patient resource
+#### A patient with a foreign passport
 
-Send the temporary identifier in `subject.identifier` and leave out `subject.reference`:
+IS EMIZ does not look this patient up in the DHP. Send the temporary identifier in `subject.identifier` and leave out `subject.reference`:
 
 ```json
 {

@@ -128,9 +128,9 @@ Butun yozuv oltita elementdan iborat. Ikkala holat ham profilda belgilab qo'yilg
 }
 ```
 
-#### Patient resursi bo'lmagan xorijiy bemor
+#### Xorijiy pasportli bemor
 
-Vaqtinchalik identifikatorni `subject.identifier` da yuboring, `subject.reference` ni esa yozmang:
+IS EMIZ bunday bemorni DHPda qidirmaydi. Vaqtinchalik identifikatorni `subject.identifier` da yuboring, `subject.reference` ni esa yozmang:
 
 ```json
 {

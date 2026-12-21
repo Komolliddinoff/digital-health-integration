@@ -34,11 +34,11 @@ Misol: [example-salim](Patient-example-salim.html)
 | Chet elga chiqish uchun biometrik pasport | `TPPN` | `https://dhp.uz/fhir/core/sid/pid/uz/ppn/intl` | `identifier[passportInternational]` |
 | Tug'ilganlik guvohnomasi | `BCT` | `https://dhp.uz/fhir/core/sid/pid/uz/bct` | `identifier[birthCertificate]` |
 | Haydovchilik guvohnomasi | `DL` | `https://dhp.uz/fhir/core/sid/pid/uz/dl` | `identifier[driversLicense]` |
-| Xorijiy pasport | `FPPN` | `https://dhp.uz/fhir/core/sid/pid/[country]/ppn`, bunda `[country]` - pasportni bergan davlatning ISO 3166-1 kodi | `identifier[passportForeign]` |
+| Xorijiy pasport | `FPPN` | Qidirilmaydi, o'rniga vaqtinchalik identifikator yuboriladi | - |
 
 Qidiruv so'rovi: `GET [base]/Patient?identifier=[system]%7C[number]`. ID-karta va pasport DHPda bitta identifikator tizimida saqlanadi, shuning uchun ikkalasi bir xil qidiriladi.
 
-DHPda Patient resursi bo'lmagan xorijiy bemor [IS EMIZ vaqtinchalik identifikatori](NamingSystem-is-emiz-temporary-patient.html) bilan ko'rsatiladi: `subject.identifier` da tizim `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp`, qiymat esa `TEMP-` bilan boshlanadi. `subject` da yo havola, yo shu identifikator yuboriladi, ikkalasi birga emas. Qarang: [example-is-emiz-058-foreign-patient-condition](Condition-example-is-emiz-058-foreign-patient-condition.html).
+Xorijiy pasportli bemor DHPda qidirilmaydi. Condition va AdverseEvent da havola o'rniga [IS EMIZ vaqtinchalik identifikatori](NamingSystem-is-emiz-temporary-patient.html) yuboriladi: `subject.identifier` da tizim `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp`, qiymat esa `TEMP-` bilan boshlanadi. `subject` da yo havola, yo shu identifikator yuboriladi, ikkalasi birga emas. Qarang: [example-is-emiz-058-foreign-patient-condition](Condition-example-is-emiz-058-foreign-patient-condition.html).
 
 ### Tasdiqlangan tashxisni qayd etish (Condition) {#recording-the-diagnosis}
 
@@ -66,6 +66,8 @@ DHP takroriy tashxislarni o'zi qidirmaydi, shuning uchun Condition yaratishdan o
 
 - Topilsa, masalan DMEDdan kelgan bo'lsa, uni yangilang. Xabarnoma raqamini uning identifikatorlariga qo'shing va faqat bo'sh elementlarni to'ldiring. Boshqa tizim kiritgan qiymatlar almashtirilmaydi, ertaroq `onsetDateTime` va `recordedDate` saqlanadi.
 - Topilmasa, yangi Condition yarating.
+
+Xorijiy pasportli bemorda qidirish uchun Patient resursi yo'q, shuning uchun Condition bu qidiruvsiz yaratiladi.
 
 IS EMIZ tishlash sanasi va vaqtini mintaqasiz saqlaydi, shuning uchun Toshkent mintaqasi `+05:00` qo'shiladi.
 
@@ -113,7 +115,7 @@ Faqat IS EMIZning o'zida yaratilgan xabarnomalar (`source` = `MANUAL`) avtomatik
 | :--- | :--- |
 | Xabarnoma yangi, yuborilgan, qabul qilingan yoki unga kartalar biriktirilgan (`NEW`, `SENT`, `ACCEPTED`, `CARD_LINKED`) | Hech narsa, tashxis hali tasdiqlanmagan |
 | Xabarnoma bekor qilingan (`CANCELED`) yoki o'chirilgan | Hech narsa |
-| Xabarnoma tasdiqlangan (`APPROVED`) | Patient qidiruvi, keyin Condition, keyin AdverseEvent |
+| Xabarnoma tasdiqlangan (`APPROVED`) | Patient qidiruvi (xorijiy pasportdan tashqari), keyin Condition, keyin AdverseEvent |
 | 058-shakl xabarnomasining epidemiologik kartasi tasdiqlangan (`APPROVED`) | AdverseEvent ga yangi izoh |
 | Xabarnoma DMEDdan kelgan (`source` = `DMED`) | Hech narsa, tashxisni DMED o'zi yuboradi |
 | Xabarnoma boshqa manbadan kelgan (`INTEGRATION`, `LOCAL`, `HEPATITIS`) | Hech narsa |
