@@ -209,6 +209,24 @@ Usage: #definition
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sickleave"
 * uniqueId[=].preferred = true
 
+Instance: dmed-notification
+InstanceOf: NamingSystem
+Description: "DMED notification identifiers for public health Form 058"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dmed-notification"
+* name = "DmedNotificationSystem"
+* status = #active
+* kind = #identifier
+* publisher = "Uzinfocom"
+* responsible = "DMED"
+* date = "2026-12-21"
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in Condition.identifier and AdverseEvent.identifier to identify the DMED notification the resource comes from"
+* description = "Identifiers of Form 058 public health notifications assigned by DMED. The value is 058-{id}, where {id} is the notification number in DMED. Notifications numbered by IS EMIZ use the is-emiz system instead."
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification"
+* uniqueId[=].preferred = true
+
 Instance: is-emiz-notification
 InstanceOf: NamingSystem
 Description: "IS EMIZ notification identifiers for public health Forms 058 and 058-1"

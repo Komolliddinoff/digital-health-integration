@@ -6,7 +6,7 @@
 
 > **Машинный перевод, требуется проверка человеком.** Эта страница автоматически переведена с английского языка с помощью искусственного интеллекта и пока не проверена редактором. При любых расхождениях приоритет имеет оригинальная англоязычная версия.
 
-На этой странице описано, как подтверждённое извещение об инфекционном заболевании из ИС ЭМИЗ представляется в виде ресурсов FHIR.
+На этой странице описано, как подтверждённое извещение об инфекционном заболевании из ИС ЭМИЗ или DMED представляется в виде ресурсов FHIR.
 
 ### Обзор {#overview}
 
@@ -14,7 +14,7 @@
 
 Стандартные коды используются напрямую: МКБ-10 для окончательного диагноза и системы кодов HL7 для статусов. Локальные коды не нужны. Предполагаемая причина заболевания, вид животного и место происшествия в ИС ЭМИЗ записаны свободным текстом или названиями из её собственных справочников, поэтому они передаются как примечания.
 
-Типичная запись связывает [пациента](#finding-the-patient), который уже есть в DHP, [подтверждённый диагноз](#recording-the-diagnosis) и [воздействие](#recording-the-exposure), которое к нему привело. Если эпидемиолог позже находит источник инфекции, он [добавляется к воздействию](#adding-the-source). В разделе [когда передаются данные](#when-data-is-sent) перечислено, какие извещения попадают в DHP.
+Типичная запись связывает [пациента](#finding-the-patient), который уже есть в DHP, [подтверждённый диагноз](#recording-the-diagnosis) и [воздействие](#recording-the-exposure), которое к нему привело. Если эпидемиолог позже находит источник инфекции, он [добавляется к воздействию](#adding-the-source). В разделе [когда передаются данные](#when-data-is-sent) перечислено, какие извещения попадают в DHP. Извещения по форме 058, созданные в DMED, передаёт сам DMED: см. [Извещения из DMED](#notifications-from-dmed).
 
 <div>{% include is-emiz-model-ru.svg %}</div><br clear="all"/>
 
@@ -117,10 +117,72 @@ DHP не ищет повторяющиеся диагнозы, поэтому п
 | Извещение отменено (`CANCELED`) или удалено | Ничего |
 | Извещение утверждено (`APPROVED`) | Поиск Patient (кроме иностранного паспорта), затем Condition, затем AdverseEvent |
 | Утверждена эпидемиологическая карта извещения по форме 058 (`APPROVED`) | Новое примечание в AdverseEvent |
-| Извещение пришло из DMED (`source` = `DMED`) | Ничего, диагноз передаёт сам DMED |
+| Извещение пришло из DMED (`source` = `DMED`) | Ничего, диагноз передаёт сам DMED, со [своим номером извещения](#notifications-from-dmed) |
 | Извещение пришло из другого источника (`INTEGRATION`, `LOCAL`, `HEPATITIS`) | Ничего |
 
 Отправляйте запросы в этом порядке, потому что каждый ресурс ссылается на предыдущий. Сохраняйте `id`, который DHP возвращает для каждого ресурса, вместе с извещением: если цепочка прервётся, продолжите с первого неотправленного ресурса.
+
+### Извещения из DMED {#notifications-from-dmed}
+
+DMED передаёт окончательный диагноз и причину из созданных в нём извещений по форме 058 в тех же двух профилях. Данные передаются один раз, когда врач внёс окончательный диагноз и подтвердил форму (`data.current_status.status` = `approved`): подтверждённую форму изменить уже нельзя. В статусах `created`, `waiting_approve` и `canceled` ничего не передаётся. `data.patient_document.status` - статус печатного документа, здесь он не важен.
+
+Каждая система нумерует свои извещения сама, поэтому у номеров DMED своя система идентификаторов. Не передавайте номер DMED в системе ИС ЭМИЗ: обе системы могут присвоить `058-273` разным извещениям. В каждом ресурсе нужен номер ИС ЭМИЗ или DMED, а если один и тот же диагноз записали обе системы, указываются оба.
+
+Пример: [example-dmed-058-condition](Condition-example-dmed-058-condition.html), [example-dmed-058-adverseevent](AdverseEvent-example-dmed-058-adverseevent.html)
+
+#### Поиск пациента {#dmed-patient}
+
+DMED не создаёт и не изменяет пациентов. Он ищет пациента по ПИНФЛ, а по MED-ID - только если ПИНФЛ пуст:
+
+| Информация | Поле DMED | Система идентификаторов | Где хранится |
+| :--- | :--- | :--- | :--- |
+| ПИНФЛ | `data.patient.pinfl` | `https://dhp.uz/fhir/core/sid/pid/uz/ni` | `identifier[nationalId]` |
+| MED-ID | `data.patient.number_med_card` | `https://dhp.uz/fhir/core/sid/pid/uz/hc` | `identifier[healthCardId]` |
+
+[Временный идентификатор](NamingSystem-is-emiz-temporary-patient.html) присваивает только ИС ЭМИЗ. DMED всегда передаёт в `subject` ссылку на найденного пациента.
+
+#### Окончательный диагноз (Condition) {#dmed-diagnosis}
+
+| Записываемая информация | Справочник | Пример кода | Где хранится |
+| :--- | :--- | :--- | :--- |
+| Номер извещения (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, значение `058-4`, use `official` | `identifier[dmed]` |
+| Клинический статус | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (фиксировано) | `clinicalStatus` |
+| Форма подтверждена | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (фиксировано) | `verificationStatus` |
+| Код окончательного диагноза (`data.final_diagnosis.code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A02.0` (Сальмонеллезный энтерит) | `code.coding` |
+| Название окончательного диагноза (`data.final_diagnosis.title`) | - | `Salmonellali enterit` | `code.text`, без префикса `A02.0: `, который DMED ставит перед названием |
+| Пациент | - | ссылка на [Patient](#dmed-patient) | `subject` |
+| Дата заболевания (`data.disease_date`) | - | `2026-12-07` | `onsetDateTime` |
+| Дата окончательного диагноза (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |
+
+Обязательны все строки, кроме названия диагноза и `onsetDateTime`. `recordedDate` - дата, когда врач поставил диагноз, а не время подтверждения формы. `data.final_diagnosis_confirmed` показывает, подтвердила ли диагноз лаборатория. Это поле не передаётся и не влияет на `verificationStatus`.
+
+Поиск существующего диагноза и правила его обновления [такие же, как для ИС ЭМИЗ](#recording-the-diagnosis), с одним дополнением: если найденный диагноз ещё не `confirmed`, например `provisional`, установите `verificationStatus` в `confirmed`.
+
+#### Причина и место (AdverseEvent) {#dmed-exposure}
+
+| Записываемая информация | Справочник | Пример кода | Где хранится |
+| :--- | :--- | :--- | :--- |
+| Номер извещения (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, значение `058-4`, use `official` | `identifier[dmed]` |
+| Статус | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (фиксировано) | `status` |
+| Фактическое или потенциальное событие | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (фиксировано) | `actuality` |
+| Пациент | - | ссылка на [Patient](#dmed-patient) | `subject` |
+| Диагноз | - | ссылка на [Condition](#dmed-diagnosis) | `resultingEffect` |
+| Дата окончательного диагноза (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |
+| Причина отравления или заражения (`data.poisoning_reason`) | - | `Sababi: Yaxshi pishirilmagan tuxum` | `note.text` с префиксом `Sababi: ` |
+| Место отравления или заражения (`data.poisoning_place`) | - | `Joyi: Uyda` | `note.text` с префиксом `Joyi: ` |
+
+Обязательны все строки, кроме причины и места. Для пустого поля примечание не передаётся. Место передаётся названием, а не кодом DMED:
+
+| Код DMED | `note.text` |
+| :--- | :--- |
+| `home` | `Joyi: Uyda` |
+| `in_kindergarten` | `Joyi: Maktabgacha ta’lim muassasasida` |
+| `in_school` | `Joyi: Maktabda` |
+| `in_medical_institution` | `Joyi: Davolash-profilaktika muassasasida` |
+| `chkg` | `Joyi: Chetga chiqib kelganda` |
+| `in_another_place` | `Joyi: Boshqa joyda` |
+
+Если на этот Condition уже указывает AdverseEvent, DMED не создаёт второй и сохраняет `id` существующего вместе с формой.
 
 ### Вспомогательные ресурсы {#supporting-resources}
 

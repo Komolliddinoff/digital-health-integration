@@ -1,4 +1,4 @@
-IS EMIZ Condition is the final diagnosis of a Form 058 or 058-1 notification, sent when the notification is approved in IS EMIZ. It is built on [UZ Core Condition](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-condition.html), so it is read and searched through the Condition endpoint. The subject is a [UZ Core Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html), and the [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) that describes the exposure points to it. The [mapping page](is-emiz.html) shows which IS EMIZ field goes into each element. Before creating a condition, search the patient's active diagnoses with the same ICD-10 code: if another system has already recorded one, update it instead.
+IS EMIZ Condition is the final diagnosis of a Form 058 or 058-1 notification, sent when the notification is approved in IS EMIZ or DMED. It is built on [UZ Core Condition](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-condition.html), so it is read and searched through the Condition endpoint. The subject is a [UZ Core Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html), and the [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) that describes the exposure points to it. The [mapping page](is-emiz.html) shows which IS EMIZ or DMED field goes into each element. Before creating a condition, search the patient's active diagnoses with the same ICD-10 code: if another system has already recorded one, update it instead.
 
 ### Mandatory and Must Support data elements
 
@@ -6,7 +6,7 @@ The elements below must always be present (mandatory) or must be supported when 
 
 #### Each IS EMIZ Condition Must Have
 
-Every IS EMIZ Condition must carry at least one IS EMIZ notification number among its identifiers, with `use` `official`, the clinical status `active`, the verification status `confirmed`, the diagnosis in `code`, the patient in `subject` and the date the diagnosis was confirmed in `recordedDate`. `subject` is either a reference to the Patient or a temporary IS EMIZ identifier that starts with `TEMP-`, not both.
+Every IS EMIZ Condition must carry at least one notification number from IS EMIZ or DMED among its identifiers, with `use` `official`, the clinical status `active`, the verification status `confirmed`, the diagnosis in `code`, the patient in `subject` and the date the diagnosis was confirmed in `recordedDate`. `subject` is either a reference to the Patient or a temporary IS EMIZ identifier that starts with `TEMP-`, not both.
 
 #### Each IS EMIZ Condition Must Support
 
@@ -19,7 +19,7 @@ Every IS EMIZ Condition must carry at least one IS EMIZ notification number amon
 
 ### Building the JSON, step by step
 
-The examples below go from the smallest valid condition to one for a foreign patient. Copy one and adapt it. The complete reference instances are the [rotavirus enteritis](Condition-example-is-emiz-058-condition.html) of Form 058, the [animal bite](Condition-example-is-emiz-058-1-condition.html) of Form 058-1 and the [foreign patient](Condition-example-is-emiz-058-foreign-patient-condition.html).
+The examples below go from the smallest valid condition to one for a foreign patient. Copy one and adapt it. The complete reference instances are the [rotavirus enteritis](Condition-example-is-emiz-058-condition.html) of Form 058, the [animal bite](Condition-example-is-emiz-058-1-condition.html) of Form 058-1 the [foreign patient](Condition-example-is-emiz-058-foreign-patient-condition.html) and the [DMED notification](Condition-example-dmed-058-condition.html).
 
 #### The smallest condition you should send
 
@@ -187,7 +187,8 @@ Each identifier is selected by its `system` URI, so it must match exactly. Ident
 
 | Element | `system` | Value |
 |---|---|---|
-| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` or `058-1-` and the notification number |
+| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` or `058-1-` and the IS EMIZ notification number |
+| `identifier[dmed]` | `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification` | `058-` and the DMED notification number |
 | `subject.identifier` | `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` | `TEMP-` and the IS EMIZ number |
 
 For example API calls, see the [Quick Start](#quick-start) at the bottom of this page.

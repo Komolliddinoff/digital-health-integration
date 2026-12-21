@@ -1,6 +1,6 @@
 > **Машинный перевод, требуется проверка человеком.** Эта страница автоматически переведена с английского языка с помощью искусственного интеллекта и пока не проверена редактором. При любых расхождениях приоритет имеет оригинальная англоязычная версия.
 
-IS EMIZ AdverseEvent фиксирует, с чем связано заболевание из извещения по форме 058 или 058-1: предполагаемый источник инфекции или контакт с животным. Профиль построен на [UZ Core AdverseEvent](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-adverse-event.html), поэтому читается и ищется через конечную точку AdverseEvent. Субъект - [UZ Core Patient](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-patient.html), а `resultingEffect` указывает на подтверждённый диагноз, [IS EMIZ Condition](StructureDefinition-is-emiz-condition.html). На [странице сопоставления](is-emiz.html) показано, какое поле ИС ЭМИЗ попадает в каждый элемент. Перед созданием проверьте, нет ли уже события, указывающего на тот же диагноз, чтобы не записать воздействие дважды.
+IS EMIZ AdverseEvent фиксирует, с чем связано заболевание из извещения по форме 058 или 058-1: предполагаемый источник инфекции или контакт с животным. Профиль построен на [UZ Core AdverseEvent](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-adverse-event.html), поэтому читается и ищется через конечную точку AdverseEvent. Субъект - [UZ Core Patient](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-patient.html), а `resultingEffect` указывает на подтверждённый диагноз, [IS EMIZ Condition](StructureDefinition-is-emiz-condition.html). На [странице сопоставления](is-emiz.html) показано, какое поле ИС ЭМИЗ или DMED попадает в каждый элемент. Перед созданием проверьте, нет ли уже события, указывающего на тот же диагноз, чтобы не записать воздействие дважды.
 
 ### Обязательные и поддерживаемые (Must Support) элементы данных
 
@@ -8,7 +8,7 @@ IS EMIZ AdverseEvent фиксирует, с чем связано заболев
 
 #### Каждый IS EMIZ AdverseEvent должен содержать
 
-Каждый IS EMIZ AdverseEvent должен содержать среди идентификаторов ровно один номер извещения ИС ЭМИЗ с `use` `official`, статус `completed`, `actuality` `actual`, пациента в `subject`, хотя бы один диагноз в `resultingEffect` и дату утверждения извещения в `recordedDate`. В `subject` передаётся либо ссылка на Patient, либо временный идентификатор ИС ЭМИЗ, который начинается с `TEMP-`, но не оба сразу.
+Каждый IS EMIZ AdverseEvent должен содержать среди идентификаторов номер извещения ИС ЭМИЗ или DMED (не более одного от каждой системы) с `use` `official`, статус `completed`, `actuality` `actual`, пациента в `subject`, хотя бы один диагноз в `resultingEffect` и дату утверждения извещения в `recordedDate`. В `subject` передаётся либо ссылка на Patient, либо временный идентификатор ИС ЭМИЗ, который начинается с `TEMP-`, но не оба сразу.
 
 #### Каждый IS EMIZ AdverseEvent должен поддерживать
 
@@ -22,7 +22,7 @@ IS EMIZ AdverseEvent фиксирует, с чем связано заболев
 
 ### Сборка JSON, шаг за шагом
 
-Примеры ниже идут от наименьшего валидного события до укуса животного. Скопируйте подходящий и измените его. Полные эталонные экземпляры: [источник инфекции](AdverseEvent-example-is-emiz-058-adverse-event.html) по форме 058, [контакт с животным](AdverseEvent-example-is-emiz-058-1-adverse-event.html) по форме 058-1 и [иностранный пациент](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html).
+Примеры ниже идут от наименьшего валидного события до укуса животного. Скопируйте подходящий и измените его. Полные эталонные экземпляры: [источник инфекции](AdverseEvent-example-is-emiz-058-adverse-event.html) по форме 058, [контакт с животным](AdverseEvent-example-is-emiz-058-1-adverse-event.html) по форме 058-1, [иностранный пациент](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html) и [извещение из DMED](AdverseEvent-example-dmed-058-adverseevent.html).
 
 #### Наименьшее событие, которое следует отправлять
 
@@ -150,7 +150,8 @@ IS EMIZ AdverseEvent фиксирует, с чем связано заболев
 
 | Элемент | `system` | Значение |
 |---|---|---|
-| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` или `058-1-` и номер извещения |
+| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` или `058-1-` и номер извещения ИС ЭМИЗ |
+| `identifier[dmed]` | `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification` | `058-` и номер извещения DMED |
 | `subject.identifier` | `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` | `TEMP-` и номер в ИС ЭМИЗ |
 
 Примеры вызовов API см. в разделе [Быстрый старт](#quick-start) внизу этой страницы.

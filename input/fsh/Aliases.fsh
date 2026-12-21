@@ -309,6 +309,7 @@ Alias: $dmed-administration-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-admini
 Alias: $dmed-administration-method-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-administration-method-cs
 Alias: $dmed-dispense-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense
 Alias: $dmed-medication-id = https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication
+Alias: $dmed-notification-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification
 Alias: $dmed-prescription-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescription
 Alias: $dmed-prescription-route-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-prescription-route-cs
 Alias: $dmed-prescription-source = https://dhp.uz/fhir/source/dmed

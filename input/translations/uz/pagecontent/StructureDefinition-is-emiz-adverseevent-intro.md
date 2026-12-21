@@ -1,6 +1,6 @@
 > **Mashina tarjimasi, inson tomonidan tekshirilishi zarur.** Ushbu sahifa ingliz tilidan sun'iy intellekt yordamida avtomatik tarjima qilingan va hali muharrir tomonidan tekshirilmagan. Har qanday nomuvofiqlikda asl inglizcha versiya ustuvor hisoblanadi.
 
-IS EMIZ AdverseEvent 058 yoki 058-1-shakl xabarnomasidagi kasallik nima bilan bog'liqligini qayd etadi: infeksiyaning taxminiy manbai yoki hayvon bilan kontakt. Profil [UZ Core AdverseEvent](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-adverse-event.html) asosida qurilgan, shuning uchun AdverseEvent manzili orqali o'qiladi va qidiriladi. Subyekt - [UZ Core Patient](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-patient.html), `resultingEffect` esa tasdiqlangan tashxisga, [IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) ga havola qiladi. IS EMIZning qaysi maydoni qaysi elementga tushishi [moslashtirish sahifasida](is-emiz.html) ko'rsatilgan. Ta'sir ikki marta yozilmasligi uchun yaratishdan oldin shu tashxisga havola qiladigan yozuv bor-yo'qligini tekshiring.
+IS EMIZ AdverseEvent 058 yoki 058-1-shakl xabarnomasidagi kasallik nima bilan bog'liqligini qayd etadi: infeksiyaning taxminiy manbai yoki hayvon bilan kontakt. Profil [UZ Core AdverseEvent](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-adverse-event.html) asosida qurilgan, shuning uchun AdverseEvent manzili orqali o'qiladi va qidiriladi. Subyekt - [UZ Core Patient](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-patient.html), `resultingEffect` esa tasdiqlangan tashxisga, [IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) ga havola qiladi. IS EMIZ yoki DMEDning qaysi maydoni qaysi elementga tushishi [moslashtirish sahifasida](is-emiz.html) ko'rsatilgan. Ta'sir ikki marta yozilmasligi uchun yaratishdan oldin shu tashxisga havola qiladigan yozuv bor-yo'qligini tekshiring.
 
 ### Majburiy va Must Support ma'lumot elementlari
 
@@ -8,7 +8,7 @@ Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'
 
 #### Har bir IS EMIZ AdverseEvent quyidagilarga ega bo'lishi shart
 
-Har bir IS EMIZ AdverseEvent identifikatorlari orasida `use` qiymati `official` bo'lgan bitta IS EMIZ xabarnoma raqami, `completed` holati, `actuality` da `actual`, `subject` da bemor, `resultingEffect` da kamida bitta tashxis va `recordedDate` da xabarnoma tasdiqlangan sana bo'lishi shart. `subject` da yo Patient ga havola, yo `TEMP-` bilan boshlanadigan IS EMIZ vaqtinchalik identifikatori yuboriladi, ikkalasi birga emas.
+Har bir IS EMIZ AdverseEvent identifikatorlari orasida `use` qiymati `official` bo'lgan IS EMIZ yoki DMED xabarnoma raqami (har bir tizimdan ko'pi bilan bitta), `completed` holati, `actuality` da `actual`, `subject` da bemor, `resultingEffect` da kamida bitta tashxis va `recordedDate` da xabarnoma tasdiqlangan sana bo'lishi shart. `subject` da yo Patient ga havola, yo `TEMP-` bilan boshlanadigan IS EMIZ vaqtinchalik identifikatori yuboriladi, ikkalasi birga emas.
 
 #### Har bir IS EMIZ AdverseEvent quyidagilarni qo'llab-quvvatlashi shart
 
@@ -22,7 +22,7 @@ Har bir IS EMIZ AdverseEvent identifikatorlari orasida `use` qiymati `official` 
 
 ### JSON ni bosqichma-bosqich qurish
 
-Quyidagi misollar eng kichik yaroqli yozuvdan hayvon tishlashigacha boradi. Mosini nusxalab, o'zgartiring. To'liq namunaviy nusxalar: 058-shakl bo'yicha [infeksiya manbai](AdverseEvent-example-is-emiz-058-adverse-event.html), 058-1-shakl bo'yicha [hayvon bilan kontakt](AdverseEvent-example-is-emiz-058-1-adverse-event.html) va [xorijiy bemor](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html).
+Quyidagi misollar eng kichik yaroqli yozuvdan hayvon tishlashigacha boradi. Mosini nusxalab, o'zgartiring. To'liq namunaviy nusxalar: 058-shakl bo'yicha [infeksiya manbai](AdverseEvent-example-is-emiz-058-adverse-event.html), 058-1-shakl bo'yicha [hayvon bilan kontakt](AdverseEvent-example-is-emiz-058-1-adverse-event.html), [xorijiy bemor](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html) va [DMED xabarnomasi](AdverseEvent-example-dmed-058-adverseevent.html).
 
 #### Yuborilishi kerak bo'lgan eng kichik yozuv
 
@@ -150,7 +150,8 @@ Har bir identifikator `system` dagi URI bo'yicha aniqlanadi, shuning uchun u ayn
 
 | Element | `system` | Qiymat |
 |---|---|---|
-| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` yoki `058-1-` va xabarnoma raqami |
+| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` yoki `058-1-` va IS EMIZ xabarnoma raqami |
+| `identifier[dmed]` | `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification` | `058-` va DMED xabarnoma raqami |
 | `subject.identifier` | `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` | `TEMP-` va IS EMIZdagi raqam |
 
 API chaqiruvlari misollari uchun ushbu sahifaning pastidagi [Tez boshlash](#quick-start) bo'limiga qarang.

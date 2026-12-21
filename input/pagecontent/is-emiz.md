@@ -4,7 +4,7 @@
 .col-12 th, .col-12 td { overflow-wrap: anywhere; word-break: break-word; vertical-align: top; }
 </style>
 
-This page documents how a confirmed infectious disease notification from IS EMIZ is represented as FHIR resources.
+This page documents how a confirmed infectious disease notification from IS EMIZ or DMED is represented as FHIR resources.
 
 ### Overview {#overview}
 
@@ -12,7 +12,7 @@ IS EMIZ is the national information system for epidemiological monitoring of inf
 
 Standard codes are used directly: ICD-10 for the final diagnosis and the HL7 code systems for the statuses. No local codes are needed. The probable cause of the disease, the kind of animal and the place of the incident are free text in IS EMIZ or names from its own reference lists, so they are sent as notes.
 
-A typical record links together: the [patient](#finding-the-patient), who already exists in the DHP, the [confirmed diagnosis](#recording-the-diagnosis) and the [exposure](#recording-the-exposure) that led to it. When an epidemiologist later finds the source of the infection, it is [added to the exposure](#adding-the-source). The section on [when data is sent](#when-data-is-sent) lists which notifications reach the DHP.
+A typical record links together: the [patient](#finding-the-patient), who already exists in the DHP, the [confirmed diagnosis](#recording-the-diagnosis) and the [exposure](#recording-the-exposure) that led to it. When an epidemiologist later finds the source of the infection, it is [added to the exposure](#adding-the-source). The section on [when data is sent](#when-data-is-sent) lists which notifications reach the DHP. DMED sends the Form 058 notifications created in it itself: see [Notifications from DMED](#notifications-from-dmed).
 
 <div>{% include is-emiz-model-en.svg %}</div><br clear="all"/>
 
@@ -115,10 +115,72 @@ Only notifications created in IS EMIZ itself (`source` = `MANUAL`) are sent, aut
 | Notification is cancelled (`CANCELED`) or deleted | Nothing |
 | Notification is approved (`APPROVED`) | Patient search (except for a foreign passport), then Condition, then AdverseEvent |
 | Epidemiological card of a Form 058 notification is approved (`APPROVED`) | New note in the AdverseEvent |
-| Notification came from DMED (`source` = `DMED`) | Nothing, DMED sends the diagnosis itself |
+| Notification came from DMED (`source` = `DMED`) | Nothing, DMED sends the diagnosis itself, with [its own notification number](#notifications-from-dmed) |
 | Notification came from another source (`INTEGRATION`, `LOCAL`, `HEPATITIS`) | Nothing |
 
 Send the requests in this order, because each resource refers to the one before it. Keep the `id` the DHP returns for each resource with the notification: if the chain breaks, resume from the first resource that was not sent.
+
+### Notifications from DMED {#notifications-from-dmed}
+
+DMED sends the final diagnosis and the cause of the Form 058 notifications created in it, in the same two profiles. It sends them once, when the clinician has entered the final diagnosis and approved the form (`data.current_status.status` = `approved`): an approved form can no longer be changed. Nothing is sent in the statuses `created`, `waiting_approve` and `canceled`. `data.patient_document.status` is the status of the printed document and does not matter here.
+
+Each system numbers its own notifications, so DMED numbers have their own identifier system. Do not send a DMED number in the IS EMIZ system, because both systems can assign `058-273` to different notifications. Each resource needs an IS EMIZ or a DMED number, and carries both when the two systems have recorded the same diagnosis.
+
+Example: [example-dmed-058-condition](Condition-example-dmed-058-condition.html), [example-dmed-058-adverseevent](AdverseEvent-example-dmed-058-adverseevent.html)
+
+#### Finding the patient {#dmed-patient}
+
+DMED does not create or change patients. It searches by PINFL, and by the MED-ID only when the PINFL is empty:
+
+| Information | DMED field | Identifier system | Stored in |
+| :--- | :--- | :--- | :--- |
+| Personal identification number (PINFL) | `data.patient.pinfl` | `https://dhp.uz/fhir/core/sid/pid/uz/ni` | `identifier[nationalId]` |
+| MED-ID | `data.patient.number_med_card` | `https://dhp.uz/fhir/core/sid/pid/uz/hc` | `identifier[healthCardId]` |
+
+The [temporary identifier](NamingSystem-is-emiz-temporary-patient.html) is assigned only by IS EMIZ. DMED always sends `subject` as a reference to the patient it found.
+
+#### Final diagnosis (Condition) {#dmed-diagnosis}
+
+| Information to record | Value set | Example code | Stored in |
+| :--- | :--- | :--- | :--- |
+| Notification number (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, value `058-4`, use `official` | `identifier[dmed]` |
+| Clinical status | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (fixed) | `clinicalStatus` |
+| Form approved | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (fixed) | `verificationStatus` |
+| Final diagnosis code (`data.final_diagnosis.code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A02.0` (Salmonella enteritis) | `code.coding` |
+| Final diagnosis name (`data.final_diagnosis.title`) | - | `Salmonellali enterit` | `code.text`, without the `A02.0: ` prefix DMED puts before the name |
+| Patient | - | reference to [Patient](#dmed-patient) | `subject` |
+| Date of illness (`data.disease_date`) | - | `2026-12-07` | `onsetDateTime` |
+| Date of the final diagnosis (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |
+
+All rows except the diagnosis name and `onsetDateTime` are required. `recordedDate` is the date the clinician made the diagnosis, not the time the form was approved. `data.final_diagnosis_confirmed` says whether a laboratory confirmed the diagnosis. It is not sent and does not change `verificationStatus`.
+
+The search for an existing diagnosis and the rules for updating it are [the same as for IS EMIZ](#recording-the-diagnosis), with one addition: if the diagnosis found is not `confirmed` yet, for example `provisional`, set `verificationStatus` to `confirmed`.
+
+#### Cause and place (AdverseEvent) {#dmed-exposure}
+
+| Information to record | Value set | Example code | Stored in |
+| :--- | :--- | :--- | :--- |
+| Notification number (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, value `058-4`, use `official` | `identifier[dmed]` |
+| Status | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (fixed) | `status` |
+| Actual or potential event | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (fixed) | `actuality` |
+| Patient | - | reference to [Patient](#dmed-patient) | `subject` |
+| Diagnosis | - | reference to [Condition](#dmed-diagnosis) | `resultingEffect` |
+| Date of the final diagnosis (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |
+| Cause of the poisoning or infection (`data.poisoning_reason`) | - | `Sababi: Yaxshi pishirilmagan tuxum` | `note.text`, with the prefix `Sababi: ` |
+| Place of the poisoning or infection (`data.poisoning_place`) | - | `Joyi: Uyda` | `note.text`, with the prefix `Joyi: ` |
+
+All rows except the cause and the place are required. An empty field sends no note. The place is sent by name, not by its DMED code:
+
+| DMED code | `note.text` |
+| :--- | :--- |
+| `home` | `Joyi: Uyda` |
+| `in_kindergarten` | `Joyi: Maktabgacha ta’lim muassasasida` |
+| `in_school` | `Joyi: Maktabda` |
+| `in_medical_institution` | `Joyi: Davolash-profilaktika muassasasida` |
+| `chkg` | `Joyi: Chetga chiqib kelganda` |
+| `in_another_place` | `Joyi: Boshqa joyda` |
+
+If an AdverseEvent already points to the same Condition, DMED does not create a second one and keeps the `id` of the existing one with the form.
 
 ### Supporting resources {#supporting-resources}
 

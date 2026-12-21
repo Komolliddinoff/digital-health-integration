@@ -6,7 +6,7 @@
 
 > **Mashina tarjimasi, inson tomonidan tekshirilishi zarur.** Ushbu sahifa ingliz tilidan sun'iy intellekt yordamida avtomatik tarjima qilingan va hali muharrir tomonidan tekshirilmagan. Har qanday nomuvofiqlikda asl inglizcha versiya ustuvor hisoblanadi.
 
-Ushbu sahifada IS EMIZ tizimidagi tasdiqlangan yuqumli kasallik xabarnomasi FHIR resurslari sifatida qanday ifodalanishi tasvirlangan.
+Ushbu sahifada IS EMIZ yoki DMED tizimidagi tasdiqlangan yuqumli kasallik xabarnomasi FHIR resurslari sifatida qanday ifodalanishi tasvirlangan.
 
 ### Umumiy ma'lumot {#overview}
 
@@ -14,7 +14,7 @@ IS EMIZ - yuqumli kasalliklarni epidemiologik monitoring qilish milliy axborot t
 
 Standart kodlar to'g'ridan-to'g'ri ishlatiladi: yakuniy tashxis uchun XKT-10, holatlar uchun HL7 kod tizimlari. Mahalliy kodlar kerak emas. Kasallikning taxminiy sababi, hayvon turi va hodisa joyi IS EMIZda erkin matn yoki uning o'z ma'lumotnomalaridagi nomlar bilan saqlanadi, shuning uchun ular izoh sifatida yuboriladi.
 
-Odatdagi yozuv DHPda allaqachon mavjud [bemorni](#finding-the-patient), [tasdiqlangan tashxisni](#recording-the-diagnosis) va unga olib kelgan [ta'sirni](#recording-the-exposure) bog'laydi. Epidemiolog keyinroq infeksiya manbasini aniqlasa, u [ta'sir yozuviga qo'shiladi](#adding-the-source). Qaysi xabarnomalar DHPga borishi [ma'lumot qachon yuboriladi](#when-data-is-sent) bo'limida keltirilgan.
+Odatdagi yozuv DHPda allaqachon mavjud [bemorni](#finding-the-patient), [tasdiqlangan tashxisni](#recording-the-diagnosis) va unga olib kelgan [ta'sirni](#recording-the-exposure) bog'laydi. Epidemiolog keyinroq infeksiya manbasini aniqlasa, u [ta'sir yozuviga qo'shiladi](#adding-the-source). Qaysi xabarnomalar DHPga borishi [ma'lumot qachon yuboriladi](#when-data-is-sent) bo'limida keltirilgan. DMEDda yaratilgan 058-shakl xabarnomalarini DMED o'zi yuboradi: [DMEDdan kelgan xabarnomalar](#notifications-from-dmed) bo'limiga qarang.
 
 <div>{% include is-emiz-model-uz.svg %}</div><br clear="all"/>
 
@@ -117,10 +117,72 @@ Faqat IS EMIZning o'zida yaratilgan xabarnomalar (`source` = `MANUAL`) avtomatik
 | Xabarnoma bekor qilingan (`CANCELED`) yoki o'chirilgan | Hech narsa |
 | Xabarnoma tasdiqlangan (`APPROVED`) | Patient qidiruvi (xorijiy pasportdan tashqari), keyin Condition, keyin AdverseEvent |
 | 058-shakl xabarnomasining epidemiologik kartasi tasdiqlangan (`APPROVED`) | AdverseEvent ga yangi izoh |
-| Xabarnoma DMEDdan kelgan (`source` = `DMED`) | Hech narsa, tashxisni DMED o'zi yuboradi |
+| Xabarnoma DMEDdan kelgan (`source` = `DMED`) | Hech narsa, tashxisni DMED o'zi, [o'z xabarnoma raqami](#notifications-from-dmed) bilan yuboradi |
 | Xabarnoma boshqa manbadan kelgan (`INTEGRATION`, `LOCAL`, `HEPATITIS`) | Hech narsa |
 
 So'rovlarni shu tartibda yuboring, chunki har bir resurs oldingisiga havola qiladi. DHP har bir resurs uchun qaytargan `id` ni xabarnoma bilan birga saqlang: zanjir uzilsa, birinchi yuborilmagan resursdan davom eting.
+
+### DMEDdan kelgan xabarnomalar {#notifications-from-dmed}
+
+DMED o'zida yaratilgan 058-shakl xabarnomalarining yakuniy tashxisi va sababini xuddi shu ikki profilda yuboradi. Ma'lumot bir marta, klinitsist yakuniy tashxisni kiritib, shaklni tasdiqlaganda yuboriladi (`data.current_status.status` = `approved`): tasdiqlangan shaklni o'zgartirib bo'lmaydi. `created`, `waiting_approve` va `canceled` holatlarida hech narsa yuborilmaydi. `data.patient_document.status` chop etiladigan hujjatning holati, bu yerda uning ahamiyati yo'q.
+
+Har bir tizim o'z xabarnomalarini o'zi raqamlaydi, shuning uchun DMED raqamlarining identifikator tizimi alohida. DMED raqamini IS EMIZ tizimi bilan yubormang: ikkala tizim ham `058-273` raqamini boshqa-boshqa xabarnomalarga berishi mumkin. Har bir resursda IS EMIZ yoki DMED raqami bo'lishi kerak, bitta tashxisni ikkala tizim ham yozgan bo'lsa, ikkala raqam birga turadi.
+
+Misol: [example-dmed-058-condition](Condition-example-dmed-058-condition.html), [example-dmed-058-adverseevent](AdverseEvent-example-dmed-058-adverseevent.html)
+
+#### Bemorni topish {#dmed-patient}
+
+DMED bemorni yaratmaydi va o'zgartirmaydi. Bemor JShShIR bo'yicha, JShShIR bo'sh bo'lsagina MED-ID bo'yicha qidiriladi:
+
+| Ma'lumot | DMED maydoni | Identifikator tizimi | Qayerda saqlanadi |
+| :--- | :--- | :--- | :--- |
+| JShShIR | `data.patient.pinfl` | `https://dhp.uz/fhir/core/sid/pid/uz/ni` | `identifier[nationalId]` |
+| MED-ID | `data.patient.number_med_card` | `https://dhp.uz/fhir/core/sid/pid/uz/hc` | `identifier[healthCardId]` |
+
+[Vaqtinchalik identifikatorni](NamingSystem-is-emiz-temporary-patient.html) faqat IS EMIZ beradi. DMED `subject` da har doim topilgan bemorga havola yuboradi.
+
+#### Yakuniy tashxis (Condition) {#dmed-diagnosis}
+
+| Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
+| :--- | :--- | :--- | :--- |
+| Xabarnoma raqami (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, qiymat `058-4`, use `official` | `identifier[dmed]` |
+| Klinik holat | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (o'zgarmas) | `clinicalStatus` |
+| Shakl tasdiqlangan | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (o'zgarmas) | `verificationStatus` |
+| Yakuniy tashxis kodi (`data.final_diagnosis.code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A02.0` (Salmonella enteritis) | `code.coding` |
+| Yakuniy tashxis nomi (`data.final_diagnosis.title`) | - | `Salmonellali enterit` | `code.text`, DMED nom oldiga qo'yadigan `A02.0: ` prefiksisiz |
+| Bemor | - | [Patient](#dmed-patient) ga havola | `subject` |
+| Kasallangan sana (`data.disease_date`) | - | `2026-12-07` | `onsetDateTime` |
+| Yakuniy tashxis qo'yilgan sana (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |
+
+Tashxis nomi va `onsetDateTime` dan boshqa hamma qatorlar majburiy. `recordedDate` - klinitsist tashxis qo'ygan sana, shakl tasdiqlangan vaqt emas. `data.final_diagnosis_confirmed` tashxisni laboratoriya tasdiqlaganini bildiradi. U yuborilmaydi va `verificationStatus` ga ta'sir qilmaydi.
+
+Mavjud tashxisni qidirish va yangilash qoidalari [IS EMIZdagi bilan bir xil](#recording-the-diagnosis), faqat bitta qo'shimcha bor: topilgan tashxis hali `confirmed` bo'lmasa, masalan `provisional` bo'lsa, `verificationStatus` ni `confirmed` ga o'zgartiring.
+
+#### Sababi va joyi (AdverseEvent) {#dmed-exposure}
+
+| Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
+| :--- | :--- | :--- | :--- |
+| Xabarnoma raqami (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, qiymat `058-4`, use `official` | `identifier[dmed]` |
+| Holat | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (o'zgarmas) | `status` |
+| Haqiqiy yoki ehtimoliy hodisa | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (o'zgarmas) | `actuality` |
+| Bemor | - | [Patient](#dmed-patient) ga havola | `subject` |
+| Tashxis | - | [Condition](#dmed-diagnosis) ga havola | `resultingEffect` |
+| Yakuniy tashxis qo'yilgan sana (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |
+| Zaharlanish yoki yuqtirish sababi (`data.poisoning_reason`) | - | `Sababi: Yaxshi pishirilmagan tuxum` | `note.text`, `Sababi: ` prefiksi bilan |
+| Zaharlanish yoki yuqtirish joyi (`data.poisoning_place`) | - | `Joyi: Uyda` | `note.text`, `Joyi: ` prefiksi bilan |
+
+Sabab va joydan boshqa hamma qatorlar majburiy. Bo'sh maydon uchun izoh yuborilmaydi. Joy DMED kodi bilan emas, nomi bilan yuboriladi:
+
+| DMED kodi | `note.text` |
+| :--- | :--- |
+| `home` | `Joyi: Uyda` |
+| `in_kindergarten` | `Joyi: Maktabgacha ta’lim muassasasida` |
+| `in_school` | `Joyi: Maktabda` |
+| `in_medical_institution` | `Joyi: Davolash-profilaktika muassasasida` |
+| `chkg` | `Joyi: Chetga chiqib kelganda` |
+| `in_another_place` | `Joyi: Boshqa joyda` |
+
+Shu Condition ga havola qiladigan AdverseEvent allaqachon bo'lsa, DMED ikkinchisini yaratmaydi va mavjudining `id` sini shaklga bog'lab saqlaydi.
 
 ### Yordamchi resurslar {#supporting-resources}
 

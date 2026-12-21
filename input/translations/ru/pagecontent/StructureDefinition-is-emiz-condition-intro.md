@@ -1,6 +1,6 @@
 > **Машинный перевод, требуется проверка человеком.** Эта страница автоматически переведена с английского языка с помощью искусственного интеллекта и пока не проверена редактором. При любых расхождениях приоритет имеет оригинальная англоязычная версия.
 
-IS EMIZ Condition - окончательный диагноз из извещения по форме 058 или 058-1, который передаётся при утверждении извещения в ИС ЭМИЗ. Профиль построен на [UZ Core Condition](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-condition.html), поэтому читается и ищется через конечную точку Condition. Субъект - [UZ Core Patient](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-patient.html), а на диагноз указывает [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) с описанием воздействия. На [странице сопоставления](is-emiz.html) показано, какое поле ИС ЭМИЗ попадает в каждый элемент. Перед созданием найдите активные диагнозы пациента с тем же кодом МКБ-10: если другая система уже записала такой диагноз, обновите его.
+IS EMIZ Condition - окончательный диагноз из извещения по форме 058 или 058-1, который передаётся при утверждении извещения в ИС ЭМИЗ или DMED. Профиль построен на [UZ Core Condition](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-condition.html), поэтому читается и ищется через конечную точку Condition. Субъект - [UZ Core Patient](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-patient.html), а на диагноз указывает [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) с описанием воздействия. На [странице сопоставления](is-emiz.html) показано, какое поле ИС ЭМИЗ или DMED попадает в каждый элемент. Перед созданием найдите активные диагнозы пациента с тем же кодом МКБ-10: если другая система уже записала такой диагноз, обновите его.
 
 ### Обязательные и поддерживаемые (Must Support) элементы данных
 
@@ -8,7 +8,7 @@ IS EMIZ Condition - окончательный диагноз из извеще�
 
 #### Каждый IS EMIZ Condition должен содержать
 
-Каждый IS EMIZ Condition должен содержать среди идентификаторов хотя бы один номер извещения ИС ЭМИЗ с `use` `official`, клинический статус `active`, статус подтверждения `confirmed`, диагноз в `code`, пациента в `subject` и дату подтверждения диагноза в `recordedDate`. В `subject` передаётся либо ссылка на Patient, либо временный идентификатор ИС ЭМИЗ, который начинается с `TEMP-`, но не оба сразу.
+Каждый IS EMIZ Condition должен содержать среди идентификаторов хотя бы один номер извещения ИС ЭМИЗ или DMED с `use` `official`, клинический статус `active`, статус подтверждения `confirmed`, диагноз в `code`, пациента в `subject` и дату подтверждения диагноза в `recordedDate`. В `subject` передаётся либо ссылка на Patient, либо временный идентификатор ИС ЭМИЗ, который начинается с `TEMP-`, но не оба сразу.
 
 #### Каждый IS EMIZ Condition должен поддерживать
 
@@ -21,7 +21,7 @@ IS EMIZ Condition - окончательный диагноз из извеще�
 
 ### Сборка JSON, шаг за шагом
 
-Примеры ниже идут от наименьшего валидного диагноза до диагноза иностранного пациента. Скопируйте подходящий и измените его. Полные эталонные экземпляры: [ротавирусный энтерит](Condition-example-is-emiz-058-condition.html) по форме 058, [укус животного](Condition-example-is-emiz-058-1-condition.html) по форме 058-1 и [иностранный пациент](Condition-example-is-emiz-058-foreign-patient-condition.html).
+Примеры ниже идут от наименьшего валидного диагноза до диагноза иностранного пациента. Скопируйте подходящий и измените его. Полные эталонные экземпляры: [ротавирусный энтерит](Condition-example-is-emiz-058-condition.html) по форме 058, [укус животного](Condition-example-is-emiz-058-1-condition.html) по форме 058-1, [иностранный пациент](Condition-example-is-emiz-058-foreign-patient-condition.html) и [извещение из DMED](Condition-example-dmed-058-condition.html).
 
 #### Наименьший диагноз, который следует отправлять
 
@@ -189,7 +189,8 @@ IS EMIZ Condition - окончательный диагноз из извеще�
 
 | Элемент | `system` | Значение |
 |---|---|---|
-| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` или `058-1-` и номер извещения |
+| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` или `058-1-` и номер извещения ИС ЭМИЗ |
+| `identifier[dmed]` | `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification` | `058-` и номер извещения DMED |
 | `subject.identifier` | `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` | `TEMP-` и номер в ИС ЭМИЗ |
 
 Примеры вызовов API см. в разделе [Быстрый старт](#quick-start) внизу этой страницы.

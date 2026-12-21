@@ -1,6 +1,6 @@
 > **Mashina tarjimasi, inson tomonidan tekshirilishi zarur.** Ushbu sahifa ingliz tilidan sun'iy intellekt yordamida avtomatik tarjima qilingan va hali muharrir tomonidan tekshirilmagan. Har qanday nomuvofiqlikda asl inglizcha versiya ustuvor hisoblanadi.
 
-IS EMIZ Condition - 058 yoki 058-1-shakl xabarnomasining yakuniy tashxisi, u xabarnoma IS EMIZda tasdiqlanganda yuboriladi. Profil [UZ Core Condition](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-condition.html) asosida qurilgan, shuning uchun Condition manzili orqali o'qiladi va qidiriladi. Subyekt - [UZ Core Patient](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-patient.html), ta'sirni tavsiflovchi [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) esa shu tashxisga havola qiladi. IS EMIZning qaysi maydoni qaysi elementga tushishi [moslashtirish sahifasida](is-emiz.html) ko'rsatilgan. Yaratishdan oldin bemorning shu XKT-10 kodli faol tashxislarini qidiring: boshqa tizim uni allaqachon yozgan bo'lsa, o'shani yangilang.
+IS EMIZ Condition - 058 yoki 058-1-shakl xabarnomasining yakuniy tashxisi, u xabarnoma IS EMIZ yoki DMEDda tasdiqlanganda yuboriladi. Profil [UZ Core Condition](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-condition.html) asosida qurilgan, shuning uchun Condition manzili orqali o'qiladi va qidiriladi. Subyekt - [UZ Core Patient](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-patient.html), ta'sirni tavsiflovchi [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) esa shu tashxisga havola qiladi. IS EMIZ yoki DMEDning qaysi maydoni qaysi elementga tushishi [moslashtirish sahifasida](is-emiz.html) ko'rsatilgan. Yaratishdan oldin bemorning shu XKT-10 kodli faol tashxislarini qidiring: boshqa tizim uni allaqachon yozgan bo'lsa, o'shani yangilang.
 
 ### Majburiy va Must Support ma'lumot elementlari
 
@@ -8,7 +8,7 @@ Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'
 
 #### Har bir IS EMIZ Condition quyidagilarga ega bo'lishi shart
 
-Har bir IS EMIZ Condition identifikatorlari orasida `use` qiymati `official` bo'lgan kamida bitta IS EMIZ xabarnoma raqami, `active` klinik holati, `confirmed` tasdiqlanish holati, `code` da tashxis, `subject` da bemor va `recordedDate` da tashxis tasdiqlangan sana bo'lishi shart. `subject` da yo Patient ga havola, yo `TEMP-` bilan boshlanadigan IS EMIZ vaqtinchalik identifikatori yuboriladi, ikkalasi birga emas.
+Har bir IS EMIZ Condition identifikatorlari orasida `use` qiymati `official` bo'lgan kamida bitta IS EMIZ yoki DMED xabarnoma raqami, `active` klinik holati, `confirmed` tasdiqlanish holati, `code` da tashxis, `subject` da bemor va `recordedDate` da tashxis tasdiqlangan sana bo'lishi shart. `subject` da yo Patient ga havola, yo `TEMP-` bilan boshlanadigan IS EMIZ vaqtinchalik identifikatori yuboriladi, ikkalasi birga emas.
 
 #### Har bir IS EMIZ Condition quyidagilarni qo'llab-quvvatlashi shart
 
@@ -21,7 +21,7 @@ Har bir IS EMIZ Condition identifikatorlari orasida `use` qiymati `official` bo'
 
 ### JSON ni bosqichma-bosqich qurish
 
-Quyidagi misollar eng kichik yaroqli tashxisdan xorijiy bemor tashxisigacha boradi. Mosini nusxalab, o'zgartiring. To'liq namunaviy nusxalar: 058-shakl bo'yicha [rotavirusli enterit](Condition-example-is-emiz-058-condition.html), 058-1-shakl bo'yicha [hayvon tishlashi](Condition-example-is-emiz-058-1-condition.html) va [xorijiy bemor](Condition-example-is-emiz-058-foreign-patient-condition.html).
+Quyidagi misollar eng kichik yaroqli tashxisdan xorijiy bemor tashxisigacha boradi. Mosini nusxalab, o'zgartiring. To'liq namunaviy nusxalar: 058-shakl bo'yicha [rotavirusli enterit](Condition-example-is-emiz-058-condition.html), 058-1-shakl bo'yicha [hayvon tishlashi](Condition-example-is-emiz-058-1-condition.html), [xorijiy bemor](Condition-example-is-emiz-058-foreign-patient-condition.html) va [DMED xabarnomasi](Condition-example-dmed-058-condition.html).
 
 #### Yuborilishi kerak bo'lgan eng kichik tashxis
 
@@ -189,7 +189,8 @@ Har bir identifikator `system` dagi URI bo'yicha aniqlanadi, shuning uchun u ayn
 
 | Element | `system` | Qiymat |
 |---|---|---|
-| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` yoki `058-1-` va xabarnoma raqami |
+| `identifier[isEmiz]` | `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz` | `058-` yoki `058-1-` va IS EMIZ xabarnoma raqami |
+| `identifier[dmed]` | `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification` | `058-` va DMED xabarnoma raqami |
 | `subject.identifier` | `https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp` | `TEMP-` va IS EMIZdagi raqam |
 
 API chaqiruvlari misollari uchun ushbu sahifaning pastidagi [Tez boshlash](#quick-start) bo'limiga qarang.
