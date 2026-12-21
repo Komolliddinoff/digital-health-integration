@@ -2,8 +2,6 @@
 
 #### Добавлено
 
-[DMED InventoryItem](StructureDefinition-dmed-inventory-item.html), [InventoryReport](StructureDefinition-dmed-inventory-report.html), [SupplyRequest](StructureDefinition-dmed-supply-request.html) и [SupplyDelivery](StructureDefinition-dmed-supply-delivery.html) передают складские данные DMED Sklad: партии с их складом и источником финансирования, снимки остатков после каждой операции, строки требований отделений и перемещения или возвраты между складами. Партии ссылаются на лекарственные средства из реестра Фармкомитета, уже загруженные в DHP. Количества указываются в [единицах упаковки](ValueSet-unit-of-package-vs.html) DMED. Каждый отчёт об остатках идентифицируется транзакцией DMED в новой системе имён [номеров отчётов об остатках](NamingSystem-uzb-inventory-report-number.html).
-
 [IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) и [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) моделируют подтверждённые эпидемиологические уведомления 058 и 058-1: подтверждённый диагноз по МКБ-10, ссылку на пациента или временную ссылку иностранного пациента, сведения о контакте с животным, источник заболевания и идентификатор уведомления ИС ЭМИЗ. Уведомления и иностранные пациенты идентифицируются в новых системах имён [уведомлений ИС ЭМИЗ](NamingSystem-is-emiz-notification.html) и [временных пациентов ИС ЭМИЗ](NamingSystem-is-emiz-temporary-patient.html).
 
 ### Версия 0.15.0

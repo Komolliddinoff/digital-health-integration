@@ -2,8 +2,6 @@
 
 #### Qo'shildi
 
-[DMED InventoryItem](StructureDefinition-dmed-inventory-item.html), [InventoryReport](StructureDefinition-dmed-inventory-report.html), [SupplyRequest](StructureDefinition-dmed-supply-request.html) va [SupplyDelivery](StructureDefinition-dmed-supply-delivery.html) DMED Sklad ombor ma'lumotlarini uzatadi: ombori va moliyalashtirish manbasi ko'rsatilgan partiyalar, har bir operatsiyadan keyingi qoldiq snapshotlari, bo'lim talabnomalari qatorlari hamda omborlar o'rtasidagi ko'chirish va qaytarishlar. Partiyalar DHP'ga allaqachon yuklangan Farmqo'mita reyestridagi dori vositalariga havola qiladi. Miqdorlar DMED [qadoq birliklari](ValueSet-unit-of-package-vs.html)da beriladi. Har bir qoldiq hisoboti yangi [qoldiq hisoboti raqamlari](NamingSystem-uzb-inventory-report-number.html) nomlar tizimida DMED tranzaksiyasi bilan identifikatsiya qilinadi.
-
 [IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) va [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) tasdiqlangan 058 va 058-1 shoshilinch epidemiologik xabarnomalarini modellashtiradi: tasdiqlangan XKT-10 tashxisi, bemorga yoki xorijiy bemorga vaqtinchalik havola, hayvon bilan kontakt tafsilotlari, kasallik manbai izohlari hamda IS EMIZ xabarnoma identifikatori. Xabarnomalar va xorijiy bemorlar yangi [IS EMIZ xabarnomalari](NamingSystem-is-emiz-notification.html) va [IS EMIZ vaqtinchalik bemorlari](NamingSystem-is-emiz-temporary-patient.html) nomlar tizimlarida identifikatsiya qilinadi.
 
 ### Versiya 0.15.0

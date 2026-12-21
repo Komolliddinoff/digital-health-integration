@@ -2,8 +2,6 @@
 
 #### Added
 
-[DMED InventoryItem](StructureDefinition-dmed-inventory-item.html), [InventoryReport](StructureDefinition-dmed-inventory-report.html), [SupplyRequest](StructureDefinition-dmed-supply-request.html) and [SupplyDelivery](StructureDefinition-dmed-supply-delivery.html) carry DMED Sklad warehouse data: stock lots with their warehouse and funding source, stock snapshots after each operation, department requisition lines and transfers or returns between warehouses. Stocked items reference Pharmacommittee registry medications already in DHP. Quantities use the DMED [package units](ValueSet-unit-of-package-vs.html). Each inventory report is identified by its DMED transaction in the new [inventory report number](NamingSystem-uzb-inventory-report-number.html) naming system.
-
 [IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) and [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) model confirmed 058 and 058-1 public health notifications: the confirmed ICD-10 diagnosis, patient or temporary foreign-patient reference, animal exposure details, disease-source notes and the IS EMIZ notification identifier. Notifications and foreign patients are identified in the new [IS EMIZ notification](NamingSystem-is-emiz-notification.html) and [IS EMIZ temporary patient](NamingSystem-is-emiz-temporary-patient.html) naming systems.
 
 ### Version 0.15.0
