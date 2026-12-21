@@ -142,6 +142,9 @@ jobs:
         run: |
           echo "::notice title=QA totals::errors $(jq -r .errs output/qa.json), warnings $(jq -r .warnings output/qa.json), broken links $(jq -r .links output/qa.json)"
           awk '/^== .* ==$/ {f=$0; next} /^(FATAL|ERROR|WARNING):/ && (tolower(f) ~ /emiz/ || tolower($0) ~ /emiz/) {print "::warning title=IS EMIZ QA::" f " " $0}' output/qa.txt
+          awk '/^== .* ==$/ {f=$2; next} /^WARNING:/ {n[f]++} END {for (k in n) print n[k], k}' output/qa.txt | sort -rn > /tmp/w.txt
+          echo "::notice title=Warnings by file::$(head -60 /tmp/w.txt | sed 's|fsh-generated/resources/||' | tr '\n' ';')"
+          echo "::notice title=Warnings in DMED warehouse files::$(grep -iE 'dmed-(inventory|supply|medication|dosage)|unit-of|inventory-report|financing' /tmp/w.txt | sed 's|fsh-generated/resources/||' | tr '\n' ';')"
 
       - name: Upload build resource diagnostics
         if: always()

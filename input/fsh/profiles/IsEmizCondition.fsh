@@ -58,7 +58,7 @@ Usage: #example
 * identifier[isEmiz].value = "058-273"
 * clinicalStatus = $condition-clinical#active
 * verificationStatus = $condition-verification-status#confirmed
-* code = $icd-10#A08.0 "Rotavirusli enterit"
+* code = $icd-10#A08.0 "Rotaviral enteritis"
 * subject = Reference(Patient/example-salim)
 * onsetDateTime = "2026-11-24"
 * recordedDate = "2026-12-03T17:05:12+05:00"
@@ -75,7 +75,7 @@ Usage: #example
 * identifier[isEmiz].value = "058-1-3"
 * clinicalStatus = $condition-clinical#active
 * verificationStatus = $condition-verification-status#confirmed
-* code = $icd-10#A82.9 "Yirtqich hayvon tishlashidan kelib chiqqan quturish"
+* code = $icd-10#A82.9 "Rabies, unspecified"
 * subject = Reference(Patient/example-salim)
 * onsetDateTime = "2026-11-20T09:40:00+05:00"
 * recordedDate = "2026-11-21T16:20:05+05:00"
@@ -92,7 +92,7 @@ Usage: #example
 * identifier[isEmiz].value = "058-274"
 * clinicalStatus = $condition-clinical#active
 * verificationStatus = $condition-verification-status#confirmed
-* code = $icd-10#A08.0 "Rotavirusli enterit"
+* code = $icd-10#A08.0 "Rotaviral enteritis"
 * subject.identifier.system = $is-emiz-temp-patient
 * subject.identifier.value = "TEMP-274"
 * onsetDateTime = "2026-11-25"
