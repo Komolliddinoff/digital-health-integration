@@ -2,7 +2,7 @@
 
 #### Added
 
-[IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) and [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) model confirmed 058 and 058-1 public health notifications: the confirmed ICD-10 diagnosis, patient or temporary foreign-patient reference, animal exposure details, disease-source notes and the IS EMIZ notification identifier. Notifications and foreign patients are identified in the new [IS EMIZ notification](NamingSystem-is-emiz-notification.html) and [IS EMIZ temporary patient](NamingSystem-is-emiz-temporary-patient.html) naming systems.
+[IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) and [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) model confirmed 058 and 058-1 public health notifications: the confirmed ICD-10 diagnosis, patient or temporary foreign-patient reference, animal exposure details, disease-source notes and the IS EMIZ notification identifier. Notifications and foreign patients are identified in the new [IS EMIZ notification](NamingSystem-is-emiz-notification.html) and [IS EMIZ temporary patient](NamingSystem-is-emiz-temporary-patient.html) naming systems. The [IS EMIZ](is-emiz.html) page describes how the notification fields map to these resources and when they are sent.
 
 ### Version 0.15.0
 

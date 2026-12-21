@@ -136,6 +136,8 @@ pages:
     title: Cancer
   hepatitis.md:
     title: Hepatitis
+  is-emiz.md:
+    title: Infectious Disease Notifications (IS EMIZ)
   prescription.md:
     title: Prescription
   blood-service.md:

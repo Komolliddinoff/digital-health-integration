@@ -1,0 +1,36 @@
+{
+  "resourceType": "AdverseEvent",
+  "language": "uz",
+  "meta": {
+    "profile": [
+      "https://dhp.uz/fhir/integrations/StructureDefinition/is-emiz-adverseevent"
+    ]
+  },
+  "identifier": [
+    {
+      "system": "https://dhp.uz/fhir/core/sid/doc/uz/is-emiz",
+      "value": "058-273",
+      "use": "official"
+    }
+  ],
+  "status": "completed",
+  "actuality": "actual",
+  "subject": {
+    "reference": "Patient/example-salim"
+  },
+  "resultingEffect": [
+    {
+      "reference": "Condition/example-is-emiz-058-condition"
+    }
+  ],
+  "recordedDate": "2026-12-03T17:05:12+05:00",
+  "note": [
+    {
+      "text": "Bog‘cha oshxonasidagi sut mahsuloti"
+    },
+    {
+      "time": "2026-12-07",
+      "text": "Epidemiolog: maktab oshxonasiga 03.12 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi"
+    }
+  ]
+}

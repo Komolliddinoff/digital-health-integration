@@ -2,7 +2,7 @@
 
 #### Qo'shildi
 
-[IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) va [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) tasdiqlangan 058 va 058-1 shoshilinch epidemiologik xabarnomalarini modellashtiradi: tasdiqlangan XKT-10 tashxisi, bemorga yoki xorijiy bemorga vaqtinchalik havola, hayvon bilan kontakt tafsilotlari, kasallik manbai izohlari hamda IS EMIZ xabarnoma identifikatori. Xabarnomalar va xorijiy bemorlar yangi [IS EMIZ xabarnomalari](NamingSystem-is-emiz-notification.html) va [IS EMIZ vaqtinchalik bemorlari](NamingSystem-is-emiz-temporary-patient.html) nomlar tizimlarida identifikatsiya qilinadi.
+[IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) va [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) tasdiqlangan 058 va 058-1 shoshilinch epidemiologik xabarnomalarini modellashtiradi: tasdiqlangan XKT-10 tashxisi, bemorga yoki xorijiy bemorga vaqtinchalik havola, hayvon bilan kontakt tafsilotlari, kasallik manbai izohlari hamda IS EMIZ xabarnoma identifikatori. Xabarnomalar va xorijiy bemorlar yangi [IS EMIZ xabarnomalari](NamingSystem-is-emiz-notification.html) va [IS EMIZ vaqtinchalik bemorlari](NamingSystem-is-emiz-temporary-patient.html) nomlar tizimlarida identifikatsiya qilinadi. [IS EMIZ](is-emiz.html) sahifasida xabarnoma maydonlari bu resurslarga qanday moslashtirilishi va ular qachon yuborilishi tasvirlangan.
 
 ### Versiya 0.15.0
 

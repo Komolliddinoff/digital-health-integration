@@ -145,6 +145,18 @@ jobs:
           awk '/^== .* ==$/ {f=$2; next} /^WARNING:/ {n[f]++} END {for (k in n) print n[k], k}' output/qa.txt | sort -rn > /tmp/w.txt
           echo "::notice title=Warnings by file::$(head -60 /tmp/w.txt | sed 's|fsh-generated/resources/||' | tr '\n' ';')"
           echo "::notice title=Warnings in DMED warehouse files::$(grep -iE 'dmed-(inventory|supply|medication|dosage)|unit-of|inventory-report|financing' /tmp/w.txt | sed 's|fsh-generated/resources/||' | tr '\n' ';')"
+      - name: Validate JSON samples from the profile pages and check rendered pages
+        if: always() && hashFiles('output/package.tgz') != ''
+        run: |
+          curl -fsSL --retry 4 -o /tmp/v.jar https://github.com/hapifhir/org.hl7.fhir.core/releases/latest/download/validator_cli.jar
+          java -Xmx6g -jar /tmp/v.jar ci-json/*.json -version 5.0 -ig output/package.tgz -tx https://tx.fhir.org > /tmp/val.txt 2>&1 || true
+          echo "::notice title=JSON samples::$(grep -E 'Success|FAILURE|Error @|Warning @|rror:|xception' /tmp/val.txt | cut -c1-400 | head -40 | tr '\n' ';')"
+          for l in en ru uz; do f=output/$l/is-emiz.html; echo "$l tables=$(grep -o '<table' $f | wc -l) svg=$(grep -c '<svg' $f)"; done > /tmp/pg.txt 2>&1 || true
+          for l in en ru uz; do for p in condition adverseevent; do f=output/$l/StructureDefinition-is-emiz-$p.html; echo "$l $p quickstart=$(grep -c 'id=.quick-start' $f) json=$(grep -c 'language-json' $f)"; done; done >> /tmp/pg.txt 2>&1 || true
+          echo "::notice title=Rendered pages::$(tr '\n' ';' < /tmp/pg.txt)"
+          python3 .claude/skills/dhp-mapping-page/scripts/check-mapping-page.py is-emiz > /tmp/ck.txt 2>&1 || true
+          echo "::notice title=Mapping page checker::$(tr '\n' ';' < /tmp/ck.txt)"
+          echo "::notice title=Broken links::$(grep -iE 'emiz' output/qa.html | grep -iE 'link|cannot be resolved' | sed 's/<[^>]*>//g' | cut -c1-300 | head -5 | tr '\n' ';')"
 
       - name: Upload build resource diagnostics
         if: always()

@@ -59,6 +59,7 @@ Usage: #example
 * clinicalStatus = $condition-clinical#active
 * verificationStatus = $condition-verification-status#confirmed
 * code = $icd-10#A08.0 "Rotaviral enteritis"
+* code.text = "Rotavirusli enterit"
 * subject = Reference(Patient/example-salim)
 * onsetDateTime = "2026-11-24"
 * recordedDate = "2026-12-03T17:05:12+05:00"
@@ -93,6 +94,7 @@ Usage: #example
 * clinicalStatus = $condition-clinical#active
 * verificationStatus = $condition-verification-status#confirmed
 * code = $icd-10#A08.0 "Rotaviral enteritis"
+* code.text = "Rotavirusli enterit"
 * subject.identifier.system = $is-emiz-temp-patient
 * subject.identifier.value = "TEMP-274"
 * onsetDateTime = "2026-11-25"

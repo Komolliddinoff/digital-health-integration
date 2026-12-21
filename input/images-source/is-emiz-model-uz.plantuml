@@ -1,0 +1,16 @@
+@startuml is-emiz-model-uz
+hide circle
+hide empty members
+title IS EMIZ xabarnomasi yozuvi qanday tuzilgan
+
+class Patient [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-patient.html{UZ Core Patient profilini ochish}]]
+class IsEmizCondition [[StructureDefinition-is-emiz-condition.html{IsEmizCondition profilini ochish}]] #E8F0FE
+class IsEmizAdverseEvent [[StructureDefinition-is-emiz-adverseevent.html{IsEmizAdverseEvent profilini ochish}]] #E8F0FE
+
+Patient "0..1" <-- "0..*" IsEmizCondition : « subject »
+Patient "0..1" <-- "0..*" IsEmizAdverseEvent : « subject »
+IsEmizAdverseEvent "0..*" --> "1..*" IsEmizCondition : « resultingEffect »
+
+caption \nKlinik graf: diagramma o'qilishi oson bo'lishi uchun tashkilotlar, tibbiyot xodimlari\nva boshqa ishtirokchilarga havolalar ko'rsatilmagan.
+
+@enduml

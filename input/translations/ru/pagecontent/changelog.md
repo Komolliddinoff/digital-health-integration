@@ -2,7 +2,7 @@
 
 #### Добавлено
 
-[IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) и [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) моделируют подтверждённые эпидемиологические уведомления 058 и 058-1: подтверждённый диагноз по МКБ-10, ссылку на пациента или временную ссылку иностранного пациента, сведения о контакте с животным, источник заболевания и идентификатор уведомления ИС ЭМИЗ. Уведомления и иностранные пациенты идентифицируются в новых системах имён [уведомлений ИС ЭМИЗ](NamingSystem-is-emiz-notification.html) и [временных пациентов ИС ЭМИЗ](NamingSystem-is-emiz-temporary-patient.html).
+[IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) и [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) моделируют подтверждённые эпидемиологические уведомления 058 и 058-1: подтверждённый диагноз по МКБ-10, ссылку на пациента или временную ссылку иностранного пациента, сведения о контакте с животным, источник заболевания и идентификатор уведомления ИС ЭМИЗ. Уведомления и иностранные пациенты идентифицируются в новых системах имён [уведомлений ИС ЭМИЗ](NamingSystem-is-emiz-notification.html) и [временных пациентов ИС ЭМИЗ](NamingSystem-is-emiz-temporary-patient.html). На странице [ИС ЭМИЗ](is-emiz.html) описано, как поля извещения сопоставляются с этими ресурсами и когда они передаются.
 
 ### Версия 0.15.0
 
