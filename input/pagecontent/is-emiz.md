@@ -98,7 +98,7 @@ The doctor's probable cause cannot be edited after the notification is sent. The
 
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
-| Information about the source of the disease (card: `diseaseSourceInfo`) | - | `Epidemiolog: maktab oshxonasiga 03.12 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi` | new `note.text`, with the prefix `Epidemiolog: ` |
+| Information about the source of the disease (card: `diseaseSourceInfo`) | - | `Epidemiolog: bog‘cha oshxonasiga 22.11 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi` | new `note.text`, with the prefix `Epidemiolog: ` |
 | Date the card was completed (card: `completedDate`) | - | `2026-12-07` | `note.time` of the same note |
 
 Read the AdverseEvent, add the note after the existing ones and send the whole resource back with `PUT` and `If-Match`. Nothing else in it changes. If several cards are attached, each approved card adds its own note. If the card was approved before the notification, the note is included when the AdverseEvent is created. A card without information about the source sends nothing.

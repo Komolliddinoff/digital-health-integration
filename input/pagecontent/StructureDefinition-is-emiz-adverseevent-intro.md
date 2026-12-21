@@ -93,7 +93,7 @@ The first `note` is the probable cause the doctor entered. The second is added w
     },
     {
       "time": "2026-12-07",
-      "text": "Epidemiolog: maktab oshxonasiga 03.12 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi"
+      "text": "Epidemiolog: bog‘cha oshxonasiga 22.11 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi"
     }
   ]
 }

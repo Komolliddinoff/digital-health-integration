@@ -100,7 +100,7 @@ DHP не ищет повторяющиеся диагнозы, поэтому п
 
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
-| Сведения об источнике заболевания (карта: `diseaseSourceInfo`) | - | `Epidemiolog: maktab oshxonasiga 03.12 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi` | новый `note.text` с префиксом `Epidemiolog: ` |
+| Сведения об источнике заболевания (карта: `diseaseSourceInfo`) | - | `Epidemiolog: bog‘cha oshxonasiga 22.11 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi` | новый `note.text` с префиксом `Epidemiolog: ` |
 | Дата завершения карты (карта: `completedDate`) | - | `2026-12-07` | `note.time` того же примечания |
 
 Прочитайте AdverseEvent, добавьте примечание после существующих и отправьте ресурс целиком через `PUT` с `If-Match`. Остальное в нём не меняется. Если прикреплено несколько карт, каждая утверждённая карта добавляет своё примечание. Если карта утверждена раньше извещения, примечание включается сразу при создании AdverseEvent. По карте без сведений об источнике ничего не передаётся.

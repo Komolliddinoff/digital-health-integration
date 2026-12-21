@@ -8,7 +8,7 @@ Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'
 
 #### Har bir IS EMIZ Condition quyidagilarga ega bo'lishi shart
 
-Har bir IS EMIZ Condition identifikatorlari orasida `use` qiymati `official` bo'lgan bitta IS EMIZ xabarnoma raqami, `active` klinik holati, `confirmed` tasdiqlanish holati, `code` da tashxis, `subject` da bemor va `recordedDate` da tashxis tasdiqlangan sana bo'lishi shart. `subject` da yo Patient ga havola, yo `TEMP-` bilan boshlanadigan IS EMIZ vaqtinchalik identifikatori yuboriladi, ikkalasi birga emas.
+Har bir IS EMIZ Condition identifikatorlari orasida `use` qiymati `official` bo'lgan kamida bitta IS EMIZ xabarnoma raqami, `active` klinik holati, `confirmed` tasdiqlanish holati, `code` da tashxis, `subject` da bemor va `recordedDate` da tashxis tasdiqlangan sana bo'lishi shart. `subject` da yo Patient ga havola, yo `TEMP-` bilan boshlanadigan IS EMIZ vaqtinchalik identifikatori yuboriladi, ikkalasi birga emas.
 
 #### Har bir IS EMIZ Condition quyidagilarni qo'llab-quvvatlashi shart
 

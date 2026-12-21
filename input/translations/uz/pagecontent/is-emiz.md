@@ -100,7 +100,7 @@ Shifokor yozgan taxminiy sababni xabarnoma yuborilgandan keyin tahrirlab bo'lmay
 
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
-| Kasallik manbai haqida ma'lumot (karta: `diseaseSourceInfo`) | - | `Epidemiolog: maktab oshxonasiga 03.12 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi` | yangi `note.text`, `Epidemiolog: ` prefiksi bilan |
+| Kasallik manbai haqida ma'lumot (karta: `diseaseSourceInfo`) | - | `Epidemiolog: bog‘cha oshxonasiga 22.11 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi` | yangi `note.text`, `Epidemiolog: ` prefiksi bilan |
 | Karta yakunlangan sana (karta: `completedDate`) | - | `2026-12-07` | shu izohning `note.time` elementi |
 
 AdverseEvent ni o'qing, izohni mavjudlaridan keyin qo'shing va resursni to'liq holda `PUT` va `If-Match` bilan qaytaring. Undagi boshqa hech narsa o'zgarmaydi. Bir nechta karta biriktirilgan bo'lsa, har bir tasdiqlangan karta o'z izohini qo'shadi. Karta xabarnomadan oldin tasdiqlangan bo'lsa, izoh AdverseEvent yaratilayotganda birga yuboriladi. Manba haqida ma'lumot yozilmagan karta bo'yicha hech narsa yuborilmaydi.

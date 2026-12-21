@@ -14,7 +14,7 @@ Description: "UZ Core Condition profile for an infectious disease diagnosis conf
 * identifier ^slicing.rules = #open
 * identifier ^slicing.description = "Identifiers for source system records"
 * identifier ^slicing.ordered = false
-* identifier contains isEmiz 1..1 MS
+* identifier contains isEmiz 1..* MS
 * identifier[isEmiz].system 1..1
 * identifier[isEmiz].system = $is-emiz
 * identifier[isEmiz].use 1..1

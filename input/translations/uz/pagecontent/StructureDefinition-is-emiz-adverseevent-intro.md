@@ -95,7 +95,7 @@ Birinchi `note` - shifokor yozgan taxminiy sabab. Ikkinchisi epidemiologik karta
     },
     {
       "time": "2026-12-07",
-      "text": "Epidemiolog: maktab oshxonasiga 03.12 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi"
+      "text": "Epidemiolog: bog‘cha oshxonasiga 22.11 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi"
     }
   ]
 }

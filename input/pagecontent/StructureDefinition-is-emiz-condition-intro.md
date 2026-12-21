@@ -6,7 +6,7 @@ The elements below must always be present (mandatory) or must be supported when 
 
 #### Each IS EMIZ Condition Must Have
 
-Every IS EMIZ Condition must carry exactly one IS EMIZ notification number among its identifiers, with `use` `official`, the clinical status `active`, the verification status `confirmed`, the diagnosis in `code`, the patient in `subject` and the date the diagnosis was confirmed in `recordedDate`. `subject` is either a reference to the Patient or a temporary IS EMIZ identifier that starts with `TEMP-`, not both.
+Every IS EMIZ Condition must carry at least one IS EMIZ notification number among its identifiers, with `use` `official`, the clinical status `active`, the verification status `confirmed`, the diagnosis in `code`, the patient in `subject` and the date the diagnosis was confirmed in `recordedDate`. `subject` is either a reference to the Patient or a temporary IS EMIZ identifier that starts with `TEMP-`, not both.
 
 #### Each IS EMIZ Condition Must Support
 

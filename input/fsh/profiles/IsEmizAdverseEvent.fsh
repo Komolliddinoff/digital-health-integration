@@ -65,7 +65,7 @@ Usage: #example
 * recordedDate = "2026-12-03T17:05:12+05:00"
 * note[0].text = "Bog‘cha oshxonasidagi sut mahsuloti"
 * note[1].time = "2026-12-07"
-* note[1].text = "Epidemiolog: maktab oshxonasiga 03.12 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi"
+* note[1].text = "Epidemiolog: bog‘cha oshxonasiga 22.11 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi"
 
 
 
