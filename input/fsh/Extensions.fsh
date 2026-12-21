@@ -184,3 +184,15 @@ Context: Condition
 * value[x] 1..1
 * value[x] only CodeableConcept
 * valueCodeableConcept from DispensaryDiseaseEpisodicityVS (required)
+
+// eligibility: revision of the source data parts a resource is built from
+Extension: EligibilityPartRevision
+Id: eligibility-part-revision
+Title: "Eligibility Part Revision"
+Description: "Internal synchronization mark written by the DHP preferential hospitalization (eligibility) service. Other systems should not set it and can ignore it. The service builds DHP resources from source data that arrives in separate parts, and marks each resource with the revision of every part it was built from, one repetition per part, as `{part}:{hash}`. `{part}` is `order` (the state-funded referral), `form066` (the discharge card), `surgeries` or `treatment-courses`, and `{hash}` is the hash of that part as received. Before the Form 066 document is assembled, these marks are compared with the latest part revisions, so the document is built only from up-to-date resources."
+Context: DomainResource
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only string
+* value[x] ^short = "{part}:{hash}, where part is order, form066, surgeries or treatment-courses"

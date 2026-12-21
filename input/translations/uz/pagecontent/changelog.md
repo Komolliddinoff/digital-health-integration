@@ -4,6 +4,8 @@
 
 [IS EMIZ Condition](StructureDefinition-is-emiz-condition.html) va [IS EMIZ AdverseEvent](StructureDefinition-is-emiz-adverseevent.html) tasdiqlangan 058 va 058-1 shoshilinch epidemiologik xabarnomalarini modellashtiradi: tasdiqlangan XKT-10 tashxisi, bemorga yoki xorijiy bemorga vaqtinchalik havola, hayvon bilan kontakt tafsilotlari, kasallik manbai izohlari hamda IS EMIZ xabarnoma identifikatori. Xabarnomalar va xorijiy bemorlar yangi [IS EMIZ xabarnomalari](NamingSystem-is-emiz-notification.html) va [IS EMIZ vaqtinchalik bemorlari](NamingSystem-is-emiz-temporary-patient.html) nomlar tizimlarida identifikatsiya qilinadi. [IS EMIZ](is-emiz.html) sahifasida xabarnoma maydonlari bu resurslarga qanday moslashtirilishi va ular qachon yuborilishi tasvirlangan.
 
+Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
+
 ### Versiya 0.15.0
 
 #### Qo'shildi

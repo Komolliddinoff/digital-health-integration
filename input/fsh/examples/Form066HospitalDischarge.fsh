@@ -108,6 +108,7 @@ Instance: composition-066-001
 InstanceOf: Form066HospitalDischargeComposition
 Usage: #inline
 * language = #en
+* extension[EligibilityPartRevision].valueString = "form066:9f2c4e7a1b3d5f60718293a4b5c6d7e8f9012345a6b7c8d9e0f1a2b3c4d5e6f7"
 * identifier[0].system = "urn:ietf:rfc:3986"
 * identifier[=].value = "urn:uuid:861f9511-f30c-52e5-b827-557766550666"
 * identifier[+].system = "https://dhp.uz/fhir/core/sid/doc/uz/form-number"
