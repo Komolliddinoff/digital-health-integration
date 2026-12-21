@@ -154,6 +154,7 @@ jobs:
           for l in en ru uz; do f=output/$l/is-emiz.html; echo "$l tables=$(grep -o '<table' $f | wc -l) svg=$(grep -c '<svg' $f)"; done > /tmp/pg.txt 2>&1 || true
           for l in en ru uz; do for p in condition adverseevent; do f=output/$l/StructureDefinition-is-emiz-$p.html; echo "$l $p quickstart=$(grep -c 'id=.quick-start' $f) json=$(grep -c 'language-json' $f)"; done; done >> /tmp/pg.txt 2>&1 || true
           echo "::notice title=Rendered pages::$(tr '\n' ';' < /tmp/pg.txt)"
+          python3 -c "import re,gzip,base64;s=re.search(r'<svg.*?</svg>',open('output/uz/is-emiz.html',encoding='utf-8').read(),re.S).group(0);b=base64.b64encode(gzip.compress(s.encode())).decode();[print('::notice title=SVG%d::%s' % (i//3500,b[i:i+3500])) for i in range(0,len(b),3500)]" || true
           python3 .claude/skills/dhp-mapping-page/scripts/check-mapping-page.py is-emiz > /tmp/ck.txt 2>&1 || true
           echo "::notice title=Mapping page checker::$(tr '\n' ';' < /tmp/ck.txt)"
           echo "::notice title=Broken links::$(grep -iE 'emiz' output/qa.html | grep -iE 'link|cannot be resolved' | sed 's/<[^>]*>//g' | cut -c1-300 | head -5 | tr '\n' ';')"

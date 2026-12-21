@@ -9,7 +9,7 @@ class IsEmizAdverseEvent [[StructureDefinition-is-emiz-adverseevent.html{Отк�
 
 Patient "0..1" <-- "0..*" IsEmizCondition : « subject »
 Patient "0..1" <-- "0..*" IsEmizAdverseEvent : « subject »
-IsEmizAdverseEvent "0..*" --> "1..*" IsEmizCondition : « resultingEffect »
+IsEmizAdverseEvent "0..*" -right-> "1..*" IsEmizCondition : « resultingEffect »
 
 caption \nКлинический граф: ссылки на организации, медработников и других участников\nне показаны, чтобы схема оставалась читаемой.
 
