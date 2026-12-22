@@ -22,7 +22,7 @@ Har bir IS EMIZ AdverseEvent identifikatorlari orasida `use` qiymati `official` 
 
 ### JSON ni bosqichma-bosqich qurish
 
-Quyidagi misollar eng kichik yaroqli yozuvdan hayvon tishlashigacha boradi. Mosini nusxalab, o'zgartiring. To'liq namunaviy nusxalar: 058-shakl bo'yicha [infeksiya manbai](AdverseEvent-example-is-emiz-058-adverse-event.html), 058-1-shakl bo'yicha [hayvon bilan kontakt](AdverseEvent-example-is-emiz-058-1-adverse-event.html), [xorijiy bemor](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html) va [DMED xabarnomasi](AdverseEvent-example-dmed-058-adverseevent.html).
+Quyidagi misollar eng kichik yaroqli yozuvdan hayvon tishlashigacha boradi. Mosini nusxalab, o'zgartiring. To'liq namunaviy nusxalar: 058-shakl bo'yicha [infeksiya manbai](AdverseEvent-example-is-emiz-058-adverseevent.html), 058-1-shakl bo'yicha [hayvon bilan kontakt](AdverseEvent-example-is-emiz-058-1-adverseevent.html), [xorijiy bemor](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html) va [DMED xabarnomasi](AdverseEvent-example-dmed-058-adverseevent.html).
 
 #### Yuborilishi kerak bo'lgan eng kichik yozuv
 

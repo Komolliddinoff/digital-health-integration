@@ -49,8 +49,8 @@ Example: [example-is-emiz-058-condition](Condition-example-is-emiz-058-condition
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
 | Notification number (`id`) | [NamingSystem](NamingSystem-is-emiz-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz`, value `058-273` or `058-1-3`, use `official` | `identifier[isEmiz]` |
-| Clinical status | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (fixed) | `clinicalStatus` |
-| Notification approved (`status` = `APPROVED`) | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (fixed) | `verificationStatus` |
+| Clinical status | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (Active, fixed) | `clinicalStatus` |
+| Notification approved (`status` = `APPROVED`) | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (Confirmed, fixed) | `verificationStatus` |
 | Final diagnosis code (`diagnosisInfo.finalIcd10Code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A08.0` (Rotaviral enteritis) | `code.coding` |
 | Final diagnosis name (`diagnosisInfo.finalIcd10Name`) | - | `Rotavirusli enterit` | `code.text` |
 | Patient | - | reference to [Patient](#finding-the-patient) or a temporary identifier | `subject` |
@@ -75,13 +75,13 @@ What the disease is linked to: the probable source of the infection for Form 058
 
 Profile: [IsEmizAdverseEvent](StructureDefinition-is-emiz-adverseevent.html)
 
-Example: [example-is-emiz-058-adverse-event](AdverseEvent-example-is-emiz-058-adverse-event.html) (Form 058), [example-is-emiz-058-1-adverse-event](AdverseEvent-example-is-emiz-058-1-adverse-event.html) (Form 058-1)
+Example: [example-is-emiz-058-adverseevent](AdverseEvent-example-is-emiz-058-adverseevent.html) (Form 058), [example-is-emiz-058-1-adverseevent](AdverseEvent-example-is-emiz-058-1-adverseevent.html) (Form 058-1)
 
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
 | Notification number (`id`) | [NamingSystem](NamingSystem-is-emiz-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz`, value `058-273` or `058-1-3`, use `official` | `identifier[isEmiz]` |
-| Status | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (fixed) | `status` |
-| Actual or potential event | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (fixed) | `actuality` |
+| Status | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (Completed, fixed) | `status` |
+| Actual or potential event | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (Adverse Event, fixed) | `actuality` |
 | Patient | - | reference to [Patient](#finding-the-patient) or a temporary identifier | `subject` |
 | Diagnosis | - | reference to [Condition](#recording-the-diagnosis) | `resultingEffect` |
 | Date and time of approval (`approvalInfo.approvedAt`) | - | `2026-12-03T17:05:12+05:00` | `recordedDate` |
@@ -144,8 +144,8 @@ The [temporary identifier](NamingSystem-is-emiz-temporary-patient.html) is assig
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
 | Notification number (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, value `058-4`, use `official` | `identifier[dmed]` |
-| Clinical status | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (fixed) | `clinicalStatus` |
-| Form approved | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (fixed) | `verificationStatus` |
+| Clinical status | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (Active, fixed) | `clinicalStatus` |
+| Form approved | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (Confirmed, fixed) | `verificationStatus` |
 | Final diagnosis code (`data.final_diagnosis.code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A02.0` (Salmonella enteritis) | `code.coding` |
 | Final diagnosis name (`data.final_diagnosis.title`) | - | `Salmonellali enterit` | `code.text`, without the `A02.0: ` prefix DMED puts before the name |
 | Patient | - | reference to [Patient](#dmed-patient) | `subject` |
@@ -161,8 +161,8 @@ The search for an existing diagnosis and the rules for updating it are [the same
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
 | Notification number (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, value `058-4`, use `official` | `identifier[dmed]` |
-| Status | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (fixed) | `status` |
-| Actual or potential event | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (fixed) | `actuality` |
+| Status | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (Completed, fixed) | `status` |
+| Actual or potential event | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (Adverse Event, fixed) | `actuality` |
 | Patient | - | reference to [Patient](#dmed-patient) | `subject` |
 | Diagnosis | - | reference to [Condition](#dmed-diagnosis) | `resultingEffect` |
 | Date of the final diagnosis (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |

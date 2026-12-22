@@ -3,11 +3,10 @@ Parent: UZCoreCondition
 Id: is-emiz-condition
 Title: "IS EMIZ Condition"
 Description: "UZ Core Condition profile for an infectious disease diagnosis confirmed by a Form 058 or 058-1 public health notification from IS EMIZ or DMED."
-* ^status = #active
+* ^status = #draft
 * ^experimental = true
-* ^publisher = "Uzinfocom"
-* obeys is-emiz-con-subject-1
-* obeys is-emiz-con-identifier-1
+* obeys is-emiz-con-1
+* obeys is-emiz-con-2
 
 * identifier 1..* MS
 * identifier ^slicing.discriminator.type = #value
@@ -29,7 +28,6 @@ Description: "UZ Core Condition profile for an infectious disease diagnosis conf
 * identifier[dmed].use = #official
 * identifier[dmed].value 1..1
 
-* clinicalStatus 1..1 MS
 * clinicalStatus = $condition-clinical#active
 * verificationStatus 1..1 MS
 * verificationStatus = $condition-verification-status#confirmed
@@ -37,31 +35,28 @@ Description: "UZ Core Condition profile for an infectious disease diagnosis conf
 * code 1..1 MS
 * code from $condition-code-vs (extensible)
 
-* subject 1..1 MS
-* subject only Reference(UZCorePatient)
-* subject.reference 0..1 MS
-* subject.identifier 0..1 MS
+* subject.reference MS
+* subject.identifier MS
 * subject.identifier.system 1..1 MS
 * subject.identifier.system = $is-emiz-temp-patient
 * subject.identifier.value 1..1 MS
 
-* onset[x] MS
 * onset[x] only dateTime
 * recordedDate 1..1 MS
 
-Invariant: is-emiz-con-subject-1
+Invariant: is-emiz-con-1
 Description: "Subject must use a Patient reference or an IS EMIZ TEMP-{id} logical identifier"
 Severity: #error
 Expression: "subject.reference.exists() xor (subject.identifier.exists() and subject.identifier.system = 'https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp' and subject.identifier.value.startsWith('TEMP-'))"
 
-Invariant: is-emiz-con-identifier-1
+Invariant: is-emiz-con-2
 Description: "At least one identifier must be an IS EMIZ or a DMED notification number"
 Severity: #error
 Expression: "identifier.where(system = 'https://dhp.uz/fhir/core/sid/doc/uz/is-emiz' or system = 'https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification').exists()"
 
 Instance: example-is-emiz-058-condition
 InstanceOf: IsEmizCondition
-Title: "Example IS EMIZ 058 Condition"
+Title: "Example IS EMIZ Condition - Form 058 Notification"
 Description: "Confirmed rotavirus enteritis reported by IS EMIZ notification 058-273."
 Usage: #example
 
@@ -79,7 +74,7 @@ Usage: #example
 
 Instance: example-is-emiz-058-1-condition
 InstanceOf: IsEmizCondition
-Title: "Example IS EMIZ 058-1 Condition"
+Title: "Example IS EMIZ Condition - Form 058-1 Animal Bite"
 Description: "Confirmed diagnosis reported by IS EMIZ notification 058-1-3 after an animal bite."
 Usage: #example
 

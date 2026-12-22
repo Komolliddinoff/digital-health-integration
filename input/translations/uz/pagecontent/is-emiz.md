@@ -77,7 +77,7 @@ Kasallik nima bilan bog'liqligi: 058-shaklda infeksiyaning taxminiy manbai, 058-
 
 Profil: [IsEmizAdverseEvent](StructureDefinition-is-emiz-adverseevent.html)
 
-Misol: [example-is-emiz-058-adverse-event](AdverseEvent-example-is-emiz-058-adverse-event.html) (058-shakl), [example-is-emiz-058-1-adverse-event](AdverseEvent-example-is-emiz-058-1-adverse-event.html) (058-1-shakl)
+Misol: [example-is-emiz-058-adverseevent](AdverseEvent-example-is-emiz-058-adverseevent.html) (058-shakl), [example-is-emiz-058-1-adverseevent](AdverseEvent-example-is-emiz-058-1-adverseevent.html) (058-1-shakl)
 
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
@@ -146,8 +146,8 @@ DMED bemorni yaratmaydi va o'zgartirmaydi. Bemor JShShIR bo'yicha, JShShIR bo'sh
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
 | Xabarnoma raqami (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, qiymat `058-4`, use `official` | `identifier[dmed]` |
-| Klinik holat | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (o'zgarmas) | `clinicalStatus` |
-| Shakl tasdiqlangan | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (o'zgarmas) | `verificationStatus` |
+| Klinik holat | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (Faol, o'zgarmas) | `clinicalStatus` |
+| Shakl tasdiqlangan | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (Tasdiqlangan, o'zgarmas) | `verificationStatus` |
 | Yakuniy tashxis kodi (`data.final_diagnosis.code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A02.0` (Salmonella enteritis) | `code.coding` |
 | Yakuniy tashxis nomi (`data.final_diagnosis.title`) | - | `Salmonellali enterit` | `code.text`, DMED nom oldiga qo'yadigan `A02.0: ` prefiksisiz |
 | Bemor | - | [Patient](#dmed-patient) ga havola | `subject` |
@@ -163,8 +163,8 @@ Mavjud tashxisni qidirish va yangilash qoidalari [IS EMIZdagi bilan bir xil](#re
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
 | Xabarnoma raqami (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, qiymat `058-4`, use `official` | `identifier[dmed]` |
-| Holat | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (o'zgarmas) | `status` |
-| Haqiqiy yoki ehtimoliy hodisa | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (o'zgarmas) | `actuality` |
+| Holat | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (Yakunlangan, o'zgarmas) | `status` |
+| Haqiqiy yoki ehtimoliy hodisa | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (Nojo‘ya hodisa, o'zgarmas) | `actuality` |
 | Bemor | - | [Patient](#dmed-patient) ga havola | `subject` |
 | Tashxis | - | [Condition](#dmed-diagnosis) ga havola | `resultingEffect` |
 | Yakuniy tashxis qo'yilgan sana (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |

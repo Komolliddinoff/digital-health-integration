@@ -205,7 +205,6 @@ Usage: #definition
 * name = "DmedNotificationSystem"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * date = "2026-12-21"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
@@ -223,7 +222,6 @@ Usage: #definition
 * name = "IsEmizNotificationSystem"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "IS EMIZ"
 * date = "2026-12-21"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
@@ -241,7 +239,6 @@ Usage: #definition
 * name = "IsEmizTemporaryPatientSystem"
 * status = #active
 * kind = #identifier
-* publisher = "Uzinfocom"
 * responsible = "IS EMIZ"
 * date = "2026-12-21"
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"

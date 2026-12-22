@@ -3,11 +3,10 @@ Parent: UZCoreAdverseEvent
 Id: is-emiz-adverseevent
 Title: "IS EMIZ AdverseEvent"
 Description: "UZ Core AdverseEvent profile for exposure or disease-source information confirmed by a Form 058 or 058-1 public health notification from IS EMIZ or DMED."
-* ^status = #active
+* ^status = #draft
 * ^experimental = true
-* ^publisher = "Uzinfocom"
-* obeys is-emiz-ae-subject-1
-* obeys is-emiz-ae-identifier-1
+* obeys is-emiz-ae-1
+* obeys is-emiz-ae-2
 
 * identifier 1..* MS
 * identifier ^slicing.discriminator.type = #value
@@ -29,39 +28,34 @@ Description: "UZ Core AdverseEvent profile for exposure or disease-source inform
 * identifier[dmed].use = #official
 * identifier[dmed].value 1..1
 
-* status 1..1 MS
 * status = $event-status#completed
-* actuality 1..1 MS
 * actuality = $adverse-event-actuality#actual
 
-* subject 1..1 MS
 * subject only Reference(UZCorePatient)
-* subject.reference 0..1 MS
-* subject.identifier 0..1 MS
+* subject.reference MS
+* subject.identifier MS
 * subject.identifier.system 1..1 MS
 * subject.identifier.system = $is-emiz-temp-patient
 * subject.identifier.value 1..1 MS
 
-* occurrence[x] 0..1 MS
 * occurrence[x] only dateTime
 * recordedDate 1..1 MS
 * resultingEffect 1..* MS
 * resultingEffect only Reference(UZCoreCondition)
-* note 0..* MS
 
-Invariant: is-emiz-ae-subject-1
+Invariant: is-emiz-ae-1
 Description: "Subject must use a Patient reference or an IS EMIZ TEMP-{id} logical identifier"
 Severity: #error
 Expression: "subject.reference.exists() xor (subject.identifier.exists() and subject.identifier.system = 'https://dhp.uz/fhir/core/sid/pid/uz/is-emiz-temp' and subject.identifier.value.startsWith('TEMP-'))"
 
-Invariant: is-emiz-ae-identifier-1
+Invariant: is-emiz-ae-2
 Description: "At least one identifier must be an IS EMIZ or a DMED notification number"
 Severity: #error
 Expression: "identifier.where(system = 'https://dhp.uz/fhir/core/sid/doc/uz/is-emiz' or system = 'https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification').exists()"
 
-Instance: example-is-emiz-058-adverse-event
+Instance: example-is-emiz-058-adverseevent
 InstanceOf: IsEmizAdverseEvent
-Title: "Example IS EMIZ 058 AdverseEvent"
+Title: "Example IS EMIZ AdverseEvent - Form 058 Notification"
 Description: "Disease exposure associated with confirmed rotavirus enteritis reported by IS EMIZ notification 058-273."
 Usage: #example
 
@@ -78,11 +72,9 @@ Usage: #example
 * note[1].time = "2026-12-07"
 * note[1].text = "Epidemiolog: bog‘cha oshxonasiga 22.11 kuni keltirilgan sut partiyasi; namunada rotavirus aniqlandi"
 
-
-
-Instance: example-is-emiz-058-1-adverse-event
+Instance: example-is-emiz-058-1-adverseevent
 InstanceOf: IsEmizAdverseEvent
-Title: "Example IS EMIZ 058-1 AdverseEvent"
+Title: "Example IS EMIZ AdverseEvent - Form 058-1 Animal Bite"
 Description: "Animal contact reported by IS EMIZ notification 058-1-3."
 Usage: #example
 

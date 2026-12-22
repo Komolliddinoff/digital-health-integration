@@ -19,7 +19,7 @@ Every IS EMIZ Condition must carry at least one notification number from IS EMIZ
 
 ### Building the JSON, step by step
 
-The examples below go from the smallest valid condition to one for a foreign patient. Copy one and adapt it. The complete reference instances are the [rotavirus enteritis](Condition-example-is-emiz-058-condition.html) of Form 058, the [animal bite](Condition-example-is-emiz-058-1-condition.html) of Form 058-1 the [foreign patient](Condition-example-is-emiz-058-foreign-patient-condition.html) and the [DMED notification](Condition-example-dmed-058-condition.html).
+The examples below go from the smallest valid condition to one for a foreign patient. Copy one and adapt it. The complete reference instances are the [rotavirus enteritis](Condition-example-is-emiz-058-condition.html) of Form 058, the [animal bite](Condition-example-is-emiz-058-1-condition.html) of Form 058-1, the [foreign patient](Condition-example-is-emiz-058-foreign-patient-condition.html) and the [DMED notification](Condition-example-dmed-058-condition.html).
 
 #### The smallest condition you should send
 

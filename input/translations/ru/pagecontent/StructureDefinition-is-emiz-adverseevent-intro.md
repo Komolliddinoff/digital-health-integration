@@ -22,7 +22,7 @@ IS EMIZ AdverseEvent фиксирует, с чем связано заболев
 
 ### Сборка JSON, шаг за шагом
 
-Примеры ниже идут от наименьшего валидного события до укуса животного. Скопируйте подходящий и измените его. Полные эталонные экземпляры: [источник инфекции](AdverseEvent-example-is-emiz-058-adverse-event.html) по форме 058, [контакт с животным](AdverseEvent-example-is-emiz-058-1-adverse-event.html) по форме 058-1, [иностранный пациент](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html) и [извещение из DMED](AdverseEvent-example-dmed-058-adverseevent.html).
+Примеры ниже идут от наименьшего валидного события до укуса животного. Скопируйте подходящий и измените его. Полные эталонные экземпляры: [источник инфекции](AdverseEvent-example-is-emiz-058-adverseevent.html) по форме 058, [контакт с животным](AdverseEvent-example-is-emiz-058-1-adverseevent.html) по форме 058-1, [иностранный пациент](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html) и [извещение из DMED](AdverseEvent-example-dmed-058-adverseevent.html).
 
 #### Наименьшее событие, которое следует отправлять
 

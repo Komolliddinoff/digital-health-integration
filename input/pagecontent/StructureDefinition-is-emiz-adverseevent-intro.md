@@ -20,7 +20,7 @@ Every IS EMIZ AdverseEvent must carry a notification number from IS EMIZ or DMED
 
 ### Building the JSON, step by step
 
-The examples below go from the smallest valid event to an animal bite. Copy one and adapt it. The complete reference instances are the [infection source](AdverseEvent-example-is-emiz-058-adverse-event.html) of Form 058, the [animal contact](AdverseEvent-example-is-emiz-058-1-adverse-event.html) of Form 058-1 the [foreign patient](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html) and the [DMED notification](AdverseEvent-example-dmed-058-adverseevent.html).
+The examples below go from the smallest valid event to an animal bite. Copy one and adapt it. The complete reference instances are the [infection source](AdverseEvent-example-is-emiz-058-adverseevent.html) of Form 058, the [animal contact](AdverseEvent-example-is-emiz-058-1-adverseevent.html) of Form 058-1, the [foreign patient](AdverseEvent-example-is-emiz-058-foreign-patient-adverseevent.html) and the [DMED notification](AdverseEvent-example-dmed-058-adverseevent.html).
 
 #### The smallest event you should send
 

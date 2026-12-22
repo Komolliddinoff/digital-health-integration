@@ -53,7 +53,7 @@
 | Номер извещения (`id`) | [NamingSystem](NamingSystem-is-emiz-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/is-emiz`, значение `058-273` или `058-1-3`, use `official` | `identifier[isEmiz]` |
 | Клинический статус | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (Активный, фиксировано) | `clinicalStatus` |
 | Извещение утверждено (`status` = `APPROVED`) | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (Подтвержденный, фиксировано) | `verificationStatus` |
-| Код окончательного диагноза (`diagnosisInfo.finalIcd10Code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A08.0` (Rotaviral enteritis) | `code.coding` |
+| Код окончательного диагноза (`diagnosisInfo.finalIcd10Code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A08.0` (Ротавирусный энтерит) | `code.coding` |
 | Название окончательного диагноза (`diagnosisInfo.finalIcd10Name`) | - | `Rotavirusli enterit` | `code.text` |
 | Пациент | - | ссылка на [Patient](#finding-the-patient) или временный идентификатор | `subject` |
 | Форма 058: дата заболевания (`dateInfo.diseaseDate`) | - | `2026-11-24` | `onsetDateTime` |
@@ -77,7 +77,7 @@ DHP не ищет повторяющиеся диагнозы, поэтому п
 
 Профиль: [IsEmizAdverseEvent](StructureDefinition-is-emiz-adverseevent.html)
 
-Пример: [example-is-emiz-058-adverse-event](AdverseEvent-example-is-emiz-058-adverse-event.html) (форма 058), [example-is-emiz-058-1-adverse-event](AdverseEvent-example-is-emiz-058-1-adverse-event.html) (форма 058-1)
+Пример: [example-is-emiz-058-adverseevent](AdverseEvent-example-is-emiz-058-adverseevent.html) (форма 058), [example-is-emiz-058-1-adverseevent](AdverseEvent-example-is-emiz-058-1-adverseevent.html) (форма 058-1)
 
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
@@ -146,8 +146,8 @@ DMED не создаёт и не изменяет пациентов. Он ищ�
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
 | Номер извещения (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, значение `058-4`, use `official` | `identifier[dmed]` |
-| Клинический статус | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (фиксировано) | `clinicalStatus` |
-| Форма подтверждена | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (фиксировано) | `verificationStatus` |
+| Клинический статус | [ClinicalStatusVS](https://dhp.uz/fhir/core/ValueSet-clinical-status-vs.html) | `condition-clinical#active` (Активный, фиксировано) | `clinicalStatus` |
+| Форма подтверждена | [ConditionVerificationStatusVS](https://dhp.uz/fhir/core/ValueSet-condition-verification-status-vs.html) | `condition-ver-status#confirmed` (Подтвержденный, фиксировано) | `verificationStatus` |
 | Код окончательного диагноза (`data.final_diagnosis.code`) | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#A02.0` (Сальмонеллезный энтерит) | `code.coding` |
 | Название окончательного диагноза (`data.final_diagnosis.title`) | - | `Salmonellali enterit` | `code.text`, без префикса `A02.0: `, который DMED ставит перед названием |
 | Пациент | - | ссылка на [Patient](#dmed-patient) | `subject` |
@@ -163,8 +163,8 @@ DMED не создаёт и не изменяет пациентов. Он ищ�
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
 | Номер извещения (`data.id`) | [NamingSystem](NamingSystem-dmed-notification.html) | system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-notification`, значение `058-4`, use `official` | `identifier[dmed]` |
-| Статус | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (фиксировано) | `status` |
-| Фактическое или потенциальное событие | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (фиксировано) | `actuality` |
+| Статус | [AdverseEventStatusVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-status-vs.html) | `event-status#completed` (Завершено, фиксировано) | `status` |
+| Фактическое или потенциальное событие | [AdverseEventActualityVS](https://dhp.uz/fhir/core/ValueSet-adverse-event-actuality-vs.html) | `adverse-event-actuality#actual` (Нежелательное событие, фиксировано) | `actuality` |
 | Пациент | - | ссылка на [Patient](#dmed-patient) | `subject` |
 | Диагноз | - | ссылка на [Condition](#dmed-diagnosis) | `resultingEffect` |
 | Дата окончательного диагноза (`data.final_diagnosis_date`) | - | `2026-12-12` | `recordedDate` |
