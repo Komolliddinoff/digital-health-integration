@@ -134831,6 +134831,5 @@
   "name": "CancerRegistryDictionaryICD10ToDHPICD10CM",
   "status": "draft",
   "experimental": false,
-  "publisher": "Uzinfocom",
   "sourceScopeCanonical": "https://terminology.dhp.uz/fhir/integrations/ValueSet/cancer-registry-dictionary-icd-10-vs"
 }

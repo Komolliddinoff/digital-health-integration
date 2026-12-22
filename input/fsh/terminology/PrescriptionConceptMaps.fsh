@@ -7,7 +7,6 @@ Description: "Maps the DMED prescription type to `MedicationRequest.category`. E
 * name = "DMEDPrescriptionTypeToMedicationRequestCategory"
 * status = #active
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionTypeVS)
 * targetScopeCanonical = $medicationrequest-admin-location-vs
 * group[+].source = Canonical(DMEDPrescriptionTypeCS)
@@ -36,7 +35,6 @@ Description: "Maps DMED workflow statuses to the closest FHIR MedicationRequest 
 * name = "DMEDPrescriptionStatusToMedicationRequestStatus"
 * status = #active
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionStatusVS)
 * group.source = Canonical(DMEDPrescriptionStatusCS)
 * group.target = $medicationrequest-status
@@ -78,7 +76,6 @@ Description: "Maps the DMED route to `dosageInstruction.route`: SNOMED CT routes
 * name = "DMEDPrescriptionRouteToFHIRRoute"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionRouteVS)
 * targetScopeCanonical = $route-code-vs
 * group[+].source = Canonical(DMEDPrescriptionRouteCS)
@@ -376,7 +373,6 @@ Description: "Maps the DMED treatment course administration method to UZ Core ro
 * name = "DMEDAdministrationMethodToFHIRRoute"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDAdministrationMethodVS)
 * targetScopeCanonical = $route-code-vs
 * group[+].source = Canonical(DMEDAdministrationMethodCS)

@@ -7,7 +7,6 @@ Description: "Maps the DHP dispensary disease nature codes to SNOMED CT. Where t
 * name = "DispensaryDiseaseNatureToSnomed"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 
 * group.source = Canonical(DispensaryDiseaseNatureCS)
 * group.target = $sct

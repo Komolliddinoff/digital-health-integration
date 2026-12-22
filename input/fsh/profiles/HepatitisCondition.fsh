@@ -5,7 +5,6 @@ Title: "Hepatitis Condition"
 Description: "Profile for representing hepatitis conditions in the context of a digital health integration project. This profile extends the base Condition resource to include specific elements and extensions relevant to hepatitis diagnosis, clinical status, and treatment outcomes."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * subject MS
 * subject only Reference(HepatitisPatient)

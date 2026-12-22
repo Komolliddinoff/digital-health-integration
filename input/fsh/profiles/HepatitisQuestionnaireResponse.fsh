@@ -5,7 +5,6 @@ Title: "Hepatitis Questionnaire Response"
 Description: "Profile for representing responses to a hepatitis-related questionnaire in the context of a digital health integration project. This profile extends the base QuestionnaireResponse resource to include specific elements and extensions relevant to hepatitis patient assessments, such as treatment history, clinical status, and pregnancy-related information."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * identifier MS 
   * system = $hep-id-sys

@@ -7,7 +7,6 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * name = "DMEDOrdersServiceRequestBasisToDHP"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDOrdersServiceRequestBasisVS)
 * targetScopeCanonical = Canonical(OrdersServiceRequestBasisVS)
 

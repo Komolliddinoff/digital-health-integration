@@ -7,7 +7,6 @@ Description: "Maps the local DHIS specimen type codes to SNOMED CT. Where the re
 * name = "SpecimenTypesCodeToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group[+].source = Canonical(SpecimenTypeCS)
 * group[=].target = $sct

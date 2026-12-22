@@ -6,7 +6,6 @@ Description: "Registry information that healthcare providers should be aware of 
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-07-27"
-* ^publisher = "Uzinfocom"
 
 * status 1..1 MS
 

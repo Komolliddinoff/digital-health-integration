@@ -4,7 +4,6 @@ Title: "Pharmaceutical Committee registry outdated ATC"
 Description: "ATC codes of the Pharmaceutical Committee drug registry that are not in WHO ATC 2026, mostly codes WHO has since moved or withdrawn. Registry ATC codes that WHO ATC 2026 still has are used as WHO ATC codes. A code that WHO moved without changing its meaning carries the current WHO name."
 * insert OriginalCodeSystemDraft(pharmcom-registry-atc-cs)
 * ^language = #en
-* ^publisher = "Uzinfocom"
 
 // Registry export 2026-11-23, certificate.atcs. Translate Russian where English is missing.
 // Use the recorded composition where a registry label names a different substance or class:

@@ -7,7 +7,6 @@ Description: "Maps the local DHIS tuberculosis diagnostic test codes to LOINC. W
 * name = "ObservationCodeToLoinc"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group.source = Canonical(DHISObservationCodeCS)
 * group.target = $loinc

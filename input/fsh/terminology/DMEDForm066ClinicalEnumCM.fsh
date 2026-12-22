@@ -7,7 +7,6 @@ Description: "Maps DMED Form 066 medical care form values to Encounter priority 
 * name = "DMEDForm066MedicalCareFormCM"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * group[+].source = Canonical(DMEDForm066MedicalCareFormCS)
 * group[=].target = $v3ActPriority
 * group[=].element[+].code = #emergency
@@ -42,7 +41,6 @@ Description: "Maps DMED Form 066 urgency time values to the Form 066 disease or 
 * name = "DMEDForm066UrgencyTimeCM"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066UrgencyTimeCS)
 * group.target = Canonical(DiseaseInjuryDelayCS)
 * group.element[+].code = #first_6_hours
@@ -70,7 +68,6 @@ Description: "Maps DMED Form 066 bed types to UZ Core organizational specializat
 * name = "DMEDForm066BedTypeCM"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066BedTypeCS)
 * group.target = $location-form
 * group.element[+].code = #therapeutic
@@ -142,7 +139,6 @@ Description: "Maps DMED Form 066 treatment outcome values to Encounter subject s
 * name = "DMEDForm066TreatmentOutcomeCM"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * group[+].source = Canonical(DMEDForm066TreatmentOutcomeCS)
 * group[=].target = $encounter-local-subject-status-cs
 * group[=].element[+].code = #better
@@ -180,7 +176,6 @@ Description: "Maps DMED Form 066 tuberculosis treatment resistance values to the
 * name = "DMEDForm066TuberculosisResistanceCM"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066TuberculosisResistanceCS)
 * group.target = Canonical(TBDrugSensitivityCS)
 * group.element[+].code = #not_resistant

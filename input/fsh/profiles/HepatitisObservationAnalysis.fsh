@@ -6,7 +6,6 @@ Description: "Profile for representing hepatitis observation analysis in the con
 
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 
 * identifier ^slicing.discriminator.type = #value

@@ -3634,6 +3634,5 @@
   "name": "CancerRegistryDictionaryICDO3TopographyToDHPICDO3TopographyCM",
   "status": "draft",
   "experimental": false,
-  "publisher": "Uzinfocom",
   "sourceScopeCanonical": "https://terminology.dhp.uz/fhir/integrations/ValueSet/cancer-registry-dictionary-icd-o-3-topography-vs"
 }

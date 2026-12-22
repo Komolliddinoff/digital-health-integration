@@ -10,7 +10,6 @@ Title: "Screening Special Treatment Observation"
 Description: "History of prior special treatment (type, period, free-text detail) associated with a breast or cervical pathology examination. Recorded as its own Observation and linked to the resulting DiagnosticReport via supportingInfo, rather than to the pathology ServiceRequest."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 * obeys sto-1
 
 * code = ScreeningHistologyOrderParameterCS#scrn-0069-00006

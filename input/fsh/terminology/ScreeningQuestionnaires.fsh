@@ -402,7 +402,6 @@ Usage: #definition
 * title = "Осмотр женщины"
 * subjectType[0] = #Patient
 * date = 2026-07-30
-* publisher = "DHP"
 * description = "Опросник медицинского осмотра женщины. linkId клинических вопросов соответствует спецификации интеграции компонента скрининга."
 * item[0].linkId = "complaints"
 * item[0].text = "Жалобы"

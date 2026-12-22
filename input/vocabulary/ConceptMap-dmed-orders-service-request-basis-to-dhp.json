@@ -7,7 +7,6 @@
   "description": "Maps DMED ServiceRequest treatment basis codes to DHP treatment basis codes.",
   "status": "draft",
   "experimental": true,
-  "publisher": "Uzinfocom",
   "sourceScopeCanonical": "https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-orders-service-request-basis-vs",
   "targetScopeCanonical": "https://terminology.dhp.uz/fhir/integrations/ValueSet/orders-service-request-basis-vs",
   "group": [

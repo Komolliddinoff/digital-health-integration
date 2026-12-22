@@ -7,7 +7,6 @@ Description: "Maps ServiceRequest local specialty codes to SNOMED CT specialty c
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/orders-service-request-specialty-to-snomed-cm"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group.source = Canonical(OrdersServiceRequestSpecialtyCS)
 * group.target = $sct

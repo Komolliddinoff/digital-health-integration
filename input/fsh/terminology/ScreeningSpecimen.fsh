@@ -5,7 +5,6 @@ Title: "Screening Specimen"
 Description: "Breast or cervical specimen collected during screening."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * identifier MS
 * status MS

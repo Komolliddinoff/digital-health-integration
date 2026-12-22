@@ -5,7 +5,6 @@ Title: "DHIS Observation Profile"
 Description: "Profile for recording tuberculosis diagnostic test results and clinical observations in the DHIS information system."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "Uzinfocom"
 
 * identifier 0..* MS
 * identifier ^short = "Identifier for the observation."

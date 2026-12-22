@@ -7,7 +7,6 @@ Description: "NamingSystem for numeric Questionnaire identifiers assigned by Scr
 * status = #active
 * kind = #identifier
 * date = 2026-08-05
-* publisher = "DHP Integration"
 * responsible = "Screening"
 * description = "Numeric identifier assigned to a questionnaire definition by Screening."
 * uniqueId[0].type = #uri
@@ -23,7 +22,6 @@ Description: "NamingSystem for stable Questionnaire codes assigned by Screening.
 * status = #active
 * kind = #identifier
 * date = 2026-08-05
-* publisher = "DHP Integration"
 * responsible = "Screening"
 * description = "Stable business code assigned to a questionnaire definition by Screening."
 * uniqueId[0].type = #uri
@@ -39,7 +37,6 @@ Description: "NamingSystem for Screening public-health case and questionnaire re
 * status = #active
 * kind = #identifier
 * date = 2026-08-05
-* publisher = "DHP Integration"
 * responsible = "Screening"
 * description = "Identifier assigned by Screening to a public-health case or questionnaire response."
 * uniqueId[0].type = #uri
@@ -55,7 +52,6 @@ Description: "NamingSystem for source form 025 identifiers assigned by Screening
 * status = #active
 * kind = #identifier
 * date = 2026-08-05
-* publisher = "DHP Integration"
 * responsible = "Screening"
 * description = "Source identifier of a Screening form 025 record."
 * uniqueId[0].type = #uri

@@ -5,7 +5,6 @@ Title: "Screening Service Request"
 Description: "Profile for creating referrals for laboratory and diagnostic investigations within the cervical and breast cancer screening program."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "DHP Integration"
 * insert ScreeningMetaSource
 
 * identifier MS

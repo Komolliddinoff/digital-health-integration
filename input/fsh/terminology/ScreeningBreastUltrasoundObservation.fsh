@@ -5,7 +5,6 @@ Title: "Screening Breast Ultrasound Observation"
 Description: "Specialized screening Observation for breast ultrasound parameters and focal lesion characteristics."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * code = $sct#47079000 "Ultrasonography of breast"
 * value[x] 0..1

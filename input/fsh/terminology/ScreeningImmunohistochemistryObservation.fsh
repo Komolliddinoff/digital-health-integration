@@ -5,7 +5,6 @@ Title: "Screening Immunohistochemistry Observation"
 Description: "Structured breast or cervical immunohistochemistry results: ER, PR, Ki-67, HER2 and p16."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * identifier MS
 * basedOn MS

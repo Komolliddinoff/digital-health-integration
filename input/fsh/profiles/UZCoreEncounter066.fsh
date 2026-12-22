@@ -7,7 +7,6 @@ Description: "Uzbekistan Core Encounter 066 profile, used to represent clinical 
 * ^experimental = true
 * ^status = #active
 * ^date = "2025-08-01"
-* ^publisher = "Uzinfocom"
 
 * admission.origin.extension contains AdmissionOrigin named admissionOrigin 0..1
 

@@ -5,7 +5,6 @@ Title: "Screening Diagnostic Report"
 Description: "Profile for storing final medical reports resulting from cervical and breast cancer screening procedures (Mammography, Cytology, Colposcopy)."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "DHP Integration"
 * insert ScreeningMetaSource
 
 * identifier MS

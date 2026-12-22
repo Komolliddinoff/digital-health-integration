@@ -1,3 +1,63 @@
+// ===================== Device (JihozMed integration) =====================
+
+// CORE-RELEASE #228
+Extension: DeviceCountryOfOrigin
+Id: device-country-of-origin
+Title: "Device Country of Origin"
+Description: "Country where the device was manufactured. The country of the manufacturer company goes in the UZ Core Device property manufacturerCountry and can differ from it."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only CodeableConcept
+* valueCodeableConcept from $iso-3166-2-vs (required)
+
+Extension: DeviceInstallationDate
+Id: device-installation-date
+Title: "Device Installation Date"
+Description: "Date the device was installed and put into operation at the facility."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only dateTime
+
+Extension: DeviceWarrantyDate
+Id: device-warranty-date
+Title: "Device Warranty Date"
+Description: "Date the device warranty ends."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only dateTime
+
+Extension: DevicePrice
+Id: device-price
+Title: "Device Price"
+Description: "Purchase price of the device in Uzbek soum. Zero is allowed."
+Context: Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1
+* value[x] only Money
+* valueMoney.value 1..1
+* valueMoney.currency 1..1
+* valueMoney.currency = #UZS
+
+// Shared with the DMED warehouse integration (PR #214), which uses it on InventoryItem and SupplyRequest:
+// keep this one definition and remove the copy from that branch.
+Extension: FundingSourceExtension
+Id: funding-source
+Title: "Funding Source Extension"
+Description: "Financial source category for inventory stocks, supply requisitions and devices."
+Context: InventoryItem, SupplyRequest, Device
+* ^status = #draft
+* ^experimental = true
+* value[x] 1..1 MS
+* value[x] only CodeableConcept
+* valueCodeableConcept from AcquisitionFundingSourceVS (required)
+
 Extension: AdmissionOrigin
 Id: admission-origin
 Title: "Admission Origin"

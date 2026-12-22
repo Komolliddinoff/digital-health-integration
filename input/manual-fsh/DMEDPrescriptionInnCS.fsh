@@ -3,7 +3,6 @@ Id: dmed-prescription-inn-cs
 Title: "DMED prescription INN"
 Description: "DMED international non-proprietary names (INN), with their Uzbek, Russian and English names. A combination INN, such as ibuprofen + paracetamol, is one code; its components are separate codes."
 * insert OriginalCodeSystemDraft(dmed-prescription-inn-cs)
-* ^publisher = "Uzinfocom"
 
 * #2 "Salbutamol"
   * ^designation[0].language = #ru

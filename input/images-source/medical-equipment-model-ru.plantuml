@@ -1,0 +1,15 @@
+@startuml medical-equipment-model-ru
+hide circle
+hide empty members
+title Как устроена карточка оборудования JihozMed
+
+class Organization [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html{Открыть профиль UZ Core Organization}]]
+class MedicalEquipmentDevice [[StructureDefinition-medical-equipment-device.html{Открыть профиль MedicalEquipmentDevice}]] #E8F0FE
+class Location [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-location.html{Открыть профиль UZ Core Location}]]
+
+Organization "1" <-- "0..*" MedicalEquipmentDevice : « owner »
+MedicalEquipmentDevice "0..*" --> "0..1" Location : « location »
+Organization "0..1" <-- "0..*" Location : « managingOrganization »
+
+
+@enduml

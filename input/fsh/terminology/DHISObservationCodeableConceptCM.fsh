@@ -7,7 +7,6 @@ Description: "Maps the local DHIS coded test-result codes that have an exact SNO
 * name = "ObservationResultToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group.source = Canonical( DHISObservationCodeableConceptCS)
 * group.target = $sct

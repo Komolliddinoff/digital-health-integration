@@ -1,0 +1,15 @@
+@startuml medical-equipment-model-uz
+hide circle
+hide empty members
+title JihozMed uskuna kartasi qanday tuzilgan
+
+class Organization [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html{UZ Core Organization profilini ochish}]]
+class MedicalEquipmentDevice [[StructureDefinition-medical-equipment-device.html{MedicalEquipmentDevice profilini ochish}]] #E8F0FE
+class Location [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-location.html{UZ Core Location profilini ochish}]]
+
+Organization "1" <-- "0..*" MedicalEquipmentDevice : « owner »
+MedicalEquipmentDevice "0..*" --> "0..1" Location : « location »
+Organization "0..1" <-- "0..*" Location : « managingOrganization »
+
+
+@enduml

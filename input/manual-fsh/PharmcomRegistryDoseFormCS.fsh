@@ -4,7 +4,6 @@ Title: "Pharmaceutical Committee registry dose form"
 Description: "Dose forms of the Pharmaceutical Committee drug registry, with their Russian names."
 * insert OriginalCodeSystemDraft(pharmcom-registry-dose-form-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 
 * #1218 "Таблетки быстрорастворимые"
 * #1219 "Таблетки вагинальные"

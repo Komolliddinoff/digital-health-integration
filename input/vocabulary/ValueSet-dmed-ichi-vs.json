@@ -9,7 +9,6 @@
   "status": "active",
   "experimental": false,
   "date": "2026-09-24",
-  "publisher": "Uzinfocom",
   "description": "The ICHI codes DMED carries, which is the set a form 066 surgical procedure can be coded with. Enumerated rather than filtered, because no property of the code system distinguishes them. Includes the codes WHO no longer publishes, so existing DMED records validate; those are inactive in the code system and should be migrated.",
   "compose": {
     "inactive": true,

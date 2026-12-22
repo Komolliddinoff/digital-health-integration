@@ -5,7 +5,6 @@ Title: "Screening Document Reference"
 Description: "Profile for references to documents (consent forms, protocols) used within the cervical and breast cancer screening system."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "DHP Integration"
 * insert ScreeningMetaSource
 
 * modality 0..0

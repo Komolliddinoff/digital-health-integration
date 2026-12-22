@@ -11,7 +11,6 @@ Description: "Orders referral approval Task profile, used to track workflow step
 * ^experimental = true
 * ^status = #draft
 * ^date = "2026-06-18"
-* ^publisher = "Uzinfocom"
 
 * identifier 0..1 MS
 * identifier.system 1..1

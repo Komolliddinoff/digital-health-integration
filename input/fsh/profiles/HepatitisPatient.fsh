@@ -5,7 +5,6 @@ Title: "Hepatitis Patient"
 Description: "Patient profile for the hepatitis registry system, inheriting the structure of UZCorePatient."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * telecom MS
 

@@ -7,7 +7,6 @@ Description: "Maps the local narcology and psychiatry dynamic observation group 
 * name = "NarcologyPsychiatryEpisodeOfCareTypeGroupToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group.source = Canonical(NarcologyPsychiatryEpisodeOfCareTypeGroupCS)
 * sourceScopeCanonical = Canonical(NarcologyPsychiatryEpisodeOfCareTypeGroupVS)

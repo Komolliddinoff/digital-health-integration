@@ -8,7 +8,6 @@ Description: "Donor questionnaire with all 33 source questions in Uzbek, Russian
 * language = #uz
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * subjectType = #Patient
 * useContext[0].code = $usage-context-type#program
 * useContext[0].valueCodeableConcept = $integration-area#blood-service

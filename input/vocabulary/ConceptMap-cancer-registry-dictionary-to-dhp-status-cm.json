@@ -2319,7 +2319,6 @@
   "name": "CancerRegistryDictionaryToDHPStatusCM",
   "status": "draft",
   "experimental": false,
-  "publisher": "Uzinfocom",
   "targetScopeCanonical": "https://terminology.dhp.uz/fhir/integrations/ValueSet/cancer-registry-dhp-status-target-vs",
   "sourceScopeCanonical": "https://terminology.dhp.uz/fhir/integrations/ValueSet/cancer-registry-dictionary-vs"
 }

@@ -5,7 +5,6 @@ Title: "Sick Leave Related Person"
 Description: "Related person for family care sick leave"
 * ^experimental = true
 * ^status = #draft
-* ^publisher = "UZINFOCOM"
 
 * name 1..1 MS
 * name ^short = "Full name of the related person"

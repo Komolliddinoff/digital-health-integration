@@ -7,7 +7,6 @@ Description: "Maps DMED `contraception_type` values to SNOMED CT where an equiva
 * name = "DMEDForm111ContraceptionTypeCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-contraception-type-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-contraception-type-cs"
 * group[=].element[+].code = #"surgical"
@@ -41,7 +40,6 @@ Description: "Maps DMED `contraception_details` values to SNOMED CT."
 * name = "DMEDForm111ContraceptionDetailsCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-contraception-details-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"female_sterilization"
@@ -102,7 +100,6 @@ Description: "Maps DMED `patient_bad_habits` values to SNOMED CT where an equiva
 * name = "DMEDForm111PatientBadHabitsCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-patient-bad-habits-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-patient-bad-habit-cs"
 * group[=].element[+].code = #"internet_addiction"
@@ -179,7 +176,6 @@ Description: "Maps DMED `breast_condition` values to SNOMED CT."
 * name = "DMEDForm111BreastConditionCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-breast-condition-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"no_pathology"
@@ -204,7 +200,6 @@ Description: "Maps DMED `vascular_system_status` values to SNOMED CT."
 * name = "DMEDForm111VascularSystemStatusCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-vascular-system-status-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"normal"
@@ -229,7 +224,6 @@ Description: "Maps DMED `fetal_presentation` values to SNOMED CT."
 * name = "DMEDForm111FetalPresentationCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-fetal-presentation-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"cephalic"
@@ -260,7 +254,6 @@ Description: "Maps DMED gynecological examination status values to SNOMED CT."
 * name = "DMEDForm111GynecologicalExaminationStatusCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-gynecological-examination-status-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"normal"
@@ -285,7 +278,6 @@ Description: "Maps DMED `special_characteristics` values to SNOMED CT."
 * name = "DMEDForm111SpecialCharacteristicsCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-special-characteristics-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"false"
@@ -310,7 +302,6 @@ Description: "Maps DMED `general_condition` values to SNOMED CT."
 * name = "DMEDForm111GeneralConditionCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-general-condition-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"satisfactory"
@@ -335,7 +326,6 @@ Description: "Maps DMED `risk_level` values to `form111-perinatal-risk-level-cs`
 * name = "DMEDForm111RiskLevelCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-risk-level-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-perinatal-risk-level-cs"
 * group[=].element[+].code = #"low"
@@ -366,7 +356,6 @@ Description: "Maps DMED `socio_biological_factors` values to `form111-socio-biol
 * name = "DMEDForm111SocioBiologicalFactorsCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-socio-biological-factors-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-socio-biological-factor-cs"
 * group[=].element[+].code = #"maternal_age_under_18_or_over_35"
@@ -415,7 +404,6 @@ Description: "Maps DMED `obstetric_gynecological_history` values to SNOMED CT wh
 * name = "DMEDForm111ObstetricGynecologicalHistoryCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-obstetric-gynecological-history-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-obstetric-history-factor-cs"
 * group[=].element[+].code = #"number_of_births_4_or_more"
@@ -516,7 +504,6 @@ Description: "Maps DMED `extragenital_diseases` values to SNOMED CT where an equ
 * name = "DMEDForm111ExtragenitalDiseasesCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-extragenital-diseases-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-extragenital-disease-factor-cs"
 * group[=].element[+].code = #"alcoholism_drug_addiction"
@@ -586,7 +573,6 @@ Description: "Maps DMED `pregnancy_progress.pregnancy_complications` values to S
 * name = "DMEDForm111PregnancyProgressPregnancyComplicationsCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-pregnancy-progress-pregnancy-complications-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-pregnancy-complication-factor-cs"
 * group[=].element[+].code = #"gestosis"
@@ -699,7 +685,6 @@ Description: "Maps DMED `education_type` to the optional Form 111 `form111-educa
 * name = "DMEDForm111EducationTypeCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-education-type-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-education-level-cs"
 * group[=].element[+].code = #"elementary"
@@ -772,7 +757,6 @@ Description: "Maps DMED pregnancy `status` values to SNOMED CT where an equivale
 * name = "DMEDForm111StatusCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-status-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"gave_birth"
@@ -817,7 +801,6 @@ Description: "Maps DMED `pregnancy_outcome` values to SNOMED CT."
 * name = "DMEDForm111PregnancyOutcomeCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-pregnancy-outcome-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"abort"
@@ -842,7 +825,6 @@ Description: "Maps DMED `analysis_title` values to `form111-analysis-test-code-c
 * name = "DMEDForm111AnalysisTitleCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-analysis-title-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-analysis-test-code-cs"
 * group[=].element[+].code = #"OTHER"
@@ -861,7 +843,6 @@ Description: "Maps DMED `child_birth_status` values to SNOMED CT."
 * name = "DMEDForm111ChildBirthStatusCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-child-birth-status-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"preterm"
@@ -886,7 +867,6 @@ Description: "Maps DMED `blood_group` values to SNOMED CT."
 * name = "DMEDForm111BloodGroupCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-blood-group-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"o"
@@ -919,7 +899,6 @@ Description: "Maps DMED `rhesus_factor` values to SNOMED CT."
 * name = "DMEDForm111RhesusFactorCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-rhesus-factor-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"negative"
@@ -942,7 +921,6 @@ Description: "Maps DMED `birth_type` values to SNOMED CT where an equivalent exi
 * name = "DMEDForm111BirthTypeCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-birth-type-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-birth-type-cs"
 * group[=].element[+].code = #"surgical_delivery"
@@ -971,7 +949,6 @@ Description: "Maps DMED `child_birth_condition` values to SNOMED CT."
 * name = "DMEDForm111ChildBirthConditionCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-child-birth-condition-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"live_birth"
@@ -1002,7 +979,6 @@ Description: "Maps DMED `family_status` values to HL7 `v3-MaritalStatus`."
 * name = "DMEDForm111FamilyStatusCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-family-status-cs"
 * group[=].target = "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus"
 * group[=].element[+].code = #"not_married"
@@ -1046,7 +1022,6 @@ Description: "Maps DMED `education_type` to UZ Core `education-cs`, the coding t
 * name = "DMEDForm111EducationTypeCoreCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-111-education-type-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/core/CodeSystem/education-cs"
 * group[=].element[+].code = #"no_education"

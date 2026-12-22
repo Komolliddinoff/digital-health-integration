@@ -5,7 +5,6 @@ Title: "Screening Observation"
 Description: "Profile for storing cervical and breast cancer screening results (laboratory tests, findings, and biometric measurements)."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "DHP Integration"
 * insert ScreeningMetaSource
 
 * bodySite MS

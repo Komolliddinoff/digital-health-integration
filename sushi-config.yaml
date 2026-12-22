@@ -138,6 +138,8 @@ pages:
     title: Hepatitis
   is-emiz.md:
     title: Infectious Disease Notifications (IS EMIZ)
+  medical-equipment.md:
+    title: Medical Equipment
   prescription.md:
     title: Prescription
   blood-service.md:
@@ -146,6 +148,8 @@ pages:
     title: Orders
   ambulance.md:
     title: Ambulance
+  public-health-laboratory.md:
+    title: Public Health Laboratory
   forms.md:
     title: Questionnaires
   forms-overview.md:

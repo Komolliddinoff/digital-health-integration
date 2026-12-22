@@ -5,7 +5,6 @@ Title: "Screening Mammography Observation"
 Description: "Specialized screening Observation for mammography results and findings."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * code = $sct#71651007 "Mammography"
 * component[transformationZone] 0..0

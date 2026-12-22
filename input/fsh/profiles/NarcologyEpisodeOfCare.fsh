@@ -6,7 +6,6 @@ Description: "Narcology registration of a patient, carrying the dynamic observat
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-07-27"
-* ^publisher = "Uzinfocom"
 
 * type contains group 1..1 MS
 * type[group] from NarcologyPsychiatryEpisodeOfCareTypeGroupVS (required)

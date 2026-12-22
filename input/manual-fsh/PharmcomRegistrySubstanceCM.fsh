@@ -7,7 +7,6 @@ Description: "Maps Pharmaceutical Committee drug registry active substances to U
 * name = "PharmcomRegistrySubstanceToInnCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(PharmcomRegistrySubstanceVS)
 
 * group[+].source = Canonical(PharmcomRegistrySubstanceCS)

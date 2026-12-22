@@ -5,7 +5,6 @@ Title: "Sick Leave Observation"
 Description: "Observation containing additional Sick Leave attributes"
 * ^experimental = true
 * ^status = #draft
-* ^publisher = "UZINFOCOM"
 
 * status = #final
 

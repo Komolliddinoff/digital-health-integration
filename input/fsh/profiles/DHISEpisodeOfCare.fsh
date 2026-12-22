@@ -5,7 +5,6 @@ Title: "DHIS Episode of Care Profile"
 Description: "Profile for an episode of care that groups a patient's tuberculosis diagnosis, treatment, and follow-up in the DHIS information system."
 * ^status = #draft
 * ^experimental = true
-* ^publisher = "Uzinfocom"
 
 * period 0..1 MS
 * period ^short = "Duration of the care process"

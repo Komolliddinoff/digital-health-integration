@@ -6,7 +6,6 @@ Description: "Defines a Condition profile for representing a patient's cancer di
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-15"
-* ^publisher = "Uzinfocom"
 
 
 * identifier ^slicing.discriminator.type = #value

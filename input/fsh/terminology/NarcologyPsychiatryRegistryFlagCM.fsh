@@ -7,7 +7,6 @@ Description: "Maps the local narcology and psychiatry registry flag codes to SNO
 * name = "NarcologyPsychiatryRegistryFlagToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * sourceScopeCanonical = Canonical(NarcologyPsychiatryRegistryFlagVS)
 * targetScopeCanonical = $sct-vs

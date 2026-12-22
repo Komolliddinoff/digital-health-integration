@@ -5,7 +5,6 @@ Title: "DHIS Observation HIV Profile"
 Description: "Profile for recording the result of an HIV test performed as part of tuberculosis/HIV co-infection screening in the DHIS information system."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "Uzinfocom"
 
 * identifier 0..* MS
 * identifier ^short = "Идентификатор для наблюдения"

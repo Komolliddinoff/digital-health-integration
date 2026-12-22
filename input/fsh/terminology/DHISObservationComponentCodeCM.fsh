@@ -7,7 +7,6 @@ Description: "Maps the local DHIS drug-susceptibility-test component codes to th
 * name = "ObservationComponentToLoinc"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group.source = Canonical(DHISObservationComponentCodeCS)
 * group.target = $loinc

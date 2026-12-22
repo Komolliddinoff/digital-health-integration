@@ -7,7 +7,6 @@ Description: "Maps DMED Form 096 fetal presentation codes to SNOMED CT presentat
 * name = "DMEDForm096FetalPresentationCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[0].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-096-fetal-presentation-cs"
 * group[0].target = "http://snomed.info/sct"
 

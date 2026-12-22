@@ -7,7 +7,6 @@ Description: "Maps DMED INN codes to the code of `Medication.code` and `Medicati
 * name = "DMEDPrescriptionInnToMedicationClassificationCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionInnVS)
 
 * group[+].source = Canonical(DMEDPrescriptionInnCS)

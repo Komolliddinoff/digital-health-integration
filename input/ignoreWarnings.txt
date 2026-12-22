@@ -56,6 +56,10 @@ No definition could be found for URL value 'https://dhp.uz/fhir/core/sid/pid/uz/
 # Form 096 stillborn newborns carry the same temporary medical record number, scoped to the maternity hospital's tax ID
 No definition could be found for URL value 'https://dhp.uz/fhir/core/sid/pid/uz/prn/201234567/%
 
+# Public health laboratory registration numbers are scoped to the SES tax ID and laboratory department:
+# https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/{soliq-id}/{department-code}
+No definition could be found for URL value 'https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/%
+
 # Screening: mimetypes value set is hosted externally and cannot be expanded by the publisher
 Binding http://hl7.org/fhir/ValueSet/mimetypes|5.0.0 could not be expanded
 
@@ -1595,3 +1599,7 @@ The codes day and full_day are both mapped to d as 'equivalent', which means tha
 
 # WHO ATC is not loaded in the build, so ConceptMap targets in it cannot be checked.
 The Target Code System http://www.whocc.no/atc|2026 is not fully defined and populated, and no targetScope is specified, so the target code checking will not be performed
+
+# LOINC is not loaded in the build, so the public health laboratory indicator ConceptMap's LOINC targets
+# cannot be checked here.
+The Target Code System http://loinc.org is not fully defined and populated, and no targetScope is specified, so the target code checking will not be performed

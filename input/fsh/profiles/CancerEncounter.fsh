@@ -7,7 +7,6 @@ Description: "Encounter profile for documenting a patient's visit during which t
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-15"
-* ^publisher = "Uzinfocom"
 
 * episodeOfCare MS
 * episodeOfCare only Reference(CancerEpisodeOfCare)

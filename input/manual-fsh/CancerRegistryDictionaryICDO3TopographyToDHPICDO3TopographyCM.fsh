@@ -7,7 +7,6 @@ Description: "ConceptMap defining the mapping between Cancer Registry internal t
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/cancer-registry-dict-icdo3-topography-to-dhp-icdo3-cm"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * sourceScopeCanonical = Canonical(CancerRegistryDictionaryICDO3TopographyVS)
 

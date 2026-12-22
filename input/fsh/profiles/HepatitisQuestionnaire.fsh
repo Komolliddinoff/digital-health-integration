@@ -6,7 +6,6 @@ Description: "Structured questionnaire used for collecting clinical and epidemio
 * ^status = #draft
 * ^experimental = true
 * ^date = "2026-08-27"
-* ^publisher = "Uzinfocom"
 
 * identifier 1..* MS
 * identifier ^short = "Hepatitis questionnaire identifier"

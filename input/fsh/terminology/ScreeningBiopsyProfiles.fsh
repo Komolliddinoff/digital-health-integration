@@ -5,7 +5,6 @@ Title: "Screening Breast Biopsy Service Request"
 Description: "Specialized screening request for a breast biopsy subtype."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * code 1..1 MS
 * code from ScreeningBreastBiopsySubtypeVS (required)
@@ -17,7 +16,6 @@ Title: "Screening Breast Biopsy Procedure"
 Description: "Performed breast biopsy with a constrained biopsy subtype."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * identifier MS
 * status MS

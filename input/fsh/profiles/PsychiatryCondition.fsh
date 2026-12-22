@@ -5,7 +5,6 @@ Title: "Psychiatry Condition Profile"
 Description: "Condition profile for the Psychiatry system."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * identifier MS
 

@@ -7,7 +7,6 @@ Description: "ConceptMap defining the mapping between cancer status codes used b
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/cancer-registry-dictionary-to-dhp-status-cm"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * sourceScopeCanonical = Canonical(CancerRegistryDictionaryVS)
 * targetScopeCanonical = Canonical(CancerRegistryDHPStatusTargetVS)

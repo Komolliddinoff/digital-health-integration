@@ -7,7 +7,6 @@ Description: "Maps local cervical and breast cancer screening system practitione
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/screening-roles-to-national"
 * status = #draft
 * experimental = false
-* publisher = "DHP Integration"
 
 * group[+].source = Canonical(ScreeningRolesCS)
 * sourceScopeCanonical = Canonical(ScreeningRolesVS)

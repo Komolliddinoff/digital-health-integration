@@ -1,0 +1,15 @@
+@startuml medical-equipment-model-en
+hide circle
+hide empty members
+title How a JihozMed equipment card fits together
+
+class Organization [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html{Open the UZ Core Organization profile}]]
+class MedicalEquipmentDevice [[StructureDefinition-medical-equipment-device.html{Open the MedicalEquipmentDevice profile}]] #E8F0FE
+class Location [[https://dhp.uz/fhir/core/StructureDefinition-uz-core-location.html{Open the UZ Core Location profile}]]
+
+Organization "1" <-- "0..*" MedicalEquipmentDevice : « owner »
+MedicalEquipmentDevice "0..*" --> "0..1" Location : « location »
+Organization "0..1" <-- "0..*" Location : « managingOrganization »
+
+
+@enduml

@@ -7,7 +7,6 @@
   "name": "PharmcomRegistryDoseFormToMedicationDoseFormCM",
   "status": "draft",
   "experimental": false,
-  "publisher": "Uzinfocom",
   "sourceScopeCanonical": "https://terminology.dhp.uz/fhir/integrations/ValueSet/pharmcom-registry-dose-form-vs",
   "targetScopeCanonical": "https://terminology.dhp.uz/fhir/core/ValueSet/medication-doseform-vs",
   "group": [

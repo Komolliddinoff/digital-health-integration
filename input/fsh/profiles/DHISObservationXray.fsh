@@ -5,7 +5,6 @@ Title: "DHIS Observation X-ray Profile"
 Description: "Profile for recording chest X-ray findings used in tuberculosis screening and diagnosis in the DHIS information system."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "Uzinfocom"
 
 * identifier 0..* MS
 * identifier ^short = "Identifier for the observation."

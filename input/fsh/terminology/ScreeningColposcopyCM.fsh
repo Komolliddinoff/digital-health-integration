@@ -7,7 +7,6 @@ Description: "Maps local UZ screening colposcopy categories where a SNOMED CT ta
 * name = "ScreeningColposcopyToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "DHP Integration"
 
 * group.source = Canonical(ScreeningColposcopyCS)
 * sourceScopeCanonical = Canonical(ScreeningColposcopyVS)

@@ -7,7 +7,6 @@ Description: "Defines a care episode for a patient with a specific cancer diagno
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-15"
-* ^publisher = "Uzinfocom"
 
 * identifier ^slicing.discriminator.type = #value
 * identifier ^slicing.discriminator.path = "system"

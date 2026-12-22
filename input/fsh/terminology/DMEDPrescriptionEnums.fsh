@@ -4,7 +4,6 @@ Title: "DMED prescription intake timing"
 Description: "DMED prescription intake timing: when the patient takes the medicine relative to meals or sleep, with the Russian names DMED shows."
 * insert OriginalCodeSystemDraft(dmed-prescription-receive-mode-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 * #before_meals "Перед едой"
   * ^designation[0].language = #en
   * ^designation[=].value = "Before meals"
@@ -45,7 +44,6 @@ Description: "Maps DMED intake timing to `dosageInstruction.timing.repeat.when`.
 * name = "DMEDPrescriptionReceiveModeToEventTiming"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionReceiveModeVS)
 * targetScopeCanonical = "https://terminology.dhp.uz/fhir/core/ValueSet/event-timing-vs"
 * group[+].source = Canonical(DMEDPrescriptionReceiveModeCS)
@@ -84,7 +82,6 @@ Title: "DMED prescription frequency period"
 Description: "DMED prescription frequency period: the period the dose frequency counts doses in, as in 3 times a day."
 * insert OriginalCodeSystemDraft(dmed-prescription-frequency-period-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 * #day "День"
   * ^designation[0].language = #en
   * ^designation[=].value = "Day"
@@ -116,7 +113,6 @@ Description: "Maps the DMED frequency period to `dosageInstruction.timing.repeat
 * name = "DMEDPrescriptionFrequencyPeriodToUnitsOfTime"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionFrequencyPeriodVS)
 * targetScopeCanonical = "http://hl7.org/fhir/ValueSet/units-of-time"
 * group[+].source = Canonical(DMEDPrescriptionFrequencyPeriodCS)
@@ -144,7 +140,6 @@ Title: "DMED prescription cancellation reason"
 Description: "DMED prescription cancellation reasons. The doctor chooses one when cancelling a prescription; a pharmacist who rejects a prescription always sends other, with the reason as text."
 * insert OriginalCodeSystemDraft(dmed-prescription-cancellation-reason-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 * #medical_contraindication "Медицинское противопоказание"
   * ^designation[0].language = #en
   * ^designation[=].value = "Medical contraindication"
@@ -170,7 +165,6 @@ Description: "Maps the DMED cancellation reason to `MedicationRequest.statusReas
 * name = "DMEDPrescriptionCancellationReasonToMedicationRequestStatusReason"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionCancellationReasonVS)
 * targetScopeCanonical = "https://terminology.dhp.uz/fhir/core/ValueSet/medicationrequest-status-reason-vs"
 * group[+].source = Canonical(DMEDPrescriptionCancellationReasonCS)

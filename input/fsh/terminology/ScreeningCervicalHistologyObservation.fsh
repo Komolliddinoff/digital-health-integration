@@ -5,7 +5,6 @@ Title: "Screening Cervical Histology Observation"
 Description: "Specialized screening Observation for cervical histology conclusions."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * code = $sct#394597005
 * bodySite 1..1 MS

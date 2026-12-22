@@ -5,7 +5,6 @@ Title: "Psychiatry Commission Observation Profile"
 Description: "Observation profile representing the medical-consultation commission's decision notes for the Psychiatry system."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * code MS
 * code = type-resource-cs#type-res-0002-0001 "The commission's decision"

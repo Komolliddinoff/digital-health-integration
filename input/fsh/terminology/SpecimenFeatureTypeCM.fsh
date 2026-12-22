@@ -7,7 +7,6 @@ Description: "Maps the local DHIS specimen processing-state code that has an exa
 * name = "SpecimenFeatureTypeToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group.source = Canonical(SpecimenFeatureTypeCS)
 * group.target = $sct

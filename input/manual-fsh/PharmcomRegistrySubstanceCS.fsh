@@ -4,7 +4,6 @@ Title: "Pharmaceutical Committee registry active substance"
 Description: "Active substances of the Pharmaceutical Committee drug registry, with their Russian names: every active substance of a product that has INN codes."
 * insert OriginalCodeSystemDraft(pharmcom-registry-substance-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 
 * #10030 "пропилпарагидроксибензоат"
 * #10060 "Дротаверина гидрохлорид"

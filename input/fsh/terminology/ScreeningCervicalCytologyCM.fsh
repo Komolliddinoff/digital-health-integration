@@ -7,7 +7,6 @@ Description: "Maps local UZ screening cytology result codes to SNOMED CT."
 * name = "ScreeningCervicalCytologyToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "DHP Integration"
 
 * group.source = Canonical(ScreeningCervicalCytologyCS)
 * sourceScopeCanonical = Canonical(ScreeningCervicalCytologyVS)

@@ -8,7 +8,6 @@ Description: "The ICHI codes DMED carries, which is the set a form 066 surgical 
 * ^status = #active
 * ^experimental = false
 * ^date = "2026-09-24"
-* ^publisher = "Uzinfocom"
 * ^compose.inactive = true
 * $ichi#AAA.AD.AA
 * $ichi#AAA.AD.AE

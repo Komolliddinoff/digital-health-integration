@@ -7,7 +7,6 @@ Description: "Role classification for users within the oncology information syst
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/cancer-registry-role-to-dhp-position-cm"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * targetScopeCanonical = $position-and-profession-vs
 
 * group[+].source = Canonical(CancerRegistryRolesCS)

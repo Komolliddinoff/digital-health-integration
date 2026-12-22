@@ -6,7 +6,6 @@ Description: "Decision issued by the medical-consultation commission of the narc
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-07-27"
-* ^publisher = "Uzinfocom"
 
 * code 1..1 MS
 * code from NarcologyTypeResourceVS

@@ -25,7 +25,6 @@ Title: "Screening Pathology Service Request"
 Description: "FHIR R5 request for breast or cervical pathology with conditionally required material parameters. Special treatment history (type, period, other) is recorded separately as ScreeningSpecialTreatmentObservation and linked to the resulting DiagnosticReport via supportingInfo, not to this request."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 * obeys spr-1 and spr-2 and spr-3 and spr-4
 
 * basedOn 1..* MS

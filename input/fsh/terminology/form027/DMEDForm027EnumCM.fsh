@@ -10,7 +10,6 @@ Description: "Maps DMED hospitalization referral `purpose[]` to core `encounter-
 * name = "DMEDForm027HospitalizationPurposeCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-027-hospitalization-purpose-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-type-cs"
 * group[=].element[+].code = #"diagnostic"
@@ -55,7 +54,6 @@ Description: "Maps DMED `hospitalization_type` (Bemor turi, Form 027 item 2: the
 * name = "DMEDForm027HospitalizationTypeCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-027-hospitalization-type-cs"
 * group[=].target = "http://terminology.hl7.org/CodeSystem/v3-ActCode"
 * group[=].element[+].code = #"ambulatory"
@@ -78,7 +76,6 @@ Description: "Maps the DMED diagnosis type to `diagnosis-role-integration`, sent
 * name = "DMEDForm027DiagnosisTypeCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-027-diagnosis-type-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/diagnosis-role-integration"
 * group[=].element[+].code = #"main"
@@ -116,7 +113,6 @@ Description: "Maps the DMED hospitalization `status` to ServiceRequest.status of
 * name = "DMEDForm027HospitalizationStatusCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-027-hospitalization-status-cs"
 * group[=].target = "http://hl7.org/fhir/request-status"
 * group[=].element[+].code = #"created"

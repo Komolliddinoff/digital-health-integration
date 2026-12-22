@@ -7,7 +7,6 @@ Description: "Maps the outdated ATC codes of the Pharmaceutical Committee drug r
 * name = "PharmcomRegistryAtcToWhoAtcCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(PharmcomRegistryAtcVS)
 
 * group[+].source = Canonical(PharmcomRegistryAtcCS)

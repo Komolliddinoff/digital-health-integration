@@ -7,7 +7,6 @@ Description: "Maps DMED Form 066 payment types to UZ Core coverage types."
 * name = "DMEDForm066PaymentTypeCM"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066PaymentTypeCS)
 * group.target = $coverage-type
 * group.element[+].code = #insurance_311_resolution
@@ -60,7 +59,6 @@ Description: "Maps DMED Form 066 social status values to UZ Core social status c
 * name = "DMEDForm066SocialStatusCM"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066SocialStatusCS)
 * group.target = $social-status
 * group.element[+].code = #student
@@ -103,7 +101,6 @@ Description: "Maps DMED Form 066 benefit categories to UZ Core benefit codes."
 * name = "DMEDForm066BenefitCategoryCM"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066BenefitCategoryCS)
 * group.target = $benefit-cs
 * group.element[+].code = #childhood_disability

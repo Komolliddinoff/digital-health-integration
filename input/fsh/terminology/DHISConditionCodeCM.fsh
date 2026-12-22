@@ -7,7 +7,6 @@ Description: "Maps the local DHIS tuberculosis diagnosis and comorbidity codes t
 * name = "TuberculosisToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group.source = Canonical(DHISConditionCodeCS)
 * group.target = $sct

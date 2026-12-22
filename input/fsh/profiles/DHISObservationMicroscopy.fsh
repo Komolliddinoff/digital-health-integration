@@ -5,7 +5,6 @@ Title: "DHIS Observation Microscopy Profile"
 Description: "Profile for recording sputum smear microscopy results, including acid-fast bacilli load grading, used in tuberculosis diagnosis in the DHIS information system."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "Uzinfocom"
 
 * identifier 0..* MS
 * identifier ^short = "Identifier for the observation."

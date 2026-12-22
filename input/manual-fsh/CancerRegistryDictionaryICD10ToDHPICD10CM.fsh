@@ -7,7 +7,6 @@ Description: "ConceptMap defining the mapping between Cancer Registry internal d
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/cancer-registry-dictionary-icd10-to-dhp-icd10-cm"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * sourceScopeCanonical = Canonical(CancerRegistryDictionaryICD10VS)
 

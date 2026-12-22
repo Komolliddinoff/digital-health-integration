@@ -5,7 +5,6 @@ Title: "Sick Leave CarePlan"
 Description: "FHIR R5 CarePlan profile representing a Sick Leave case (LN lifecycle)"
 * ^experimental = true
 * ^status = #draft
-* ^publisher = "UZINFOCOM"
 
 * intent = #plan
 

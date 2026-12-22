@@ -7,7 +7,6 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms to UZ Core 
 * name = "PharmcomRegistryDoseFormToMedicationDoseFormCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(PharmcomRegistryDoseFormVS)
 * targetScopeCanonical = "https://terminology.dhp.uz/fhir/core/ValueSet/medication-doseform-vs"
 

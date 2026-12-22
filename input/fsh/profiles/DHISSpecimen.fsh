@@ -5,7 +5,6 @@ Title: "DHIS Specimen Profile"
 Description: "Profile for a biological specimen collected for tuberculosis laboratory testing in the DHIS information system."
 * ^experimental = true
 * ^status = #active
-* ^publisher = "Uzinfocom"
 
 * identifier 0..* MS
 * identifier ^short = "Sample identifier"

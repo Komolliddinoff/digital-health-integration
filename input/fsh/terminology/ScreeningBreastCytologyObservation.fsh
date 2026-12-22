@@ -5,7 +5,6 @@ Title: "Screening Breast Cytology Observation"
 Description: "Breast cytology conclusion classified using the Yokohama system."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * code = screening-specialized-observation-parameter-cs#scrn-0073-00029
 * value[x] 1..1 MS

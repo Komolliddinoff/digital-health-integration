@@ -9,7 +9,6 @@ Description: "Maps DMED `transporting_method` to `patient-transport-mobility-cs`
 * name = "DMEDForm003TransportingMethodCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-transporting-method-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/patient-transport-mobility-cs"
 * group[=].element[+].code = #"can_move_independently"
@@ -37,7 +36,6 @@ Description: "Maps DMED `result_treatment` to `Encounter.admission.dischargeDisp
 * name = "DMEDForm003ResultTreatmentDischargeDispositionCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-result-treatment-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-discharge-disposition-home-cs"
 * group[=].element[+].code = #"discharged"
@@ -112,7 +110,6 @@ Description: "Maps DMED `result_treatment` deaths to the value of the `death-con
 * name = "DMEDForm003ResultTreatmentDeathCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-result-treatment-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/death-context-cs"
 * group[=].element[+].code = #"deceased_in_er"
@@ -155,7 +152,6 @@ Description: "Maps DMED `hospitalization_reason` to the SNOMED CT value of the F
 * name = "DMEDForm003HospitalizationReasonCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-hospitalization-reason-cs"
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"disease"
@@ -188,7 +184,6 @@ Description: "Maps DMED `working_capacity` to `work-capacity-status-cs`."
 * name = "DMEDForm003WorkingCapacityCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-working-capacity-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/work-capacity-status-cs"
 * group[=].element[+].code = #"recovered"
@@ -226,7 +221,6 @@ Description: "Maps DMED `analyses[].title` to the admission screening Observatio
 * name = "DMEDForm003AnalysesCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * targetScopeCanonical = Canonical(DMEDForm003AnalysisMappingTargetVS)
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-analyses-cs"
 * group[=].target = "http://loinc.org"

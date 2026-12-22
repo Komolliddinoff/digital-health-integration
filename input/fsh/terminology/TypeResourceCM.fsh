@@ -7,7 +7,6 @@ Description: "Maps the local record artifact type codes to SNOMED CT."
 * name = "TypeResourceToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 
 * group.source = Canonical(TypeResourceCS)
 * sourceScopeCanonical = Canonical(NarcologyTypeResourceVS)

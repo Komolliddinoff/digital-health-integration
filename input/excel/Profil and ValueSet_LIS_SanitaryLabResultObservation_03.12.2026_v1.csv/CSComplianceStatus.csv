@@ -1,0 +1,8 @@
+CODE	UZB	RUS	ENG
+COMPLIANT	Me'yorga mos	Соответствует норме	Compliant
+BELOW	Me'yordan past	Ниже нормы	Below the norm
+ABOVE	Me'yordan yuqori	Выше нормы	Above the norm
+NON_COMPLIANT	Me'yorga mos emas	Не соответствует норме	Non-compliant
+UNCERTAIN	Shartli moslik	Неопределённый результат	Uncertain
+UNKNOWN	Noma'lum	Неизвестно	Unknown
+NOT_APPLICABLE	Qo'llanilmaydi	Не применимо	Not applicable

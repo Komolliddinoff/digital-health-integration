@@ -5,7 +5,6 @@ Title: "Hepatitis Encounter"
 Description: "Encounter profile for hepatitis-related clinical encounters"
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * subject 1..1 MS
 * subject only Reference(HepatitisPatient)

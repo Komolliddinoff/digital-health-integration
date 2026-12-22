@@ -7,7 +7,6 @@ Description: "Обследование с целью определения кл
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-15"
-* ^publisher = "Uzinfocom"
 
 * status = #final
 

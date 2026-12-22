@@ -7,7 +7,6 @@ Description: "Observation defining the TNM stage group of a patient's cancer."
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-15"
-* ^publisher = "Uzinfocom"
 
 * status = #final
 

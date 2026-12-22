@@ -6,7 +6,6 @@ Description: "An operation recorded in the surgical procedures section of a form
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-28"
-* ^publisher = "Uzinfocom"
 
 * category ^slicing.discriminator.type = #value
 * category ^slicing.discriminator.path = "$this"

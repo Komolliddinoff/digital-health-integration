@@ -6,7 +6,6 @@ Description: "EpisodeOfCare profile representing the process of care for a patie
 
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * identifier ^slicing.discriminator.type = #value
 * identifier ^slicing.discriminator.path = "system"

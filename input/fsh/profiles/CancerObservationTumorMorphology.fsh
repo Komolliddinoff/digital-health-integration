@@ -7,7 +7,6 @@ Description: "Observation describing the morphological classification of a patie
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-15"
-* ^publisher = "Uzinfocom"
 
 * status = #final
 

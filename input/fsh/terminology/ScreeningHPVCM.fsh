@@ -7,7 +7,6 @@ Description: "Maps local UZ screening HPV result codes to SNOMED CT."
 * name = "ScreeningHPVToSnomed"
 * status = #draft
 * experimental = false
-* publisher = "DHP Integration"
 
 * group.source = Canonical(ScreeningHPVCS)
 * sourceScopeCanonical = Canonical(ScreeningHPVVS)

@@ -17581,6 +17581,5 @@
   "name": "PharmcomRegistrySubstanceToInnCM",
   "status": "draft",
   "experimental": false,
-  "publisher": "Uzinfocom",
   "sourceScopeCanonical": "https://terminology.dhp.uz/fhir/integrations/ValueSet/pharmcom-registry-substance-vs"
 }

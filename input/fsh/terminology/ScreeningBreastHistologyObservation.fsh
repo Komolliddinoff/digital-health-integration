@@ -5,7 +5,6 @@ Title: "Screening Breast Histology Observation"
 Description: "Specialized screening Observation for breast histology and pathological TNM results."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * code = $sct#394597005
 * component[transformationZone] 0..0

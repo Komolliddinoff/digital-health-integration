@@ -6,7 +6,6 @@ Description: "Downloadable summary of a cervical or breast cancer screening epis
 * ^status = #retired
 * ^purpose = "Retained for validation and interpretation of legacy documents, including Composition resources that HPV continues to submit. The canonical and structural constraints remain available. New screening workflows do not require Composition or use it to decide plan completion; individual results are read by program identifier or through explicit plan/order links."
 * ^experimental = true
-* ^publisher = "DHP Integration"
 * insert ScreeningMetaSource
 
 * identifier 1..* MS

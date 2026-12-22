@@ -7,7 +7,6 @@ Description: "Observation describing cancer disease progression, its stage, and 
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-15"
-* ^publisher = "Uzinfocom"
 
 
 * status = #final

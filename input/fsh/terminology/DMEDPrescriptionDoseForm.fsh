@@ -4,7 +4,6 @@ Title: "DMED prescription dose form"
 Description: "DMED prescription dose forms, with the Russian names DMED shows."
 * insert OriginalCodeSystemDraft(dmed-prescription-dose-form-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 
 * #1 "Aэрозоль для ингаляций"
 * #2 "Аэрозоль для ингаляций дозированный"
@@ -397,7 +396,6 @@ Description: "Maps the DMED dose form to the UZ Core medication dose form. Forms
 * name = "DMEDPrescriptionDoseFormToMedicationDoseFormCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionDoseFormVS)
 * targetScopeCanonical = "https://terminology.dhp.uz/fhir/core/ValueSet/medication-doseform-vs"
 * group[+].source = Canonical(DMEDPrescriptionDoseFormCS)

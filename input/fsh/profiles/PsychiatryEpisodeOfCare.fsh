@@ -5,7 +5,6 @@ Title: "Psychiatry Episode of Care Profile"
 Description: "Episode of care profile for the Psychiatry system."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * type contains group 1..1 MS
 * type[group] from NarcologyPsychiatryEpisodeOfCareTypeGroupVS (required)

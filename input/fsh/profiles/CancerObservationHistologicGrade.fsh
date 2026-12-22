@@ -7,7 +7,6 @@ Description: "Observation describing the histologic classification of a patient'
 * ^experimental = true
 * ^status = #active
 * ^date = "2026-09-15"
-* ^publisher = "Uzinfocom"
 
 
 * status = #final

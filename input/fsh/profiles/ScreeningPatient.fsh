@@ -5,7 +5,6 @@ Title: "Screening Patient"
 Description: "Patient profile for the cervical and breast cancer screening system, inheriting the structure of UZCorePatient."
 * ^status = #active
 * ^experimental = true
-* ^publisher = "DHP Integration"
 
 * identifier contains screeningId 0..1 MS
 * identifier[screeningId].system = "https://dhp.uz/fhir/core/sid/pid/uz/screening"

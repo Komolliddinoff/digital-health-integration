@@ -7,7 +7,6 @@ Description: "Maps DMED `disease_nature` values to the code a [Dispensary Condit
 * name = "DMEDDispensaryDiseaseNatureToDHP"
 * status = #draft
 * experimental = true
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDDispensaryDiseaseNatureVS)
 
 * group[+].source = Canonical(DMEDDispensaryDiseaseNatureCS)
