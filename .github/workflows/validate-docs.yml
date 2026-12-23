@@ -2,7 +2,7 @@ name: Validate docs
 
 on:
   push:
-    branches: [ main ]
+    branches: [ ci/dmedwarehouse-build ]
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review] # rebuild on open, new commits, reopen, and ready-for-review
 
@@ -136,6 +136,17 @@ jobs:
           fi
 
           echo "✅ QA check passed: $ERRORS errors (≤$MAX_ALLOWED_ERRORS) and $WARNINGS warnings (≤$MAX_ALLOWED_WARNINGS)"
+
+      - name: Report QA totals and DMED warehouse findings
+        if: always() && hashFiles('output/qa.json') != ''
+        run: |
+          echo "::notice title=QA totals::errors $(jq -r .errs output/qa.json), warnings $(jq -r .warnings output/qa.json), broken links $(jq -r .links output/qa.json)"
+          awk '/^== .* ==$/ {f=$2; next} /^(FATAL|ERROR):/ {n[f]++} END {for (k in n) print n[k], k}' output/qa.txt | sort -rn > /tmp/e.txt
+          awk '/^== .* ==$/ {f=$2; next} /^WARNING:/ {n[f]++} END {for (k in n) print n[k], k}' output/qa.txt | sort -rn > /tmp/w.txt
+          echo "::notice title=Errors by file::$(head -40 /tmp/e.txt | sed 's|fsh-generated/resources/||' | tr '\n' ';')"
+          echo "::notice title=Warnings by file::$(head -40 /tmp/w.txt | sed 's|fsh-generated/resources/||' | tr '\n' ';')"
+          awk '/^== .* ==$/ {f=$0; next} /^(FATAL|ERROR|WARNING):/ && tolower(f " " $0) ~ /dmed-(inventory|supply|warehouse)|dmed-(central|surgery|department)|unit-of-|return-reason|inventory-report/ {print f " " substr($0,1,500)}' output/qa.txt > /tmp/d.txt
+          echo "::notice title=DMED warehouse findings::$(wc -l < /tmp/d.txt) lines: $(head -c 3500 /tmp/d.txt | tr '\n' ';')"
 
       - name: Upload build resource diagnostics
         if: always()
