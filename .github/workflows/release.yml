@@ -68,7 +68,7 @@ jobs:
 
       - name: Build IG
         env:
-          JAVA_TOOL_OPTIONS: "-Xmx8g -Dfile.encoding=UTF-8"
+          JAVA_TOOL_OPTIONS: "-Xmx10g -XX:MaxHeapFreeRatio=30 -XX:MinHeapFreeRatio=10 -Dfile.encoding=UTF-8"
         run: |
           # Run the publisher directly against the working https terminology server;
           # scripts/_genonce.sh would fall back to `-tx n/a` and skip terminology validation.
