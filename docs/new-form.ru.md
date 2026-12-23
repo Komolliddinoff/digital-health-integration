@@ -18,7 +18,7 @@
 | 4 | Пример-документ (`Bundle`) | `input/fsh/examples/Form0XX....fsh` |
 | 5 | Страница соответствия полей | `input/pagecontent/form-0XX-mapping.md` |
 | 6 | Вступление к профилю | `input/pagecontent/StructureDefinition-<id профиля>-intro.md` |
-| 7 | Регистрация страницы и пункт меню | блок `pages:` в `sushi-config.yaml`, пункт в `input/includes/menu.xml` |
+| 7 | Регистрация страницы, пункт меню и ссылки из обзора форм | блок `pages:` в `sushi-config.yaml`, пункт в `input/includes/menu.xml`, `forms-overview.md` и `forms-volume-*.md` (+ переводы) |
 | 8 | Переводы (ru + uz): страницы и `^short` профиля | `input/translations/{ru,uz}/pagecontent/`, `input/translations/{ru,uz}/StructureDefinition-<id профиля>.po` |
 | 9 | Запись в чейнджлоге | `input/pagecontent/changelog.md` (+ переводы) |
 
@@ -263,6 +263,11 @@ pages:
       </li>
 ```
 
+Затем добавьте ссылки на неё из обзора форм, на всех трёх языках (`input/pagecontent/` и `input/translations/{ru,uz}/pagecontent/`). Сборка об отсутствующей ссылке не предупредит:
+
+- `forms-overview.md`: в перечень форм со страницами соответствия под таблицей, по порядку номеров;
+- `forms-volume-*.md`: номер формы на странице её тома и везде, где она упоминается на страницах других томов. Все упоминания найдёт `grep -rnw 0XX input/pagecontent/forms-*.md input/translations/*/pagecontent/forms-*.md`.
+
 ### 9. Переводы
 
 - **Страницы.** Каждая страница IG существует на трёх языках: английский оригинал в `input/pagecontent/` и одноимённые переводы в `input/translations/ru/pagecontent/` и `input/translations/uz/pagecontent/`. Переведите страницу соответствия и вступление к профилю на русский и узбекский в том же PR.
@@ -296,6 +301,7 @@ pages:
 - [ ] [Индекс полей](field-index.md): новые поля формы добавлены, у повторных форма дописана в Also in
 - [ ] Файл вступления `StructureDefinition-<id>-intro.md`
 - [ ] Запись в `pages:` и пункт меню в `sushi-config.yaml`
+- [ ] Ссылки на страницу из `forms-overview.md` и `forms-volume-*.md` на трёх языках
 - [ ] Переводы страниц и профиля в `input/translations/{ru,uz}/`
 - [ ] Запись в `changelog.md` (`### In development`) + переводы
 - [ ] Сборка `scripts/_genonce.sh` без новых ошибок QA

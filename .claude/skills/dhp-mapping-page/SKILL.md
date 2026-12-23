@@ -119,6 +119,11 @@ the top as the other translated pages have. Headers:
 Example code displays use the ru or uz designation of the code. Use plain `"..."`
 quotes rather than guillemets, and a spaced hyphen rather than an em dash.
 
+If the integration covers a numbered Ministry of Health form, link the form's
+number to the page in all three languages: in the list of mapped forms under the
+table in `forms-overview.md`, and wherever `forms-volume-*.md` mentions the form.
+The build does not report a missing link.
+
 ## Stage 5 - Check
 
 ```bash

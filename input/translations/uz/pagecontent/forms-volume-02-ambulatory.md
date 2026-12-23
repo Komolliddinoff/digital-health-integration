@@ -49,7 +49,7 @@ Quyidagi ketma-ketlik bitta tashrifdan chiqadigan shu tarmoqlarni ko'rsatadi:
 | 030-3 | Psixonevrologik muassasa dispanser ro'yxatidan o'chirilgan bemor uchun statistik talon | Varaqa |
 | 035, 035-1 | Vrachlik-maslahat komissiyasi xulosalari jurnali (035); mehnatga layoqatsizlik varaqalarini uzaytirish jurnali (035-1) | Jurnal |
 | 037, 037-1 | Umumiy yo'llanma/almashish varaqasi (037); prenatal skriningga yo'llanma (037-1) | Yo'llanma |
-| 043, 044 | Tibbiy ma'lumotnomalar (chet el fuqarolari uchun; chet elga chiquvchilar uchun) | Ma'lumotnoma |
+| 043, [044](form-044-mapping.html) | Tibbiy ma'lumotnomalar (chet el fuqarolari uchun; chet elga chiquvchilar uchun) | Ma'lumotnoma |
 | 051 | Oila hamshirasining kundalik faoliyati | Jurnal |
 | 053 | Harbiy xizmatga chaqiriluvchining davolanish kartasi | Karta |
 | 056 | Shaxsning aqldan ozganligi to'g'risidagi masalani hal qiluvchi komissiya ko'rigining tibbiy xulosasi | Xulosa |
