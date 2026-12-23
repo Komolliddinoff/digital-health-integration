@@ -125,7 +125,7 @@ DMED Sklad ведёт учёт лекарственных средств кли�
 | Исполняемая строка требования | - | ссылка на [DMEDSupplyRequest](#requesting-stock) | `basedOn` |
 | Партия на складе, с которого уходит запас | - | ссылка на [DMEDInventoryItem](#recording-a-stock-lot) | `suppliedItem.itemReference` |
 | Перемещаемое количество | [UnitOfPackageVS](ValueSet-unit-of-package-vs.html) | `40` `unit-of-primary-package-cs#pac-0001-00002` (Ампула) | `suppliedItem.quantity` |
-| Причина возврата | - | `Damaged ampoules found on receipt` ([пример возврата](SupplyDelivery-example-dmed-supply-delivery-return.html)) | `suppliedItem.extension[returnReason]` |
+| Причина возврата | [DMEDSupplyDeliveryReturnReasonVS](ValueSet-dmed-supplydelivery-return-reason-vs.html) | `dmed-supplydelivery-return-reason-cs#damaged` (Повреждено) ([пример возврата](SupplyDelivery-example-dmed-supply-delivery-return.html)) | `suppliedItem.extension[returnReason]` |
 | Время приёмки | - | `2026-10-28T14:30:00Z` | `occurrenceDateTime` |
 | Склад, с которого уходит запас | - | ссылка на [Location](#supporting-resources) | `extension[deliverFrom]` |
 | Принимающий склад | - | ссылка на [Location](#supporting-resources) | `destination` |

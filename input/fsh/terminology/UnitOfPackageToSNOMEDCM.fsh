@@ -43,7 +43,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Ampule"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00007
-* group[=].element[=].display = "singan xalqali ampula"
+* group[=].element[=].display = "Sinish halqali ampula"
 * group[=].element[=].target[+].code = #732978007
 * group[=].element[=].target[=].display = "Ampule"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -54,11 +54,6 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00009
 * group[=].element[=].display = "O'ralgan ampula"
-* group[=].element[=].target[+].code = #732978007
-* group[=].element[=].target[=].display = "Ampule"
-* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
-* group[=].element[+].code = #pac-0001-00010
-* group[=].element[=].display = "Singan xalqali ampula"
 * group[=].element[=].target[+].code = #732978007
 * group[=].element[=].target[=].display = "Ampule"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -73,37 +68,37 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Applicator"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #pac-0001-00013
-* group[=].element[=].display = "Balon"
+* group[=].element[=].display = "Ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00014
-* group[=].element[=].display = "Aerozollik balon"
+* group[=].element[=].display = "Aerozollik ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00015
-* group[=].element[=].display = "Dozalash pompasi bilan balon"
+* group[=].element[=].display = "Dozalash pompasi bilan ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00016
-* group[=].element[=].display = "O'lchash klapanli silindr"
+* group[=].element[=].display = "Dozalovchi klapanli ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00017
-* group[=].element[=].display = "Sprey qurilma balon"
+* group[=].element[=].display = "Sprey qurilma ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00018
-* group[=].element[=].display = "Bonka"
+* group[=].element[=].display = "Banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #pac-0001-00019
-* group[=].element[=].display = "Vintli bo'yinli bonka"
+* group[=].element[=].display = "Vintli bo'yinli banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -128,17 +123,17 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00024
-* group[=].element[=].display = "Tomizgich shisha"
+* group[=].element[=].display = "Tomizgich-shisha"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00025
-* group[=].element[=].display = "Shisha"
+* group[=].element[=].display = "Butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00026
-* group[=].element[=].display = "Yopilgan tiqinli shisha"
+* group[=].element[=].display = "Ishqalab moslangan tiqinli butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -148,27 +143,27 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Inhaler"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #pac-0001-00028
-* group[=].element[=].display = "O'lchovlik ingolyator"
+* group[=].element[=].display = "Dozalovchi ingalyator"
 * group[=].element[=].target[+].code = #732997007
 * group[=].element[=].target[=].display = "Inhaler"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00029
-* group[=].element[=].display = "O'lchovlik ingolyator \"multihaler\""
+* group[=].element[=].display = "Dozalovchi ingalyator \"multihaler\""
 * group[=].element[=].target[+].code = #732997007
 * group[=].element[=].target[=].display = "Inhaler"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00030
-* group[=].element[=].display = "O'lchovlik ingolyator \"twistheiler\""
+* group[=].element[=].display = "Dozalovchi ingalyator \"twisthaler\""
 * group[=].element[=].target[+].code = #732997007
 * group[=].element[=].target[=].display = "Inhaler"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00031
-* group[=].element[=].display = "O'lchovlik ingolyator \"turbuhaler\""
+* group[=].element[=].display = "Dozalovchi ingalyator \"turbuhaler\""
 * group[=].element[=].target[+].code = #732997007
 * group[=].element[=].target[=].display = "Inhaler"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00032
-* group[=].element[=].display = "O'lchovlik ingolyator \"cyclohaler\""
+* group[=].element[=].display = "Dozalovchi ingalyator \"cyclohaler\""
 * group[=].element[=].target[+].code = #732997007
 * group[=].element[=].target[=].display = "Inhaler"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -213,12 +208,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00041
-* group[=].element[=].display = "Kartrij tutqichi shrits qalam uchun ikki seksiyali erituvchi"
+* group[=].element[=].display = "Shprits-qalam uchun erituvchili ikki seksiyali kartrij"
 * group[=].element[=].target[+].code = #732988008
 * group[=].element[=].target[=].display = "Cartridge"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00042
-* group[=].element[=].display = "Shprits ruchkali kartrij uchun ikki seksiyali erituvchi \"reko-pen\""
+* group[=].element[=].display = "\"Reko-pen\" shprits-qalami uchun erituvchili ikki seksiyali kartrij"
 * group[=].element[=].target[+].code = #732988008
 * group[=].element[=].target[=].display = "Cartridge"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -253,7 +248,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00049
-* group[=].element[=].display = "Plyonkali konteyner \"plastelin\""
+* group[=].element[=].display = "Plyonkali konteyner \"plastiplen\""
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -268,7 +263,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00052
-* group[=].element[=].display = "Polivinilxlorid va polietilen plyonkadan tayyorlangan shamchasi"
+* group[=].element[=].display = "Polivinilxlorid va polietilen plyonkadan suppozitoriy konteyneri"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -338,12 +333,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00066
-* group[=].element[=].display = "Laminatlangan lo'p qatlamli paketcha"
+* group[=].element[=].display = "Laminatlangan ko'p qatlamli paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00067
-* group[=].element[=].display = "Termopayvandlanadigan ko'p katlamli paketcha"
+* group[=].element[=].display = "Issiqlikda payvandlanadigan ko'p qatlamli paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -363,7 +358,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #pac-0001-00071
-* group[=].element[=].display = "Qalam qutisi"
+* group[=].element[=].display = "Penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -383,17 +378,17 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00075
-* group[=].element[=].display = "Quvur"
+* group[=].element[=].display = "Tyubik"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00076
-* group[=].element[=].display = "Quvur tomizgich"
+* group[=].element[=].display = "Tyubik-tomizgich"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00077
-* group[=].element[=].display = "Vanali quvur tomizgich"
+* group[=].element[=].display = "Klapanli tyubik-tomizgich"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -403,7 +398,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #pac-0001-00079
-* group[=].element[=].display = "Hujayrasiz konturli qadoq"
+* group[=].element[=].display = "Uyachasiz konturli qadoq"
 * group[=].element[=].target[+].code = #733018009
 * group[=].element[=].target[=].display = "Strip"
 * group[=].element[=].target[=].relationship = #equivalent
@@ -413,17 +408,17 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00081
-* group[=].element[=].display = "Hujayra konturli qadoq"
+* group[=].element[=].display = "Uyachali konturli qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #pac-0001-00082
-* group[=].element[=].display = "Hujayra konturli teshilgan qadoq"
+* group[=].element[=].display = "Perforatsiyalangan uyachali konturli qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00083
-* group[=].element[=].display = "Hujayra konturi juftlangan qadoq"
+* group[=].element[=].display = "Juftlangan uyachali konturli qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -493,7 +488,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Syringe"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00097
-* group[=].element[=].display = "Shprits ruchkadagi shprits"
+* group[=].element[=].display = "Shprits-qalamdagi shprits"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -513,7 +508,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Syringe"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00101
-* group[=].element[=].display = "Bir martalik shprits"
+* group[=].element[=].display = "Bir dozali shprits"
 * group[=].element[=].target[+].code = #733020007
 * group[=].element[=].target[=].display = "Syringe"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -543,72 +538,72 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Syringe"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00107
-* group[=].element[=].display = "Shprits qalam"
+* group[=].element[=].display = "Shprits-qalam"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #pac-0001-00108
-* group[=].element[=].display = "Bir martalik shprits qalam \"solostar\""
+* group[=].element[=].display = "Bir martalik \"SoloStar\" shprits-qalami"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00109
-* group[=].element[=].display = "Shpritsli qalam ikki kamerali"
+* group[=].element[=].display = "Ikki kamerali shprits-qalam"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00110
-* group[=].element[=].display = "Shprits qalam \"solostar\""
+* group[=].element[=].display = "\"SoloStar\" shprits-qalami"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00111
-* group[=].element[=].display = "Shprits qadoq"
+* group[=].element[=].display = "Shprits-tyubik"
 * group[=].element[=].target[+].code = #733020007
 * group[=].element[=].target[=].display = "Syringe"
 * group[=].element[=].target[=].relationship = #related-to
 * group[=].element[+].code = #pac-0001-00112
-* group[=].element[=].display = "Alyuminiy balon"
+* group[=].element[=].display = "Alyuminiy ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00113
-* group[=].element[=].display = "Alyuminiy aerozolli balon"
+* group[=].element[=].display = "Alyuminiy aerozolli ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00114
-* group[=].element[=].display = "Dozalash moslamasili alyuminiy aerozol balon"
+* group[=].element[=].display = "Dozalash moslamasili alyuminiy aerozol ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00115
-* group[=].element[=].display = "Dozalash moslamasi va doza raqami ko'rsatkichi bo'lgan alyuminiy aerozol qutisi"
+* group[=].element[=].display = "Dozalovchi moslamali va dozalar soni ko'rsatkichli alyuminiy aerozol ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00116
-* group[=].element[=].display = "Dozalash klaponli alyuminiy aerozol balon"
+* group[=].element[=].display = "Dozalash klapanli alyuminiy aerozol ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00117
-* group[=].element[=].display = "Nasos turidagi dozalash klapon alyuminiy aerozol balon"
+* group[=].element[=].display = "Nasos turidagi dozalash klapan alyuminiy aerozol ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00118
-* group[=].element[=].display = "Uzluksiz klaponli alyuminiy aerozol balon"
+* group[=].element[=].display = "Uzluksiz klapanli alyuminiy aerozol ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00119
-* group[=].element[=].display = "Purkagichli alyuminiy aerozol balon"
+* group[=].element[=].display = "Purkagichli alyuminiy aerozol ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00120
-* group[=].element[=].display = "Alyuminiy bonka"
+* group[=].element[=].display = "Alyuminiy banka"
 * group[=].element[=].target[+].code = #1382268001
 * group[=].element[=].target[=].display = "Can"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -618,17 +613,17 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00122
-* group[=].element[=].display = "Alyuminiy qalam qutisi"
+* group[=].element[=].display = "Alyuminiy penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00123
-* group[=].element[=].display = "Alyuminiy quvur"
+* group[=].element[=].display = "Alyuminiy tuba"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00124
-* group[=].element[=].display = "Laminatlangan alyuminiy quvur"
+* group[=].element[=].display = "Laminatlangan alyuminiy tuba"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -638,32 +633,32 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00126
-* group[=].element[=].display = "Alyuminiy folgali paket"
+* group[=].element[=].display = "Alyuminiy folga paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00127
-* group[=].element[=].display = "Suv o'tkazmaydigan alyuminiy folgali paket"
+* group[=].element[=].display = "Suv o'tkazmaydigan alyuminiy folga paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00128
-* group[=].element[=].display = "Laminatlangan alyuminiy folgali paket"
+* group[=].element[=].display = "Laminatlangan alyuminiy folga paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00129
-* group[=].element[=].display = "Laminatlangan alyuminiy folgali ko'p qatlamli paket"
+* group[=].element[=].display = "Ko'p qatlamli alyuminiy folga paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00130
-* group[=].element[=].display = "Alyuminiy folgali paket"
+* group[=].element[=].display = "Alyuminiy folga paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00131
-* group[=].element[=].display = "Laminatlangan alyuminiy folgali paket"
+* group[=].element[=].display = "Laminatlangan alyuminiy folga paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -671,52 +666,52 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].display = "Qog'oz"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #pac-0001-00133
-* group[=].element[=].display = "Qog'oz sumka"
+* group[=].element[=].display = "Qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00134
-* group[=].element[=].display = "Qog'oz sumka ikki qavatli"
+* group[=].element[=].display = "Ikki qatlamli qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00135
-* group[=].element[=].display = "Ko'p qatlamli qog'oz sumka"
+* group[=].element[=].display = "Ko'p qatlamli qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00136
-* group[=].element[=].display = "Qog'oz sumka"
+* group[=].element[=].display = "Qog'oz paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00137
-* group[=].element[=].display = "Qog'ozli qadoq"
+* group[=].element[=].display = "Qog'oz qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00138
-* group[=].element[=].display = "Laminatlangan plyonka va qog'ozli konteyner \"plastelin\""
+* group[=].element[=].display = "Laminatlangan plyonka va qog'ozdan konteyner \"plastiplen\""
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00139
-* group[=].element[=].display = "Laminatlangan plyonka va qog'ozli konteyner \"poliform\""
+* group[=].element[=].display = "Laminatlangan plyonka va qog'ozdan konteyner \"poliform\""
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00140
-* group[=].element[=].display = "Laminatlangan qog'ozli paket"
+* group[=].element[=].display = "Laminatlangan qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00141
-* group[=].element[=].display = "Laminatlangan juftlangan qog'ozli paket"
+* group[=].element[=].display = "Juftlangan laminatlangan qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00142
-* group[=].element[=].display = "Laminatlangan qog'ozli paketcha"
+* group[=].element[=].display = "Laminatlangan qog'oz paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -724,7 +719,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].display = "Mumlangan qog'oz"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #pac-0001-00144
-* group[=].element[=].display = "Qalay bonka"
+* group[=].element[=].display = "Qalay banka"
 * group[=].element[=].target[+].code = #1382268001
 * group[=].element[=].target[=].display = "Can"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -744,7 +739,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00148
-* group[=].element[=].display = "Termopayvandlangan birlashtirilgan meterialdan tayyorlangan paket"
+* group[=].element[=].display = "Issiqlikda payvandlanadigan birlashtirilgan materialdan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -754,7 +749,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00150
-* group[=].element[=].display = "Birlashtirilgan biriktirilgan materialdan tayyorlangan paketcha"
+* group[=].element[=].display = "Birlashtirilgan materialdan juftlangan paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -774,42 +769,42 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00154
-* group[=].element[=].display = "buflen materialidan tayyorlangan termopayvandlangan paket"
+* group[=].element[=].display = "\"Buflen\" materialidan issiqlikda payvandlanadigan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00155
-* group[=].element[=].display = "buflen materialidan birlashtirilgan paketcha"
+* group[=].element[=].display = "\"Buflen\" birlashtirilgan materialidan paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00156
-* group[=].element[=].display = "multifol materialidan tayyorlangan ko'p qatlamli paketcha"
+* group[=].element[=].display = "\"Multifol\" materialidan ko'p qatlamli paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00157
-* group[=].element[=].display = "multifol materialidan birlashtirilgan paketcha"
+* group[=].element[=].display = "\"Multifol\" birlashtirilgan materialidan paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00158
-* group[=].element[=].display = "Dozalash klaponli aerozolli metall balon"
+* group[=].element[=].display = "Dozalash klapanli aerozolli metall ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00159
-* group[=].element[=].display = "Dozalash klapon va mundshtukli aerozolli metall balon"
+* group[=].element[=].display = "Dozalash klapan va mundshtukli aerozolli metall ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00160
-* group[=].element[=].display = "Metall balon"
+* group[=].element[=].display = "Metall ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00161
-* group[=].element[=].display = "Metall bonka"
+* group[=].element[=].display = "Metall banka"
 * group[=].element[=].target[+].code = #1382268001
 * group[=].element[=].target[=].display = "Can"
 * group[=].element[=].target[=].relationship = #equivalent
@@ -834,17 +829,17 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Ampule"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00166
-* group[=].element[=].display = "Dozalash klapanli plastik balon"
+* group[=].element[=].display = "Dozalash klapanli plastik ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00167
-* group[=].element[=].display = "Purkagichli plastik balon"
+* group[=].element[=].display = "Purkagichli plastik ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00168
-* group[=].element[=].display = "Plastik bonka"
+* group[=].element[=].display = "Plastik banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -854,7 +849,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00170
-* group[=].element[=].display = "Plastik shisha"
+* group[=].element[=].display = "Plastik butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -869,12 +864,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00173
-* group[=].element[=].display = "Plastik konteyner \"terufleks\""
+* group[=].element[=].display = "Uch qismli plastik konteyner \"Teruflex\""
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00174
-* group[=].element[=].display = "To'rtga bo'lingan plastik konteyner \"terufleks\""
+* group[=].element[=].display = "To'rt qismli plastik konteyner \"Teruflex\""
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -899,27 +894,27 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00179
-* group[=].element[=].display = "Ikki bo'limli plastik konteyner"
+* group[=].element[=].display = "Juftlangan plastik konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00180
-* group[=].element[=].display = "Plastik konteyner"
+* group[=].element[=].display = "Uch qismli plastik konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00181
-* group[=].element[=].display = "Plazmaferez uchun plastik konteyner"
+* group[=].element[=].display = "Plazmaferez uchun uch qismli plastik konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00182
-* group[=].element[=].display = "To'rtga bo'lingan plastik konteyner"
+* group[=].element[=].display = "To'rt qismli plastik konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00183
-* group[=].element[=].display = "Plazmaferez uchun to'rtga bo'lingan plastik konteyner"
+* group[=].element[=].display = "Plazmaferez uchun to'rt qismli plastik konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -934,12 +929,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00186
-* group[=].element[=].display = "Plastik qalam qutisi"
+* group[=].element[=].display = "Plastik penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00187
-* group[=].element[=].display = "Plastik quvur"
+* group[=].element[=].display = "Plastik tuba"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -978,11 +973,6 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[+].code = #733020007
 * group[=].element[=].target[=].display = "Syringe"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
-* group[=].element[+].code = #pac-0001-00195
-* group[=].element[=].display = "Penoplast konteyner"
-* group[=].element[=].target[+].code = #732990009
-* group[=].element[=].target[=].display = "Container"
-* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00196
 * group[=].element[=].display = "Polivinilxloridli plastik konteyner \"viafleks\""
 * group[=].element[=].target[+].code = #732990009
@@ -1009,7 +999,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00201
-* group[=].element[=].display = "Polivinilxlorid plyonkali paket"
+* group[=].element[=].display = "Polivinilxlorid plyonkadan konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1019,12 +1009,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Ampule"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00203
-* group[=].element[=].display = "Polimer bonka"
+* group[=].element[=].display = "Polimer banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00204
-* group[=].element[=].display = "Birinchi ochilish nazoratili polimer bonka"
+* group[=].element[=].display = "Birinchi ochilish nazoratili polimer banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1039,7 +1029,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00207
-* group[=].element[=].display = "Polimer shishasi"
+* group[=].element[=].display = "Polimer butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1069,12 +1059,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00213
-* group[=].element[=].display = "Polimer qalam qutisi"
+* group[=].element[=].display = "Polimer penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00214
-* group[=].element[=].display = "Granula xisoblagichli polimer qalam qutisi"
+* group[=].element[=].display = "Granula xisoblagichli polimer penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1084,12 +1074,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00216
-* group[=].element[=].display = "Polimer quvur"
+* group[=].element[=].display = "Polimer tuba"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00217
-* group[=].element[=].display = "Polimer quvurcha tomizgich"
+* group[=].element[=].display = "Polimer tyubik-tomizgich"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1149,12 +1139,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Ampule"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00229
-* group[=].element[=].display = "Polipropilen bonka"
+* group[=].element[=].display = "Polipropilen banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00230
-* group[=].element[=].display = "Polipropilen shisha"
+* group[=].element[=].display = "Polipropilen butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1164,17 +1154,17 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00232
-* group[=].element[=].display = "Polipropilen qalam qutisi"
+* group[=].element[=].display = "Polipropilen penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00233
-* group[=].element[=].display = "Polipropilen quvur"
+* group[=].element[=].display = "Polipropilen tuba"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00234
-* group[=].element[=].display = "Polipropilen quvurcha tomizgich"
+* group[=].element[=].display = "Polipropilen tyubik-tomizgich"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1214,7 +1204,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Syringe"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00242
-* group[=].element[=].display = "Polistirolli bonka"
+* group[=].element[=].display = "Polistirolli banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1224,7 +1214,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00244
-* group[=].element[=].display = "Polistirol qalam qutisi"
+* group[=].element[=].display = "Polistirol penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1244,17 +1234,17 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Ampule"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00248
-* group[=].element[=].display = "Polietilen balon"
+* group[=].element[=].display = "Polietilen ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00249
-* group[=].element[=].display = "Polietilen bonka"
+* group[=].element[=].display = "Polietilen banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00250
-* group[=].element[=].display = "Tomizgich qopqoqli polietilen bonka"
+* group[=].element[=].display = "Tomizgich qopqoqli polietilen banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1269,12 +1259,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00253
-* group[=].element[=].display = "Polietilen shisha"
+* group[=].element[=].display = "Polietilen butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00254
-* group[=].element[=].display = "Tomizgichli polietilen shisha"
+* group[=].element[=].display = "Tomizgichli polietilen butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1289,7 +1279,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00257
-* group[=].element[=].display = "Ikki qavatli polietilen paket"
+* group[=].element[=].display = "Ikki qatlamli polietilen paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1304,22 +1294,22 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00260
-* group[=].element[=].display = "Ikki qavatli polietilen paket"
+* group[=].element[=].display = "Ikki qatlamli polietilen paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00261
-* group[=].element[=].display = "Polietilen qalam qutisi"
+* group[=].element[=].display = "Polietilen penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00262
-* group[=].element[=].display = "Polietilen quvur"
+* group[=].element[=].display = "Polietilen tuba"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00263
-* group[=].element[=].display = "Polietilen tomizgich quvur"
+* group[=].element[=].display = "Polietilen tyubik-tomizgich"
 * group[=].element[=].target[+].code = #733024003
 * group[=].element[=].target[=].display = "Tube"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1359,7 +1349,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Syringe"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00271
-* group[=].element[=].display = "Polietilentereftalat bonka"
+* group[=].element[=].display = "Polietilentereftalat banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1369,7 +1359,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00273
-* group[=].element[=].display = "Polietilentereftalat shisha"
+* group[=].element[=].display = "Polietilentereftalat butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1384,11 +1374,6 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00276
-* group[=].element[=].display = "Polietilentereftalat flakon"
-* group[=].element[=].target[+].code = #732986007
-* group[=].element[=].target[=].display = "Bottle"
-* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
-* group[=].element[+].code = #pac-0001-00277
 * group[=].element[=].display = "Polietilentereftalat flakon"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
@@ -1409,7 +1394,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00281
-* group[=].element[=].display = "Ikki qatlamli polietilen paket"
+* group[=].element[=].display = "Ikki qatlamli silikon paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1419,32 +1404,32 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00283
-* group[=].element[=].display = "Shishali aerozolli balon"
+* group[=].element[=].display = "Shisha aerozol ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00284
-* group[=].element[=].display = "Doimiy harakat klaponli shishali aerozol balon"
+* group[=].element[=].display = "Uzluksiz ishlovchi klapanli shisha aerozol ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00285
-* group[=].element[=].display = "Dozalash nasosli shisha balon"
+* group[=].element[=].display = "Dozalovchi nasosli shisha ballon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00286
-* group[=].element[=].display = "Shishali butilka"
+* group[=].element[=].display = "Shisha butilka"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00287
-* group[=].element[=].display = "Shisha shisha"
+* group[=].element[=].display = "Shisha butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00288
-* group[=].element[=].display = "Shishali flakon"
+* group[=].element[=].display = "Shisha flakon"
 * group[=].element[=].target[+].code = #733026001
 * group[=].element[=].target[=].display = "Vial"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1459,32 +1444,32 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Ampule"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00291
-* group[=].element[=].display = "To'q shishali bonka"
+* group[=].element[=].display = "To'q shishali banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00292
-* group[=].element[=].display = "Vintli bo'yinli to'q shishali bonka"
+* group[=].element[=].display = "Vintli bo'yinli to'q shishali banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00293
-* group[=].element[=].display = "To'q shishali butilka"
+* group[=].element[=].display = "To'q rangli shisha butilka"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00294
-* group[=].element[=].display = "To'q shishali butilka tomizgich"
+* group[=].element[=].display = "To'q rangli shisha tomizgich-butilka"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00295
-* group[=].element[=].display = "To'q shishali shisha"
+* group[=].element[=].display = "To'q rangli shisha butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00296
-* group[=].element[=].display = "Ishqalangan probkali to'q shishali shisha"
+* group[=].element[=].display = "Ishqalab moslangan tiqinli to'q rangli shisha butil"
 * group[=].element[=].target[+].code = #732986007
 * group[=].element[=].target[=].display = "Bottle"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1554,7 +1539,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #pac-0001-00310
-* group[=].element[=].display = "tatrafan plyonkali paket"
+* group[=].element[=].display = "\"Tatrafan\" plyonkadan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1567,7 +1552,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #related-to
 * group[=].element[+].code = #spac-0001-00002
-* group[=].element[=].display = "polietilen idish"
+* group[=].element[=].display = "polietilen bak"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1580,42 +1565,42 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #spac-0001-00005
-* group[=].element[=].display = "temir quti"
+* group[=].element[=].display = "tunuka banka"
 * group[=].element[=].target[+].code = #1382268001
 * group[=].element[=].target[=].display = "Can"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00006
-* group[=].element[=].display = "karton quti"
+* group[=].element[=].display = "karton banka"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00007
-* group[=].element[=].display = "metall quti"
+* group[=].element[=].display = "metall banka"
 * group[=].element[=].target[+].code = #1382268001
 * group[=].element[=].target[=].display = "Can"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #spac-0001-00008
-* group[=].element[=].display = "plastik quti"
+* group[=].element[=].display = "plastik banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00009
-* group[=].element[=].display = "polimer quti"
+* group[=].element[=].display = "polimer banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00010
-* group[=].element[=].display = "polipropilen quti"
+* group[=].element[=].display = "polipropilen banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00011
-* group[=].element[=].display = "polietilen quti"
+* group[=].element[=].display = "polietilen banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00012
-* group[=].element[=].display = "polietilen tereftalat qutisi"
+* group[=].element[=].display = "polietilentereftalat banka"
 * group[=].element[=].target[+].code = #732999005
 * group[=].element[=].target[=].display = "Jar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1630,7 +1615,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00015
-* group[=].element[=].display = "karton o'rash baraban"
+* group[=].element[=].display = "karton o'ralgan baraban"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1665,7 +1650,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00022
-* group[=].element[=].display = "temir bidon"
+* group[=].element[=].display = "tunuka bidon"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1754,28 +1739,28 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00041
-* group[=].element[=].display = "mahkamlash qo'shimchasi"
+* group[=].element[=].display = "mahkamlovchi qistirma"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00042
 * group[=].element[=].display = "karton ushlagich"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00043
-* group[=].element[=].display = "dozalash moslamasi - himoya korpusli ihaler"
+* group[=].element[=].display = "dozalovchi moslama - himoya g'ilofli ingalyator"
 * group[=].element[=].target[+].code = #732997007
 * group[=].element[=].target[=].display = "Inhaler"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00044
-* group[=].element[=].display = "polimer konteyner"
+* group[=].element[=].display = "polimer idish"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00045
-* group[=].element[=].display = "inhaler"
+* group[=].element[=].display = "ingalyator"
 * group[=].element[=].target[+].code = #732997007
 * group[=].element[=].target[=].display = "Inhaler"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #spac-0001-00046
-* group[=].element[=].display = "OptiClick kartrij tizimi"
+* group[=].element[=].display = "\"OptiClick\" kartrij tizimi"
 * group[=].element[=].target[+].code = #732988008
 * group[=].element[=].target[=].display = "Cartridge"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1829,7 +1814,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00058
-* group[=].element[=].display = "ko'pikli konteyner"
+* group[=].element[=].display = "penoplast konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1849,12 +1834,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00062
-* group[=].element[=].display = "ikkilamchi plastik konteyner"
+* group[=].element[=].display = "juftlangan plastik konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00063
-* group[=].element[=].display = "polivinilxloriddan konteyner"
+* group[=].element[=].display = "polivinilxlorid konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1869,7 +1854,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00066
-* group[=].element[=].display = "polistirolli konteyner"
+* group[=].element[=].display = "polistirol konteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1919,12 +1904,12 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00076
-* group[=].element[=].display = "ko'pikli quti"
+* group[=].element[=].display = "penoplast quti"
 * group[=].element[=].target[+].code = #418445004
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00077
-* group[=].element[=].display = "penopolistirol qutisi"
+* group[=].element[=].display = "penopolistirol quti"
 * group[=].element[=].target[+].code = #418445004
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1934,7 +1919,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00079
-* group[=].element[=].display = "polivinilxlorid qutisi"
+* group[=].element[=].display = "polivinilxlorid quti"
 * group[=].element[=].target[+].code = #418445004
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1944,7 +1929,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00081
-* group[=].element[=].display = "polistirol qutisi"
+* group[=].element[=].display = "polistirol quti"
 * group[=].element[=].target[+].code = #418445004
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1955,71 +1940,71 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].display = "qadoqlash lentasi"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00084
-* group[=].element[=].display = "laganda"
+* group[=].element[=].display = "patnis"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00085
-* group[=].element[=].display = "karton laganda"
+* group[=].element[=].display = "karton patnis"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00086
-* group[=].element[=].display = "polivinilxlorid laganda"
+* group[=].element[=].display = "polivinilxlorid patnis"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00087
-* group[=].element[=].display = "sumka"
+* group[=].element[=].display = "qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00088
-* group[=].element[=].display = "alyuminiy sumka"
+* group[=].element[=].display = "alyuminiy qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00089
-* group[=].element[=].display = "laminatlangan alyuminiy sumka"
+* group[=].element[=].display = "laminatlangan alyuminiy qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00090
-* group[=].element[=].display = "qog'oz sumka"
+* group[=].element[=].display = "qog'oz qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00091
-* group[=].element[=].display = "uch qatlamli qog'oz sumka"
+* group[=].element[=].display = "uch qatlamli qog'oz qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00092
-* group[=].element[=].display = "ko'p qatlamli qog'oz sumka"
+* group[=].element[=].display = "ko'p qatlamli qog'oz qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00093
-* group[=].element[=].display = "kompozit sumka"
+* group[=].element[=].display = "kombinatsiyalangan materialdan qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00094
-* group[=].element[=].display = "plastik to'rva"
+* group[=].element[=].display = "plastik qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00095
-* group[=].element[=].display = "polimer sumkasi"
+* group[=].element[=].display = "polimer qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00096
-* group[=].element[=].display = "polipropilen paket"
+* group[=].element[=].display = "polipropilen qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00097
-* group[=].element[=].display = "plastik to'rva"
+* group[=].element[=].display = "polietilen qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00098
-* group[=].element[=].display = "polipropilen paket"
+* group[=].element[=].display = "kichik polipropilen qop"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2035,28 +2020,28 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].display = "alyuminiy folga o'rami"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00102
-* group[=].element[=].display = "kino o'rami"
+* group[=].element[=].display = "plyonka o'rami"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00103
-* group[=].element[=].display = "tsellyuloza o'rami"
+* group[=].element[=].display = "sellyuloza o'rami"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00104
-* group[=].element[=].display = "qopqoq"
+* group[=].element[=].display = "muqova"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00105
 * group[=].element[=].display = "himoya qobig'i"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00106
-* group[=].element[=].display = "qog'oz qopqog'i"
+* group[=].element[=].display = "qog'oz muqova"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00107
-* group[=].element[=].display = "karton qopqoq"
+* group[=].element[=].display = "karton muqova"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00108
-* group[=].element[=].display = "plastik qopqoq"
+* group[=].element[=].display = "plastik muqova"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00109
-* group[=].element[=].display = "plastik to'rva"
+* group[=].element[=].display = "paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #equivalent
@@ -2076,87 +2061,87 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00113
-* group[=].element[=].display = "metalllashtirilgan paket"
+* group[=].element[=].display = "metallangan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00114
-* group[=].element[=].display = "alyuminiy folga sumkasi"
+* group[=].element[=].display = "alyuminiy folga paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00115
-* group[=].element[=].display = "laminatlangan alyuminiy folga sumkasi"
+* group[=].element[=].display = "laminatlangan alyuminiy folga paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00116
-* group[=].element[=].display = "qog'oz sumka"
+* group[=].element[=].display = "qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00117
-* group[=].element[=].display = "ko'p qatlamli qog'oz sumka"
+* group[=].element[=].display = "ko'p qatlamli qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00118
-* group[=].element[=].display = "laminatlangan qog'oz sumka"
+* group[=].element[=].display = "laminatlangan qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00119
-* group[=].element[=].display = "uch qatlamli laminatlangan qog'oz sumka"
+* group[=].element[=].display = "uch qatlamli laminatlangan qog'oz paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00120
-* group[=].element[=].display = "karton to'plami"
+* group[=].element[=].display = "karton paket"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00121
-* group[=].element[=].display = "kompozit sumka"
+* group[=].element[=].display = "kombinatsiyalangan materialdan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00122
-* group[=].element[=].display = "ikki tomonlama kompozit sumka"
+* group[=].element[=].display = "kombinatsiyalangan materialdan juftlangan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00123
-* group[=].element[=].display = "birlashtirilgan ko'p qatlamli materialdan tayyorlangan paket"
+* group[=].element[=].display = "ko'p qatlamli kombinatsiyalangan materialdan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00124
-* group[=].element[=].display = "plastik to'rva"
+* group[=].element[=].display = "plastik paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00125
-* group[=].element[=].display = "kino sumkasi"
+* group[=].element[=].display = "plyonkali paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00126
-* group[=].element[=].display = "havo pufakchalari sumkasi"
+* group[=].element[=].display = "havo pufakchali plyonkadan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00127
-* group[=].element[=].display = "polivinilxlorid sumkasi"
+* group[=].element[=].display = "polivinilxlorid paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00128
-* group[=].element[=].display = "polimer sumkasi"
+* group[=].element[=].display = "polimer paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00129
-* group[=].element[=].display = "ikki qatlamli polimer sumka"
+* group[=].element[=].display = "ikki qatlamli polimer paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2166,37 +2151,37 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00131
-* group[=].element[=].display = "ikki qavatli polipropilen paket"
+* group[=].element[=].display = "ikki qatlamli polipropilen paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00132
-* group[=].element[=].display = "plastik to'rva"
+* group[=].element[=].display = "polietilen paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00133
-* group[=].element[=].display = "ikki qavatli polietilen paket"
+* group[=].element[=].display = "ikki qatlamli polietilen paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00134
-* group[=].element[=].display = "issiqlik bilan yopishtiriladigan polietilen paket"
+* group[=].element[=].display = "issiqlikda payvandlanadigan polietilen paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00135
-* group[=].element[=].display = "yorug'likka chidamli plastik to'rva"
+* group[=].element[=].display = "yorug'lik o'tkazmaydigan polietilen paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00136
-* group[=].element[=].display = "ikki qavatli yorug'likka chidamli polietilen paket"
+* group[=].element[=].display = "ikki qatlamli yorug'lik o'tkazmaydigan polietilen paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00137
-* group[=].element[=].display = "polietilen tereftalat sumkasi"
+* group[=].element[=].display = "polietilentereftalat paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2206,112 +2191,112 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00139
-* group[=].element[=].display = "alyuminiy folga asosidagi birlashtirilgan materialdan tayyorlangan paket"
+* group[=].element[=].display = "alyuminiy folga asosidagi kombinatsiyalangan materialdan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00140
-* group[=].element[=].display = "polietilen selofan paketi"
+* group[=].element[=].display = "polietilen-selofan paket"
 * group[=].element[=].target[+].code = #732982009
 * group[=].element[=].target[=].display = "Bag"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00141
-* group[=].element[=].display = "ko'p qatlamli laminatlangan sumka"
+* group[=].element[=].display = "ko'p qatlamli laminatlangan paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00142
-* group[=].element[=].display = "alyuminiy sumka"
+* group[=].element[=].display = "alyuminiy paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00143
-* group[=].element[=].display = "alyuminiy folga sumkasi"
+* group[=].element[=].display = "alyuminiy folga paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00144
-* group[=].element[=].display = "laminatlangan alyuminiy folga sumkasi"
+* group[=].element[=].display = "laminatlangan alyuminiy folga paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00145
-* group[=].element[=].display = "laminatlangan qog'oz sumka"
+* group[=].element[=].display = "laminatlangan qog'oz paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00146
-* group[=].element[=].display = "kompozit sumka"
+* group[=].element[=].display = "kombinatsiyalangan materialdan paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00147
-* group[=].element[=].display = "Buffalo birlashtirilgan materialdan tayyorlangan sumka"
+* group[=].element[=].display = "\"Buflen\" kombinatsiyalangan materialdan paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00148
-* group[=].element[=].display = "plastik to'rva"
+* group[=].element[=].display = "polietilen paketcha"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00149
-* group[=].element[=].display = "paket"
+* group[=].element[=].display = "pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00150
-* group[=].element[=].display = "qog'oz paket"
+* group[=].element[=].display = "qog'oz pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00151
-* group[=].element[=].display = "karton paket"
+* group[=].element[=].display = "karton pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00152
-* group[=].element[=].display = "birlashtirilgan karton paket"
+* group[=].element[=].display = "kombinatsiyalangan karton pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00153
-* group[=].element[=].display = "banderol bilan yopishtirilgan karton paket"
+* group[=].element[=].display = "banderol bilan yopishtirilgan karton pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00154
-* group[=].element[=].display = "uyachali karton qadoq"
+* group[=].element[=].display = "uyachali karton pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00155
-* group[=].element[=].display = "bo'limli karton paket"
+* group[=].element[=].display = "to'siqli karton pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00156
-* group[=].element[=].display = "polimer paket"
+* group[=].element[=].display = "polimer pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00157
-* group[=].element[=].display = "konvert paket"
+* group[=].element[=].display = "konvert-pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00158
-* group[=].element[=].display = "osishga moslashgan konvert paketi"
+* group[=].element[=].display = "osib qo'yish moslamali konvert-pachka"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00159
-* group[=].element[=].display = "qalam qutisi"
+* group[=].element[=].display = "penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00160
-* group[=].element[=].display = "plastik qalam qutisi"
+* group[=].element[=].display = "plastik penal"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2319,10 +2304,10 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].display = "planshet"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00162
-* group[=].element[=].display = "plonka"
+* group[=].element[=].display = "plyonka"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00163
-* group[=].element[=].display = "termocho'ziluvchan plonka"
+* group[=].element[=].display = "termokirishuvchan plyonka"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00164
 * group[=].element[=].display = "polimer plyonka"
@@ -2352,7 +2337,7 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].display = "polietilen yeng"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00173
-* group[=].element[=].display = "paketcha"
+* group[=].element[=].display = "sashe"
 * group[=].element[=].target[+].code = #733013000
 * group[=].element[=].target[=].display = "Sachet"
 * group[=].element[=].target[=].relationship = #equivalent
@@ -2365,145 +2350,145 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Strip"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #spac-0001-00176
-* group[=].element[=].display = "polimer konteyner"
+* group[=].element[=].display = "polimer tara"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00177
-* group[=].element[=].display = "termal konteyner"
+* group[=].element[=].display = "termokonteyner"
 * group[=].element[=].target[+].code = #732990009
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00178
-* group[=].element[=].display = "transport qadoqlash"
+* group[=].element[=].display = "transport qadog'i"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00179
-* group[=].element[=].display = "paket"
+* group[=].element[=].display = "qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #spac-0001-00180
-* group[=].element[=].display = "hujayrasiz konturli qadoqlash"
+* group[=].element[=].display = "uyachasiz konturli qadoq"
 * group[=].element[=].target[+].code = #733018009
 * group[=].element[=].target[=].display = "Strip"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #spac-0001-00181
-* group[=].element[=].display = "himoya folga qadoqlash"
+* group[=].element[=].display = "folgadan himoya qadog'i"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00182
-* group[=].element[=].display = "kontur kassetali qadoqlash"
+* group[=].element[=].display = "kassetali konturli qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00183
-* group[=].element[=].display = "konturli qadoqlash"
+* group[=].element[=].display = "konturli qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00184
-* group[=].element[=].display = "kontur hujayrali qadoqlash"
+* group[=].element[=].display = "uyachali konturli qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #spac-0001-00185
-* group[=].element[=].display = "uyali konturli kassetali qadoqlash"
+* group[=].element[=].display = "uyachali konturli kassetali qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00186
-* group[=].element[=].display = "uyali konturli kompozit qadoqlash"
+* group[=].element[=].display = "uyachali konturli kompozit qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00187
-* group[=].element[=].display = "paket uyali konturli juftlangan"
+* group[=].element[=].display = "juftlangan uyachali konturli qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00188
-* group[=].element[=].display = "alyuminiy folgadan tayyorlangan hujayrasiz konturli qadoqlash"
+* group[=].element[=].display = "alyuminiy folgadan uyachasiz konturli qadoq"
 * group[=].element[=].target[+].code = #733018009
 * group[=].element[=].target[=].display = "Strip"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00189
-* group[=].element[=].display = "qog'oz qadoqlash"
+* group[=].element[=].display = "qog'oz qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00190
-* group[=].element[=].display = "karton qadoqlash"
+* group[=].element[=].display = "karton qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00191
-* group[=].element[=].display = "konturli karton qadoqlash"
+* group[=].element[=].display = "konturli karton qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00192
-* group[=].element[=].display = "qadoqlash karton"
+* group[=].element[=].display = "qadoqlash kartoni"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #spac-0001-00193
-* group[=].element[=].display = "plastik qadoqlash"
+* group[=].element[=].display = "plastik qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00194
-* group[=].element[=].display = "konturli plastik qadoqlash (palet)"
+* group[=].element[=].display = "konturli plastik qadoq (poddon)"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00195
-* group[=].element[=].display = "kino qadoqlash"
+* group[=].element[=].display = "plyonkali qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00196
-* group[=].element[=].display = "muhrlangan plyonkali qadoqlash"
+* group[=].element[=].display = "germetik plyonkali qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00197
-* group[=].element[=].display = "polivinilxloriddan tayyorlangan konturli qadoqlash"
+* group[=].element[=].display = "polivinilxloriddan konturli qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00198
-* group[=].element[=].display = "polimer qadoqlash"
+* group[=].element[=].display = "polimer qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00199
-* group[=].element[=].display = "himoya polimer qadoqlash"
+* group[=].element[=].display = "himoya polimer qadog'i"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00200
-* group[=].element[=].display = "polipropilen qadoqlash"
+* group[=].element[=].display = "polipropilen qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00201
-* group[=].element[=].display = "plastik qadoqlash"
+* group[=].element[=].display = "polietilen qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00202
-* group[=].element[=].display = "termousasd plyonkali polietilen idish"
+* group[=].element[=].display = "termokirishuvchan plyonkadan polietilen qadoq"
 * group[=].element[=].target[+].code = #1681000175101
 * group[=].element[=].target[=].display = "Package - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00203
-* group[=].element[=].display = "polivinilxlorid va alyuminiyli konturli qadoq"
+* group[=].element[=].display = "polivinilxlorid va alyuminiydan uyachali konturli qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00204
-* group[=].element[=].display = "Polivinilxlorid bilan qoplangan quduq"
+* group[=].element[=].display = "polimer qoplamali qog'oz va polivinilxlorid qoplamali uyachali konturli qadoq"
 * group[=].element[=].target[+].code = #732984005
 * group[=].element[=].target[=].display = "Blister"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2549,47 +2534,47 @@ Description: "Maps the DMED primary and secondary package units to SNOMED CT uni
 * group[=].element[=].target[=].display = "Container"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00214
-* group[=].element[=].display = "shprits qalam"
+* group[=].element[=].display = "shprits-qalam"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #spac-0001-00215
-* group[=].element[=].display = "BiomaticPen®2 shprits qalami"
+* group[=].element[=].display = "\"BiomaticPen®2\" shprits-qalami"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00216
-* group[=].element[=].display = "OptiSet shprits qalam"
+* group[=].element[=].display = "\"OptiSet\" shprits-qalami"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00217
-* group[=].element[=].display = "ProKlik shprits qalami"
+* group[=].element[=].display = "\"ProClick\" shprits-qalami"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00218
-* group[=].element[=].display = "SoloStar® shprits qalam"
+* group[=].element[=].display = "\"SoloStar®\" shprits-qalami"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00219
-* group[=].element[=].display = "FleksPen shprits qalam"
+* group[=].element[=].display = "\"FlexPen\" shprits-qalami"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00220
-* group[=].element[=].display = "SoloStar bir martalik shprits qalam"
+* group[=].element[=].display = "bir martalik \"SoloStar\" shprits-qalami"
 * group[=].element[=].target[+].code = #733006000
 * group[=].element[=].target[=].display = "Pen"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00221
-* group[=].element[=].display = "quti"
+* group[=].element[=].display = "yashik"
 * group[=].element[=].target[+].code = #418445004
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #spac-0001-00222
-* group[=].element[=].display = "karton quti"
+* group[=].element[=].display = "karton yashik"
 * group[=].element[=].target[+].code = #418445004
 * group[=].element[=].target[=].display = "Box - unit of product usage"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target

@@ -71,7 +71,7 @@ Usage: #example
   * itemReference = Reference(InventoryItem/example-dmed-inventory-item-department-lot)
   * quantity = UnitOfPrimaryPackageCS#pac-0001-00002 "Ampoule"
   * quantity.value = 5
-  * extension[returnReason].valueString = "Damaged ampoules found on receipt"
+  * extension[returnReason].valueCodeableConcept = DMEDSupplyDeliveryReturnReasonCS#damaged "Shikastlangan"
 
 * occurrenceDateTime = "2026-10-29T10:00:00Z"
 

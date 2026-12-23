@@ -123,7 +123,7 @@ Examples: [example-dmed-supply-delivery-transfer](SupplyDelivery-example-dmed-su
 | Requisition line filled | - | reference to [DMEDSupplyRequest](#requesting-stock) | `basedOn` |
 | Lot in the warehouse the stock leaves | - | reference to [DMEDInventoryItem](#recording-a-stock-lot) | `suppliedItem.itemReference` |
 | Quantity moved | [UnitOfPackageVS](ValueSet-unit-of-package-vs.html) | `40` `unit-of-primary-package-cs#pac-0001-00002` (Ampoule) | `suppliedItem.quantity` |
-| Return reason | - | `Damaged ampoules found on receipt` ([return example](SupplyDelivery-example-dmed-supply-delivery-return.html)) | `suppliedItem.extension[returnReason]` |
+| Return reason | [DMEDSupplyDeliveryReturnReasonVS](ValueSet-dmed-supplydelivery-return-reason-vs.html) | `dmed-supplydelivery-return-reason-cs#damaged` (Damaged) ([return example](SupplyDelivery-example-dmed-supply-delivery-return.html)) | `suppliedItem.extension[returnReason]` |
 | Time of receipt | - | `2026-10-28T14:30:00Z` | `occurrenceDateTime` |
 | Warehouse the stock leaves | - | reference to [Location](#supporting-resources) | `extension[deliverFrom]` |
 | Receiving warehouse | - | reference to [Location](#supporting-resources) | `destination` |

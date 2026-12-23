@@ -9,7 +9,7 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "автоинжектор"
   * ^designation[+].language = #en
   * ^designation[=].value = "autoinjector"
-* #spac-0001-00002 "polietilen idish"
+* #spac-0001-00002 "polietilen bak"
   * ^designation[0].language = #ru
   * ^designation[=].value = "бак полиэтиленовый"
   * ^designation[+].language = #en
@@ -24,42 +24,42 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "банка"
   * ^designation[+].language = #en
   * ^designation[=].value = "jar"
-* #spac-0001-00005 "temir quti"
+* #spac-0001-00005 "tunuka banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "банка жестяная"
   * ^designation[+].language = #en
   * ^designation[=].value = "tin can"
-* #spac-0001-00006 "karton quti"
+* #spac-0001-00006 "karton banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "банка картонная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard jar"
-* #spac-0001-00007 "metall quti"
+* #spac-0001-00007 "metall banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "банка металлическая"
   * ^designation[+].language = #en
   * ^designation[=].value = "metal can"
-* #spac-0001-00008 "plastik quti"
+* #spac-0001-00008 "plastik banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "банка пластиковая"
   * ^designation[+].language = #en
   * ^designation[=].value = "plastic jar"
-* #spac-0001-00009 "polimer quti"
+* #spac-0001-00009 "polimer banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "банка полимерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "polymer jar"
-* #spac-0001-00010 "polipropilen quti"
+* #spac-0001-00010 "polipropilen banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "банка полипропиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "polypropylene jar"
-* #spac-0001-00011 "polietilen quti"
+* #spac-0001-00011 "polietilen banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "банка полиэтиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "polyethylene jar"
-* #spac-0001-00012 "polietilen tereftalat qutisi"
+* #spac-0001-00012 "polietilentereftalat banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "банка из полиэтилентерефталата"
   * ^designation[+].language = #en
@@ -74,7 +74,7 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "барабан картонный"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard drum"
-* #spac-0001-00015 "karton o'rash baraban"
+* #spac-0001-00015 "karton o'ralgan baraban"
   * ^designation[0].language = #ru
   * ^designation[=].value = "барабан картонный навивной"
   * ^designation[+].language = #en
@@ -109,21 +109,21 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "барабан фибровый"
   * ^designation[+].language = #en
   * ^designation[=].value = "fiber drum"
-* #spac-0001-00022 "temir bidon"
+* #spac-0001-00022 "tunuka bidon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "бидон жестяной"
   * ^designation[+].language = #en
-  * ^designation[=].value = "tin can"
+  * ^designation[=].value = "tin canister"
 * #spac-0001-00023 "metall bidon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "бидон металлический"
   * ^designation[+].language = #en
-  * ^designation[=].value = "metal can"
+  * ^designation[=].value = "metal canister"
 * #spac-0001-00024 "polietilen bidon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "бидон полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "polyethylene can"
+  * ^designation[=].value = "polyethylene canister"
 * #spac-0001-00025 "blister"
   * ^designation[0].language = #ru
   * ^designation[=].value = "блистер"
@@ -204,7 +204,7 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "ведро полиэтиленовое"
   * ^designation[+].language = #en
   * ^designation[=].value = "polyethylene bucket"
-* #spac-0001-00041 "mahkamlash qo'shimchasi"
+* #spac-0001-00041 "mahkamlovchi qistirma"
   * ^designation[0].language = #ru
   * ^designation[=].value = "вкладыш фиксирующий"
   * ^designation[+].language = #en
@@ -214,22 +214,22 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "держатель картонный"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard holder"
-* #spac-0001-00043 "dozalash moslamasi - himoya korpusli ihaler"
+* #spac-0001-00043 "dozalovchi moslama - himoya g'ilofli ingalyator"
   * ^designation[0].language = #ru
   * ^designation[=].value = "дозирующее устройство - ихейлер с защитным футляром"
   * ^designation[+].language = #en
   * ^designation[=].value = "dosing device - inhaler with protective case"
-* #spac-0001-00044 "polimer konteyner"
+* #spac-0001-00044 "polimer idish"
   * ^designation[0].language = #ru
   * ^designation[=].value = "емкость полимерная"
   * ^designation[+].language = #en
-  * ^designation[=].value = "polymer container"
-* #spac-0001-00045 "inhaler"
+  * ^designation[=].value = "polymer vessel"
+* #spac-0001-00045 "ingalyator"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ингалятор"
   * ^designation[+].language = #en
   * ^designation[=].value = "inhaler"
-* #spac-0001-00046 "OptiClick kartrij tizimi"
+* #spac-0001-00046 "\"OptiClick\" kartrij tizimi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "картриджная система \"ОптиКлик\""
   * ^designation[+].language = #en
@@ -289,7 +289,7 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "контейнер металлический"
   * ^designation[+].language = #en
   * ^designation[=].value = "metal container"
-* #spac-0001-00058 "ko'pikli konteyner"
+* #spac-0001-00058 "penoplast konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "контейнер из пенопласта"
   * ^designation[+].language = #en
@@ -309,12 +309,12 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "контейнер пластиковый из полиэтилена, полиамида, полипропилена (Clear-Flex)"
   * ^designation[+].language = #en
   * ^designation[=].value = "plastic container made of polyethylene, polyamide, polypropylene (Clear-Flex)"
-* #spac-0001-00062 "ikkilamchi plastik konteyner"
+* #spac-0001-00062 "juftlangan plastik konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "контейнер пластиковый сдвоенный"
   * ^designation[+].language = #en
   * ^designation[=].value = "double plastic container"
-* #spac-0001-00063 "polivinilxloriddan konteyner"
+* #spac-0001-00063 "polivinilxlorid konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "контейнер поливинилхлорида"
   * ^designation[+].language = #en
@@ -329,7 +329,7 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "контейнер полипропиленовый"
   * ^designation[+].language = #en
   * ^designation[=].value = "polypropylene container"
-* #spac-0001-00066 "polistirolli konteyner"
+* #spac-0001-00066 "polistirol konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "контейнер полистироловый"
   * ^designation[+].language = #en
@@ -379,12 +379,12 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "коробка металлическая"
   * ^designation[+].language = #en
   * ^designation[=].value = "metal box"
-* #spac-0001-00076 "ko'pikli quti"
+* #spac-0001-00076 "penoplast quti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "коробка пенопластовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "foam box"
-* #spac-0001-00077 "penopolistirol qutisi"
+* #spac-0001-00077 "penopolistirol quti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "коробка пенополистироловая"
   * ^designation[+].language = #en
@@ -394,7 +394,7 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "коробка пластиковая"
   * ^designation[+].language = #en
   * ^designation[=].value = "plastic box"
-* #spac-0001-00079 "polivinilxlorid qutisi"
+* #spac-0001-00079 "polivinilxlorid quti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "коробка поливинилхлорида"
   * ^designation[+].language = #en
@@ -404,7 +404,7 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "коробка полипропиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "polypropylene box"
-* #spac-0001-00081 "polistirol qutisi"
+* #spac-0001-00081 "polistirol quti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "коробка полистироловая"
   * ^designation[+].language = #en
@@ -419,81 +419,81 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "лента упаковочная"
   * ^designation[+].language = #en
   * ^designation[=].value = "packing tape"
-* #spac-0001-00084 "laganda"
+* #spac-0001-00084 "patnis"
   * ^designation[0].language = #ru
   * ^designation[=].value = "лоток"
   * ^designation[+].language = #en
   * ^designation[=].value = "tray"
-* #spac-0001-00085 "karton laganda"
+* #spac-0001-00085 "karton patnis"
   * ^designation[0].language = #ru
   * ^designation[=].value = "лоток картонный"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard tray"
-* #spac-0001-00086 "polivinilxlorid laganda"
+* #spac-0001-00086 "polivinilxlorid patnis"
   * ^designation[0].language = #ru
   * ^designation[=].value = "лоток из поливинилхлорида"
   * ^designation[+].language = #en
   * ^designation[=].value = "polyvinyl chloride tray"
-* #spac-0001-00087 "sumka"
+* #spac-0001-00087 "qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок"
   * ^designation[+].language = #en
-  * ^designation[=].value = "bag"
-* #spac-0001-00088 "alyuminiy sumka"
+  * ^designation[=].value = "sack"
+* #spac-0001-00088 "alyuminiy qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок алюминиевый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "aluminum bag"
-* #spac-0001-00089 "laminatlangan alyuminiy sumka"
+  * ^designation[=].value = "aluminum sack"
+* #spac-0001-00089 "laminatlangan alyuminiy qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок алюминиевый ламинированный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "laminated aluminum bag"
-* #spac-0001-00090 "qog'oz sumka"
+  * ^designation[=].value = "laminated aluminum sack"
+* #spac-0001-00090 "qog'oz qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок бумажный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "paper bag"
-* #spac-0001-00091 "uch qatlamli qog'oz sumka"
+  * ^designation[=].value = "paper sack"
+* #spac-0001-00091 "uch qatlamli qog'oz qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок бумажный трехслойный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "three-layer paper bag"
-* #spac-0001-00092 "ko'p qatlamli qog'oz sumka"
+  * ^designation[=].value = "three-layer paper sack"
+* #spac-0001-00092 "ko'p qatlamli qog'oz qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок бумажный многослойный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "multilayer paper bag"
-* #spac-0001-00093 "kompozit sumka"
+  * ^designation[=].value = "multilayer paper sack"
+* #spac-0001-00093 "kombinatsiyalangan materialdan qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок из комбинированного материала"
   * ^designation[+].language = #en
-  * ^designation[=].value = "composite bag"
-* #spac-0001-00094 "plastik to'rva"
+  * ^designation[=].value = "combined material sack"
+* #spac-0001-00094 "plastik qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок пластиковый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "plastic bag"
-* #spac-0001-00095 "polimer sumkasi"
+  * ^designation[=].value = "plastic sack"
+* #spac-0001-00095 "polimer qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок полимерный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "polymer bag"
-* #spac-0001-00096 "polipropilen paket"
+  * ^designation[=].value = "polymer sack"
+* #spac-0001-00096 "polipropilen qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок полипропиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "polypropylene bag"
-* #spac-0001-00097 "plastik to'rva"
+  * ^designation[=].value = "polypropylene sack"
+* #spac-0001-00097 "polietilen qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешок полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "plastic bag"
-* #spac-0001-00098 "polipropilen paket"
+  * ^designation[=].value = "polyethylene sack"
+* #spac-0001-00098 "kichik polipropilen qop"
   * ^designation[0].language = #ru
   * ^designation[=].value = "мешочек полипропиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "polypropylene bag"
+  * ^designation[=].value = "small polypropylene sack"
 * #spac-0001-00099 "monoblok"
   * ^designation[0].language = #ru
   * ^designation[=].value = "моноблок"
@@ -509,17 +509,17 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "обертка из алюминиевой фольги"
   * ^designation[+].language = #en
   * ^designation[=].value = "aluminum foil wrapper"
-* #spac-0001-00102 "kino o'rami"
+* #spac-0001-00102 "plyonka o'rami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "обертка из пленочного материала"
   * ^designation[+].language = #en
   * ^designation[=].value = "film wrapper"
-* #spac-0001-00103 "tsellyuloza o'rami"
+* #spac-0001-00103 "sellyuloza o'rami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "обертка целлюлозная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cellulose wrapper"
-* #spac-0001-00104 "qopqoq"
+* #spac-0001-00104 "muqova"
   * ^designation[0].language = #ru
   * ^designation[=].value = "обложка"
   * ^designation[+].language = #en
@@ -529,26 +529,26 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "оболочка защитная"
   * ^designation[+].language = #en
   * ^designation[=].value = "protective shell"
-* #spac-0001-00106 "qog'oz qopqog'i"
+* #spac-0001-00106 "qog'oz muqova"
   * ^designation[0].language = #ru
   * ^designation[=].value = "обложка бумажная"
   * ^designation[+].language = #en
   * ^designation[=].value = "paper cover"
-* #spac-0001-00107 "karton qopqoq"
+* #spac-0001-00107 "karton muqova"
   * ^designation[0].language = #ru
   * ^designation[=].value = "обложка картонная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard cover"
-* #spac-0001-00108 "plastik qopqoq"
+* #spac-0001-00108 "plastik muqova"
   * ^designation[0].language = #ru
   * ^designation[=].value = "обложка пластиковая"
   * ^designation[+].language = #en
   * ^designation[=].value = "plastic cover"
-* #spac-0001-00109 "plastik to'rva"
+* #spac-0001-00109 "paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет"
   * ^designation[+].language = #en
-  * ^designation[=].value = "plastic bag"
+  * ^designation[=].value = "bag"
 * #spac-0001-00110 "yorug'lik o'tkazmaydigan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет светонепроницаемый"
@@ -564,87 +564,87 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "пакет многослойный"
   * ^designation[+].language = #en
   * ^designation[=].value = "multilayer package"
-* #spac-0001-00113 "metalllashtirilgan paket"
+* #spac-0001-00113 "metallangan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет металлизированный"
   * ^designation[+].language = #en
   * ^designation[=].value = "metallized package"
-* #spac-0001-00114 "alyuminiy folga sumkasi"
+* #spac-0001-00114 "alyuminiy folga paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из алюминиевой фольги"
   * ^designation[+].language = #en
   * ^designation[=].value = "aluminum foil bag"
-* #spac-0001-00115 "laminatlangan alyuminiy folga sumkasi"
+* #spac-0001-00115 "laminatlangan alyuminiy folga paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из алюминиевой фольги ламинированный"
   * ^designation[+].language = #en
   * ^designation[=].value = "laminated aluminum foil bag"
-* #spac-0001-00116 "qog'oz sumka"
+* #spac-0001-00116 "qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет бумажный"
   * ^designation[+].language = #en
   * ^designation[=].value = "paper bag"
-* #spac-0001-00117 "ko'p qatlamli qog'oz sumka"
+* #spac-0001-00117 "ko'p qatlamli qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет бумажный многослойный"
   * ^designation[+].language = #en
   * ^designation[=].value = "multilayer paper bag"
-* #spac-0001-00118 "laminatlangan qog'oz sumka"
+* #spac-0001-00118 "laminatlangan qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет бумажный ламинированный"
   * ^designation[+].language = #en
   * ^designation[=].value = "laminated paper bag"
-* #spac-0001-00119 "uch qatlamli laminatlangan qog'oz sumka"
+* #spac-0001-00119 "uch qatlamli laminatlangan qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет бумажный ламинированный трехслойный"
   * ^designation[+].language = #en
   * ^designation[=].value = "three-layer laminated paper bag"
-* #spac-0001-00120 "karton to'plami"
+* #spac-0001-00120 "karton paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет картонный"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard package"
-* #spac-0001-00121 "kompozit sumka"
+* #spac-0001-00121 "kombinatsiyalangan materialdan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из комбинированного материала"
   * ^designation[+].language = #en
-  * ^designation[=].value = "composite bag"
-* #spac-0001-00122 "ikki tomonlama kompozit sumka"
+  * ^designation[=].value = "combined material bag"
+* #spac-0001-00122 "kombinatsiyalangan materialdan juftlangan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из комбинированного материала спаренный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "double composite bag"
-* #spac-0001-00123 "birlashtirilgan ko'p qatlamli materialdan tayyorlangan paket"
+  * ^designation[=].value = "paired combined material bag"
+* #spac-0001-00123 "ko'p qatlamli kombinatsiyalangan materialdan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из комбинированного материала многослойного"
   * ^designation[+].language = #en
   * ^designation[=].value = "package made of combined multilayer material"
-* #spac-0001-00124 "plastik to'rva"
+* #spac-0001-00124 "plastik paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет пластиковый"
   * ^designation[+].language = #en
   * ^designation[=].value = "plastic bag"
-* #spac-0001-00125 "kino sumkasi"
+* #spac-0001-00125 "plyonkali paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из пленки"
   * ^designation[+].language = #en
   * ^designation[=].value = "film bag"
-* #spac-0001-00126 "havo pufakchalari sumkasi"
+* #spac-0001-00126 "havo pufakchali plyonkadan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из воздушно-пузырчатой пленки"
   * ^designation[+].language = #en
-  * ^designation[=].value = "air bubble bag"
-* #spac-0001-00127 "polivinilxlorid sumkasi"
+  * ^designation[=].value = "air bubble film bag"
+* #spac-0001-00127 "polivinilxlorid paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из поливинилхлорида"
   * ^designation[+].language = #en
   * ^designation[=].value = "polyvinyl chloride bag"
-* #spac-0001-00128 "polimer sumkasi"
+* #spac-0001-00128 "polimer paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полимерный"
   * ^designation[+].language = #en
   * ^designation[=].value = "polymer bag"
-* #spac-0001-00129 "ikki qatlamli polimer sumka"
+* #spac-0001-00129 "ikki qatlamli polimer paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полимерный двухслойный"
   * ^designation[+].language = #en
@@ -654,37 +654,37 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "пакет полипропиленовый"
   * ^designation[+].language = #en
   * ^designation[=].value = "polypropylene bag"
-* #spac-0001-00131 "ikki qavatli polipropilen paket"
+* #spac-0001-00131 "ikki qatlamli polipropilen paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полипропиленовый двухслойный"
   * ^designation[+].language = #en
   * ^designation[=].value = "double-layer polypropylene bag"
-* #spac-0001-00132 "plastik to'rva"
+* #spac-0001-00132 "polietilen paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "plastic bag"
-* #spac-0001-00133 "ikki qavatli polietilen paket"
+  * ^designation[=].value = "polyethylene bag"
+* #spac-0001-00133 "ikki qatlamli polietilen paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полиэтиленовый двухслойный"
   * ^designation[+].language = #en
   * ^designation[=].value = "double layer polyethylene bag"
-* #spac-0001-00134 "issiqlik bilan yopishtiriladigan polietilen paket"
+* #spac-0001-00134 "issiqlikda payvandlanadigan polietilen paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полиэтиленовый термосвариваемый"
   * ^designation[+].language = #en
   * ^designation[=].value = "heat sealable polyethylene bag"
-* #spac-0001-00135 "yorug'likka chidamli plastik to'rva"
+* #spac-0001-00135 "yorug'lik o'tkazmaydigan polietilen paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полиэтиленовый светонепроницаемый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "lightproof plastic bag"
-* #spac-0001-00136 "ikki qavatli yorug'likka chidamli polietilen paket"
+  * ^designation[=].value = "lightproof polyethylene bag"
+* #spac-0001-00136 "ikki qatlamli yorug'lik o'tkazmaydigan polietilen paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полиэтиленовый двухслойный светонепроницаемый"
   * ^designation[+].language = #en
   * ^designation[=].value = "two-layer lightproof polyethylene bag"
-* #spac-0001-00137 "polietilen tereftalat sumkasi"
+* #spac-0001-00137 "polietilentereftalat paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полиэтилентерефталатный"
   * ^designation[+].language = #en
@@ -694,127 +694,127 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "пакет целлофановый"
   * ^designation[+].language = #en
   * ^designation[=].value = "cellophane bag"
-* #spac-0001-00139 "alyuminiy folga asosidagi birlashtirilgan materialdan tayyorlangan paket"
+* #spac-0001-00139 "alyuminiy folga asosidagi kombinatsiyalangan materialdan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет из комбинированного материала на основе алюминиевой фольги"
   * ^designation[+].language = #en
   * ^designation[=].value = "package made of a combined material based on aluminum foil"
-* #spac-0001-00140 "polietilen selofan paketi"
+* #spac-0001-00140 "polietilen-selofan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакет полиэтилен-целлофан"
   * ^designation[+].language = #en
   * ^designation[=].value = "polyethylene cellophane bag"
-* #spac-0001-00141 "ko'p qatlamli laminatlangan sumka"
+* #spac-0001-00141 "ko'p qatlamli laminatlangan paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакетик многослойный ламинированный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "multilayer laminated bag"
-* #spac-0001-00142 "alyuminiy sumka"
+  * ^designation[=].value = "multilayer laminated pouch"
+* #spac-0001-00142 "alyuminiy paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакетик алюминиевый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "aluminum bag"
-* #spac-0001-00143 "alyuminiy folga sumkasi"
+  * ^designation[=].value = "aluminum pouch"
+* #spac-0001-00143 "alyuminiy folga paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакетик из алюминиевой фольги"
   * ^designation[+].language = #en
-  * ^designation[=].value = "aluminum foil bag"
-* #spac-0001-00144 "laminatlangan alyuminiy folga sumkasi"
+  * ^designation[=].value = "aluminum foil pouch"
+* #spac-0001-00144 "laminatlangan alyuminiy folga paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакетик из алюминиевой фольги ламинированный"
   * ^designation[+].language = #en
   * ^designation[=].value = "laminated aluminum foil pouch"
-* #spac-0001-00145 "laminatlangan qog'oz sumka"
+* #spac-0001-00145 "laminatlangan qog'oz paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакетик бумажный ламинированный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "laminated paper bag"
-* #spac-0001-00146 "kompozit sumka"
+  * ^designation[=].value = "laminated paper pouch"
+* #spac-0001-00146 "kombinatsiyalangan materialdan paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакетик из комбинированного материала"
   * ^designation[+].language = #en
-  * ^designation[=].value = "composite bag"
-* #spac-0001-00147 "Buffalo birlashtirilgan materialdan tayyorlangan sumka"
+  * ^designation[=].value = "combined material pouch"
+* #spac-0001-00147 "\"Buflen\" kombinatsiyalangan materialdan paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакетик из комбинированного материала \"Буфлен\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "bag made of combined material \"Buffalo\""
-* #spac-0001-00148 "plastik to'rva"
+  * ^designation[=].value = "pouch made of combined material \"Buflen\""
+* #spac-0001-00148 "polietilen paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пакетик полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "plastic bag"
-* #spac-0001-00149 "paket"
+  * ^designation[=].value = "polyethylene pouch"
+* #spac-0001-00149 "pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка"
   * ^designation[+].language = #en
   * ^designation[=].value = "pack"
-* #spac-0001-00150 "qog'oz paket"
+* #spac-0001-00150 "qog'oz pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка бумажная"
   * ^designation[+].language = #en
   * ^designation[=].value = "paper pack"
-* #spac-0001-00151 "karton paket"
+* #spac-0001-00151 "karton pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка картонная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard pack"
-* #spac-0001-00152 "birlashtirilgan karton paket"
+* #spac-0001-00152 "kombinatsiyalangan karton pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка картонная комбинированная"
   * ^designation[+].language = #en
   * ^designation[=].value = "combined cardboard pack"
-* #spac-0001-00153 "banderol bilan yopishtirilgan karton paket"
+* #spac-0001-00153 "banderol bilan yopishtirilgan karton pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка картонная оклеенная бандеролью"
   * ^designation[+].language = #en
-  * ^designation[=].value = "cardboard pack covered with a parcel post"
-* #spac-0001-00154 "uyachali karton qadoq"
+  * ^designation[=].value = "cardboard pack sealed with a banderole"
+* #spac-0001-00154 "uyachali karton pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка картонная с гнездом"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard pack with nest"
-* #spac-0001-00155 "bo'limli karton paket"
+* #spac-0001-00155 "to'siqli karton pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка картонная с перегородкой"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard pack with partition"
-* #spac-0001-00156 "polimer paket"
+* #spac-0001-00156 "polimer pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка полимерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "polymer pack"
-* #spac-0001-00157 "konvert paket"
+* #spac-0001-00157 "konvert-pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка-конверт"
   * ^designation[+].language = #en
   * ^designation[=].value = "envelope pack"
-* #spac-0001-00158 "osishga moslashgan konvert paketi"
+* #spac-0001-00158 "osib qo'yish moslamali konvert-pachka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пачка-конверт с приспособлением для подвешивания"
   * ^designation[+].language = #en
   * ^designation[=].value = "envelope pack with hanging device"
-* #spac-0001-00159 "qalam qutisi"
+* #spac-0001-00159 "penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пенал"
   * ^designation[+].language = #en
-  * ^designation[=].value = "pencil case"
-* #spac-0001-00160 "plastik qalam qutisi"
+  * ^designation[=].value = "tablet container"
+* #spac-0001-00160 "plastik penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пенал пластиковый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "plastic pencil case"
+  * ^designation[=].value = "plastic tablet container"
 * #spac-0001-00161 "planshet"
   * ^designation[0].language = #ru
   * ^designation[=].value = "планшет"
   * ^designation[+].language = #en
   * ^designation[=].value = "tablet"
-* #spac-0001-00162 "plonka"
+* #spac-0001-00162 "plyonka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пленка"
   * ^designation[+].language = #en
   * ^designation[=].value = "film"
-* #spac-0001-00163 "termocho'ziluvchan plonka"
+* #spac-0001-00163 "termokirishuvchan plyonka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "пленка термоусадочная"
   * ^designation[+].language = #en
@@ -853,18 +853,18 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[0].language = #ru
   * ^designation[=].value = "поддон пластиковый обтянутый полиэтиленом"
   * ^designation[+].language = #en
-  * ^designation[=].value = "plastic tray covered with polyethylene"
+  * ^designation[=].value = "plastic pallet covered with polyethylene"
 * #spac-0001-00171 "yopiq plastik poddon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "поддон пластиковый закрытый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "closed plastic tray"
+  * ^designation[=].value = "closed plastic pallet"
 * #spac-0001-00172 "polietilen yeng"
   * ^designation[0].language = #ru
   * ^designation[=].value = "рукав полиэтиленовый"
   * ^designation[+].language = #en
   * ^designation[=].value = "polyethylene sleeve"
-* #spac-0001-00173 "paketcha"
+* #spac-0001-00173 "sashe"
   * ^designation[0].language = #ru
   * ^designation[=].value = "саше"
   * ^designation[+].language = #en
@@ -879,147 +879,147 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "стрип"
   * ^designation[+].language = #en
   * ^designation[=].value = "strip"
-* #spac-0001-00176 "polimer konteyner"
+* #spac-0001-00176 "polimer tara"
   * ^designation[0].language = #ru
   * ^designation[=].value = "тара полимерная"
   * ^designation[+].language = #en
-  * ^designation[=].value = "polymer container"
-* #spac-0001-00177 "termal konteyner"
+  * ^designation[=].value = "polymer tare"
+* #spac-0001-00177 "termokonteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "термоконтейнер"
   * ^designation[+].language = #en
   * ^designation[=].value = "thermal container"
-* #spac-0001-00178 "transport qadoqlash"
+* #spac-0001-00178 "transport qadog'i"
   * ^designation[0].language = #ru
   * ^designation[=].value = "транспортная упаковка"
   * ^designation[+].language = #en
   * ^designation[=].value = "transport packaging"
-* #spac-0001-00179 "paket"
+* #spac-0001-00179 "qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка"
   * ^designation[+].language = #en
   * ^designation[=].value = "package"
-* #spac-0001-00180 "hujayrasiz konturli qadoqlash"
+* #spac-0001-00180 "uyachasiz konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка безъячейковая контурная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cellless contour packaging"
-* #spac-0001-00181 "himoya folga qadoqlash"
+* #spac-0001-00181 "folgadan himoya qadog'i"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка защитная из фольги"
   * ^designation[+].language = #en
   * ^designation[=].value = "protective foil packaging"
-* #spac-0001-00182 "kontur kassetali qadoqlash"
+* #spac-0001-00182 "kassetali konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка кассетная контурная"
   * ^designation[+].language = #en
   * ^designation[=].value = "contour cassette packaging"
-* #spac-0001-00183 "konturli qadoqlash"
+* #spac-0001-00183 "konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка контурная"
   * ^designation[+].language = #en
   * ^designation[=].value = "contour packaging"
-* #spac-0001-00184 "kontur hujayrali qadoqlash"
+* #spac-0001-00184 "uyachali konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка ячейковая контурная"
   * ^designation[+].language = #en
   * ^designation[=].value = "contour cell packaging"
-* #spac-0001-00185 "uyali konturli kassetali qadoqlash"
+* #spac-0001-00185 "uyachali konturli kassetali qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка ячейковая контурная кассетная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cellular contour cassette packaging"
-* #spac-0001-00186 "uyali konturli kompozit qadoqlash"
+* #spac-0001-00186 "uyachali konturli kompozit qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка ячейковая контурная композиционная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cellular contour composite packaging"
-* #spac-0001-00187 "paket uyali konturli juftlangan"
+* #spac-0001-00187 "juftlangan uyachali konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка ячейковая контурная спаренная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cell contour paired packaging"
-* #spac-0001-00188 "alyuminiy folgadan tayyorlangan hujayrasiz konturli qadoqlash"
+* #spac-0001-00188 "alyuminiy folgadan uyachasiz konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка безъячейковая контурная из алюминиевой фольги"
   * ^designation[+].language = #en
   * ^designation[=].value = "cellless contour packaging made of aluminum foil"
-* #spac-0001-00189 "qog'oz qadoqlash"
+* #spac-0001-00189 "qog'oz qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка бумажная"
   * ^designation[+].language = #en
   * ^designation[=].value = "paper packaging"
-* #spac-0001-00190 "karton qadoqlash"
+* #spac-0001-00190 "karton qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка картонная"
   * ^designation[+].language = #en
   * ^designation[=].value = "cardboard packaging"
-* #spac-0001-00191 "konturli karton qadoqlash"
+* #spac-0001-00191 "konturli karton qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка контурная картонная"
   * ^designation[+].language = #en
   * ^designation[=].value = "contour cardboard packaging"
-* #spac-0001-00192 "qadoqlash karton"
+* #spac-0001-00192 "qadoqlash kartoni"
   * ^designation[0].language = #ru
   * ^designation[=].value = "картон упаковочный"
   * ^designation[+].language = #en
   * ^designation[=].value = "packaging cardboard"
-* #spac-0001-00193 "plastik qadoqlash"
+* #spac-0001-00193 "plastik qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка пластиковая"
   * ^designation[+].language = #en
   * ^designation[=].value = "plastic packaging"
-* #spac-0001-00194 "konturli plastik qadoqlash (palet)"
+* #spac-0001-00194 "konturli plastik qadoq (poddon)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка контурная пластиковая (поддон)"
   * ^designation[+].language = #en
   * ^designation[=].value = "contour plastic packaging (pallet)"
-* #spac-0001-00195 "kino qadoqlash"
+* #spac-0001-00195 "plyonkali qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка пленочная"
   * ^designation[+].language = #en
   * ^designation[=].value = "film packaging"
-* #spac-0001-00196 "muhrlangan plyonkali qadoqlash"
+* #spac-0001-00196 "germetik plyonkali qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка пленочная герметичная"
   * ^designation[+].language = #en
   * ^designation[=].value = "sealed film packaging"
-* #spac-0001-00197 "polivinilxloriddan tayyorlangan konturli qadoqlash"
+* #spac-0001-00197 "polivinilxloriddan konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка контурная из поливинилхлорида"
   * ^designation[+].language = #en
   * ^designation[=].value = "contour packaging made of polyvinyl chloride"
-* #spac-0001-00198 "polimer qadoqlash"
+* #spac-0001-00198 "polimer qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка полимерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "polymer packaging"
-* #spac-0001-00199 "himoya polimer qadoqlash"
+* #spac-0001-00199 "himoya polimer qadog'i"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка защитная полимерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "protective polymer packaging"
-* #spac-0001-00200 "polipropilen qadoqlash"
+* #spac-0001-00200 "polipropilen qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка полипропиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "polypropylene packaging"
-* #spac-0001-00201 "plastik qadoqlash"
+* #spac-0001-00201 "polietilen qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка полиэтиленовая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "plastic packaging"
-* #spac-0001-00202 "termousasd plyonkali polietilen idish"
+  * ^designation[=].value = "polyethylene packaging"
+* #spac-0001-00202 "termokirishuvchan plyonkadan polietilen qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка полиэтиленовая из пленки термоусадочной"
   * ^designation[+].language = #en
   * ^designation[=].value = "polyethylene packaging made from shrink film"
-* #spac-0001-00203 "polivinilxlorid va alyuminiyli konturli qadoq"
+* #spac-0001-00203 "polivinilxlorid va alyuminiydan uyachali konturli qadoq"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "упаковка ячейковая контурная их поливинилхлорида и алюминия"
+  * ^designation[=].value = "упаковка ячейковая контурная из поливинилхлорида и алюминия"
   * ^designation[+].language = #en
   * ^designation[=].value = "cellular contour packaging of polyvinyl chloride and aluminum"
-* #spac-0001-00204 "Polivinilxlorid bilan qoplangan quduq"
+* #spac-0001-00204 "polimer qoplamali qog'oz va polivinilxlorid qoplamali uyachali konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "упаковка ячейковая контурная с покрытием бумаги с полимерным покрытием и покрытая поливинилхлоридом"
   * ^designation[+].language = #en
@@ -1069,48 +1069,48 @@ Description: "Secondary package types (units of secondary package) in the DMED s
   * ^designation[=].value = "цилиндр"
   * ^designation[+].language = #en
   * ^designation[=].value = "cylinder"
-* #spac-0001-00214 "shprits qalam"
+* #spac-0001-00214 "shprits-qalam"
   * ^designation[0].language = #ru
   * ^designation[=].value = "шприц-ручка"
   * ^designation[+].language = #en
   * ^designation[=].value = "syringe pen"
-* #spac-0001-00215 "BiomaticPen®2 shprits qalami"
+* #spac-0001-00215 "\"BiomaticPen®2\" shprits-qalami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "шприц-ручка \"БиоматикПен®2\""
   * ^designation[+].language = #en
   * ^designation[=].value = "syringe pen \"BiomaticPen®2\""
-* #spac-0001-00216 "OptiSet shprits qalam"
+* #spac-0001-00216 "\"OptiSet\" shprits-qalami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "шприц-ручка \"ОптиСет\""
   * ^designation[+].language = #en
   * ^designation[=].value = "syringe pen \"OptiSet\""
-* #spac-0001-00217 "ProKlik shprits qalami"
+* #spac-0001-00217 "\"ProClick\" shprits-qalami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "шприц-ручка \"ПроКлик\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "syringe pen \"ProClic\""
-* #spac-0001-00218 "SoloStar® shprits qalam"
+  * ^designation[=].value = "syringe pen \"ProClick\""
+* #spac-0001-00218 "\"SoloStar®\" shprits-qalami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "шприц-ручка СолоСтар®"
   * ^designation[+].language = #en
   * ^designation[=].value = "syringe pen \"SoloStar®\""
-* #spac-0001-00219 "FleksPen shprits qalam"
+* #spac-0001-00219 "\"FlexPen\" shprits-qalami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "шприц-ручка \"ФлексПен\""
   * ^designation[+].language = #en
   * ^designation[=].value = "syringe pen \"FlexPen\""
-* #spac-0001-00220 "SoloStar bir martalik shprits qalam"
+* #spac-0001-00220 "bir martalik \"SoloStar\" shprits-qalami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "шприц-ручка \"СолоСтар\" одноразовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "syringe pen \"SoloStar\" disposable"
-* #spac-0001-00221 "quti"
+* #spac-0001-00221 "yashik"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ящик"
   * ^designation[+].language = #en
-  * ^designation[=].value = "box"
-* #spac-0001-00222 "karton quti"
+  * ^designation[=].value = "crate"
+* #spac-0001-00222 "karton yashik"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ящик картонный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "cardboard box"
+  * ^designation[=].value = "cardboard crate"

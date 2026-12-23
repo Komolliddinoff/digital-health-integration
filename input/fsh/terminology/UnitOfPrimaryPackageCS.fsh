@@ -34,7 +34,7 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Ампула с насечкой"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ampoule with notch"
-* #pac-0001-00007 "singan xalqali ampula"
+* #pac-0001-00007 "Sinish halqali ampula"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ампула с кольцом разлома"
   * ^designation[+].language = #en
@@ -49,11 +49,6 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Ампула с оплеткой"
   * ^designation[+].language = #en
   * ^designation[=].value = "Braided ampoule"
-* #pac-0001-00010 "Singan xalqali ampula"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Ампула с кольцом излома"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Ampoule with break ring"
 * #pac-0001-00011 "Rangli nuqta va tirqishli ampula"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ампула с точкой цветной и насечкой"
@@ -64,37 +59,37 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Аппликатор"
   * ^designation[+].language = #en
   * ^designation[=].value = "Applicator"
-* #pac-0001-00013 "Balon"
+* #pac-0001-00013 "Ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Balloon"
-* #pac-0001-00014 "Aerozollik balon"
+  * ^designation[=].value = "Canister"
+* #pac-0001-00014 "Aerozollik ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aerosol balloon"
-* #pac-0001-00015 "Dozalash pompasi bilan balon"
+  * ^designation[=].value = "Aerosol canister"
+* #pac-0001-00015 "Dozalash pompasi bilan ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон с дозирующим насосом"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Balloon with dosing pump"
-* #pac-0001-00016 "O'lchash klapanli silindr"
+  * ^designation[=].value = "Canister with dosing pump"
+* #pac-0001-00016 "Dozalovchi klapanli ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон с клапаном дозирующим"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Balloon with metering valve"
-* #pac-0001-00017 "Sprey qurilma balon"
+  * ^designation[=].value = "Canister with metering valve"
+* #pac-0001-00017 "Sprey qurilma ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон с распылительной насадкой"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Balloon with spray nozzle"
-* #pac-0001-00018 "Bonka"
+  * ^designation[=].value = "Canister with spray nozzle"
+* #pac-0001-00018 "Banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка"
   * ^designation[+].language = #en
   * ^designation[=].value = "Jar"
-* #pac-0001-00019 "Vintli bo'yinli bonka"
+* #pac-0001-00019 "Vintli bo'yinli banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка с винтовой горловиной"
   * ^designation[+].language = #en
@@ -119,47 +114,47 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Бутылка с капельницей"
   * ^designation[+].language = #en
   * ^designation[=].value = "Bottle with dropper"
-* #pac-0001-00024 "Tomizgich shisha"
+* #pac-0001-00024 "Tomizgich-shisha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутылка-капельница"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dropper bottle"
-* #pac-0001-00025 "Shisha"
+* #pac-0001-00025 "Butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bottle"
-* #pac-0001-00026 "Yopilgan tiqinli shisha"
+  * ^designation[=].value = "Large bottle"
+* #pac-0001-00026 "Ishqalab moslangan tiqinli butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль с притертой пробкой"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bottle with ground stopper"
+  * ^designation[=].value = "Large bottle with ground stopper"
 * #pac-0001-00027 "Ingalyator"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ингалятор"
   * ^designation[+].language = #en
   * ^designation[=].value = "Inhaler"
-* #pac-0001-00028 "O'lchovlik ingolyator"
+* #pac-0001-00028 "Dozalovchi ingalyator"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ингалятор дозирующий"
   * ^designation[+].language = #en
   * ^designation[=].value = "Metered dose inhaler"
-* #pac-0001-00029 "O'lchovlik ingolyator \"multihaler\""
+* #pac-0001-00029 "Dozalovchi ingalyator \"multihaler\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ингалятор дозирующий \"мультихалер\""
   * ^designation[+].language = #en
   * ^designation[=].value = "Metered dose inhaler \"multihaler\""
-* #pac-0001-00030 "O'lchovlik ingolyator \"twistheiler\""
+* #pac-0001-00030 "Dozalovchi ingalyator \"twisthaler\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ингалятор дозирующий \"твистхейлер\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "Metered dose inhaler \"twistheiler\""
-* #pac-0001-00031 "O'lchovlik ingolyator \"turbuhaler\""
+  * ^designation[=].value = "Metered dose inhaler \"twisthaler\""
+* #pac-0001-00031 "Dozalovchi ingalyator \"turbuhaler\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ингалятор дозирующий \"турбухалер\""
   * ^designation[+].language = #en
   * ^designation[=].value = "Metered dose inhaler \"turbuhaler\""
-* #pac-0001-00032 "O'lchovlik ingolyator \"cyclohaler\""
+* #pac-0001-00032 "Dozalovchi ingalyator \"cyclohaler\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ингалятор дозирующий \"циклохалер\""
   * ^designation[+].language = #en
@@ -204,12 +199,12 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Картридж в шприц-ручке флекстач"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cartridge in the flextach syringe pen"
-* #pac-0001-00041 "Kartrij tutqichi shrits qalam uchun ikki seksiyali erituvchi"
+* #pac-0001-00041 "Shprits-qalam uchun erituvchili ikki seksiyali kartrij"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Картридж двухсекционный с растворителем для шприц-ручки"
   * ^designation[+].language = #en
   * ^designation[=].value = "Two-section cartridge with solvent for syringe pen"
-* #pac-0001-00042 "Shprits ruchkali kartrij uchun ikki seksiyali erituvchi \"reko-pen\""
+* #pac-0001-00042 "\"Reko-pen\" shprits-qalami uchun erituvchili ikki seksiyali kartrij"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Картридж для шприц-ручки двухсекционный с растворителем для шприц-ручки \"реко-пен\""
   * ^designation[+].language = #en
@@ -244,11 +239,11 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Контейнер из поливинилхлорида и алюминиевой фольги"
   * ^designation[+].language = #en
   * ^designation[=].value = "Container made of polyvinyl chloride and aluminum foil"
-* #pac-0001-00049 "Plyonkali konteyner \"plastelin\""
+* #pac-0001-00049 "Plyonkali konteyner \"plastiplen\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер из пленки \"пластиплен\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic film container"
+  * ^designation[=].value = "Container made of film \"plastiplen\""
 * #pac-0001-00050 "Plyonkali konteyner \"poliform\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер из пленки \"полиформ\""
@@ -259,7 +254,7 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Контейнер из пленки полимерной и бумаги ламинированной"
   * ^designation[+].language = #en
   * ^designation[=].value = "Container made of polymer film and laminated paper"
-* #pac-0001-00052 "Polivinilxlorid va polietilen plyonkadan tayyorlangan shamchasi"
+* #pac-0001-00052 "Polivinilxlorid va polietilen plyonkadan suppozitoriy konteyneri"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер суппозиторный из пленки поливинилхлорида и полиэтилена"
   * ^designation[+].language = #en
@@ -278,7 +273,7 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic bag"
+  * ^designation[=].value = "Bag"
 * #pac-0001-00056 "Paket \"cryovac\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет cryovac"
@@ -323,42 +318,42 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bag"
+  * ^designation[=].value = "Pouch"
 * #pac-0001-00065 "Ko'p qatlamli paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик многослойный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Multilayer bag"
-* #pac-0001-00066 "Laminatlangan lo'p qatlamli paketcha"
+  * ^designation[=].value = "Multilayer pouch"
+* #pac-0001-00066 "Laminatlangan ko'p qatlamli paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик многослойный ламинированный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Multilayer laminated bag"
-* #pac-0001-00067 "Termopayvandlanadigan ko'p katlamli paketcha"
+  * ^designation[=].value = "Multilayer laminated pouch"
+* #pac-0001-00067 "Issiqlikda payvandlanadigan ko'p qatlamli paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик многослойный термосвариваемый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Multilayer heat sealable bag"
+  * ^designation[=].value = "Multilayer heat sealable pouch"
 * #pac-0001-00068 "Bir martalik paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик одноразовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Disposable bag"
+  * ^designation[=].value = "Disposable pouch"
 * #pac-0001-00069 "Uch qavatli paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик трехслойный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Three-layer bag"
+  * ^designation[=].value = "Three-layer pouch"
 * #pac-0001-00070 "Paket-sashe"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет-саше"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sachet package"
-* #pac-0001-00071 "Qalam qutisi"
+* #pac-0001-00071 "Penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пенал"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Pencil case"
+  * ^designation[=].value = "Tablet container"
 * #pac-0001-00072 "Probirka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пробирка"
@@ -368,33 +363,33 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Tuba"
+  * ^designation[=].value = "Tube"
 * #pac-0001-00074 "Laminatli tuba"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба ламинатная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Laminate tube"
-* #pac-0001-00075 "Quvur"
+* #pac-0001-00075 "Tyubik"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тюбик"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Tube"
-* #pac-0001-00076 "Quvur tomizgich"
+  * ^designation[=].value = "Squeeze tube"
+* #pac-0001-00076 "Tyubik-tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тюбик-капельница"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dropper tube"
-* #pac-0001-00077 "Vanali quvur tomizgich"
+  * ^designation[=].value = "Dropper squeeze tube"
+* #pac-0001-00077 "Klapanli tyubik-tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тюбик-капельница с клапаном"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dropper tube with valve"
+  * ^designation[=].value = "Dropper squeeze tube with valve"
 * #pac-0001-00078 "Qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Упаковка"
   * ^designation[+].language = #en
   * ^designation[=].value = "Package"
-* #pac-0001-00079 "Hujayrasiz konturli qadoq"
+* #pac-0001-00079 "Uyachasiz konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Упаковка безъячейковая контурная"
   * ^designation[+].language = #en
@@ -404,17 +399,17 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Упаковка контурная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Contour package"
-* #pac-0001-00081 "Hujayra konturli qadoq"
+* #pac-0001-00081 "Uyachali konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Упаковка ячейковая контурная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Contour cell package"
-* #pac-0001-00082 "Hujayra konturli teshilgan qadoq"
+* #pac-0001-00082 "Perforatsiyalangan uyachali konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Упаковка ячейковая контурная перфорированная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cellular contour perforated package"
-* #pac-0001-00083 "Hujayra konturi juftlangan qadoq"
+* #pac-0001-00083 "Juftlangan uyachali konturli qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Упаковка ячейковая контурная спаренная"
   * ^designation[+].language = #en
@@ -428,52 +423,52 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bottle"
+  * ^designation[=].value = "Vial"
 * #pac-0001-00086 "Flakon \"insulin\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон \"инсулиновый\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "Insulin bottle"
+  * ^designation[=].value = "Insulin vial"
 * #pac-0001-00087 "Flakon \"penisillin\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон \"пенициллиновый\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "Penicillin bottle"
+  * ^designation[=].value = "Penicillin vial"
 * #pac-0001-00088 "Vintli bo'yinli flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон c винтовой горловиной"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bottle with screw neck"
+  * ^designation[=].value = "Vial with screw neck"
 * #pac-0001-00089 "Qon o'rnini bosuvchilar uchun flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон для кровезаменителей"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bottle for blood substitutes"
+  * ^designation[=].value = "Vial for blood substitutes"
 * #pac-0001-00090 "Nasos dispanserli flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон с насосом-дозатором"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bottle with dispenser pump"
+  * ^designation[=].value = "Vial with dispenser pump"
 * #pac-0001-00091 "Purkagichli flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон с распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Spray bottle"
+  * ^designation[=].value = "Spray vial"
 * #pac-0001-00092 "Flakon tomizg'ich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон-капельница"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dropper bottle"
+  * ^designation[=].value = "Dropper vial"
 * #pac-0001-00093 "Flakon tomizgich \"droptainer\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон-капельница \"droptainer\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dropper bottle \"droptainer\""
+  * ^designation[=].value = "Dropper vial \"droptainer\""
 * #pac-0001-00094 "Dozator va purkagichli flakon tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон-капельница с дозатором и распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dropper bottle with dispenser and sprayer"
+  * ^designation[=].value = "Dropper vial with dispenser and sprayer"
 * #pac-0001-00095 "Shprits"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц"
@@ -484,7 +479,7 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Шприц без штоков"
   * ^designation[+].language = #en
   * ^designation[=].value = "Syringe without rods"
-* #pac-0001-00097 "Shprits ruchkadagi shprits"
+* #pac-0001-00097 "Shprits-qalamdagi shprits"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц в шприц-ручке"
   * ^designation[+].language = #en
@@ -504,7 +499,7 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Шприц для ручного введения"
   * ^designation[+].language = #en
   * ^designation[=].value = "Manual syringe"
-* #pac-0001-00101 "Bir martalik shprits"
+* #pac-0001-00101 "Bir dozali shprits"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц однодозовый"
   * ^designation[+].language = #en
@@ -534,92 +529,92 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Шприц одноразовый с иглой"
   * ^designation[+].language = #en
   * ^designation[=].value = "Disposable syringe with needle"
-* #pac-0001-00107 "Shprits qalam"
+* #pac-0001-00107 "Shprits-qalam"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц-ручка"
   * ^designation[+].language = #en
   * ^designation[=].value = "Syringe pen"
-* #pac-0001-00108 "Bir martalik shprits qalam \"solostar\""
+* #pac-0001-00108 "Bir martalik \"SoloStar\" shprits-qalami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц-ручка \"солостар\" одноразовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Syringe pen \"solostar\" disposable"
-* #pac-0001-00109 "Shpritsli qalam ikki kamerali"
+* #pac-0001-00109 "Ikki kamerali shprits-qalam"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц-ручка двухкамерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Two-chamber syringe pen"
-* #pac-0001-00110 "Shprits qalam \"solostar\""
+* #pac-0001-00110 "\"SoloStar\" shprits-qalami"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц-ручка солостар"
   * ^designation[+].language = #en
   * ^designation[=].value = "Syringe pen solostar"
-* #pac-0001-00111 "Shprits qadoq"
+* #pac-0001-00111 "Shprits-tyubik"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц-тюбик"
   * ^designation[+].language = #en
   * ^designation[=].value = "Syringe tube"
-* #pac-0001-00112 "Alyuminiy balon"
+* #pac-0001-00112 "Alyuminiy ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон алюминиевый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum balloon"
-* #pac-0001-00113 "Alyuminiy aerozolli balon"
+  * ^designation[=].value = "Aluminum canister"
+* #pac-0001-00113 "Alyuminiy aerozolli ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный алюминиевый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum aerosol balloon"
-* #pac-0001-00114 "Dozalash moslamasili alyuminiy aerozol balon"
+  * ^designation[=].value = "Aluminum aerosol canister"
+* #pac-0001-00114 "Dozalash moslamasili alyuminiy aerozol ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный алюминиевый с дозирующим устройством"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum aerosol balloon with dosing device"
-* #pac-0001-00115 "Dozalash moslamasi va doza raqami ko'rsatkichi bo'lgan alyuminiy aerozol qutisi"
+  * ^designation[=].value = "Aluminum aerosol canister with dosing device"
+* #pac-0001-00115 "Dozalovchi moslamali va dozalar soni ko'rsatkichli alyuminiy aerozol ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный алюминиевый с дозирующим устройством с индикатором количества доз"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum aerosol balloon with a dosing device and dose number indicator"
-* #pac-0001-00116 "Dozalash klaponli alyuminiy aerozol balon"
+  * ^designation[=].value = "Aluminum aerosol canister with a dosing device and dose number indicator"
+* #pac-0001-00116 "Dozalash klapanli alyuminiy aerozol ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный алюминиевый с клапаном дозирующего действия"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum aerosol balloon with metering valve"
-* #pac-0001-00117 "Nasos turidagi dozalash klapon alyuminiy aerozol balon"
+  * ^designation[=].value = "Aluminum aerosol canister with metering valve"
+* #pac-0001-00117 "Nasos turidagi dozalash klapan alyuminiy aerozol ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный алюминиевый с клапаном дозирующего действия насосного типа"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum aerosol balloon with pump-type metering valve"
-* #pac-0001-00118 "Uzluksiz klaponli alyuminiy aerozol balon"
+  * ^designation[=].value = "Aluminum aerosol canister with pump-type metering valve"
+* #pac-0001-00118 "Uzluksiz klapanli alyuminiy aerozol ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный алюминиевый с клапаном непрерывного действия"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum aerosol balloon with continuous valve"
-* #pac-0001-00119 "Purkagichli alyuminiy aerozol balon"
+  * ^designation[=].value = "Aluminum aerosol canister with continuous valve"
+* #pac-0001-00119 "Purkagichli alyuminiy aerozol ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный алюминиевый с насадкой-распылителя"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum aerosol balloon with spray nozzle"
-* #pac-0001-00120 "Alyuminiy bonka"
+  * ^designation[=].value = "Aluminum aerosol canister with spray nozzle"
+* #pac-0001-00120 "Alyuminiy banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка алюминиевая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum container"
+  * ^designation[=].value = "Aluminum can"
 * #pac-0001-00121 "Alyuminiy konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер алюминиевый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aluminum container"
-* #pac-0001-00122 "Alyuminiy qalam qutisi"
+* #pac-0001-00122 "Alyuminiy penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пенал алюминиевый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum pencil case"
-* #pac-0001-00123 "Alyuminiy quvur"
+  * ^designation[=].value = "Aluminum tablet container"
+* #pac-0001-00123 "Alyuminiy tuba"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба алюминиевая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aluminum tube"
-* #pac-0001-00124 "Laminatlangan alyuminiy quvur"
+* #pac-0001-00124 "Laminatlangan alyuminiy tuba"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба алюминиевая ламинированная"
   * ^designation[+].language = #en
@@ -628,33 +623,33 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон алюминиевый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum bottle"
-* #pac-0001-00126 "Alyuminiy folgali paket"
+  * ^designation[=].value = "Aluminum vial"
+* #pac-0001-00126 "Alyuminiy folga paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет из алюминиевой фольги"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aluminum foil bag"
-* #pac-0001-00127 "Suv o'tkazmaydigan alyuminiy folgali paket"
+* #pac-0001-00127 "Suv o'tkazmaydigan alyuminiy folga paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет из алюминиевой фольги водонепроницаемый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aluminum foil bag waterproof"
-* #pac-0001-00128 "Laminatlangan alyuminiy folgali paket"
+* #pac-0001-00128 "Laminatlangan alyuminiy folga paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет из алюминиевой фольги ламинированный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Laminated aluminum foil bag"
-* #pac-0001-00129 "Laminatlangan alyuminiy folgali ko'p qatlamli paket"
+* #pac-0001-00129 "Ko'p qatlamli alyuminiy folga paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет из алюминиевой фольги многослойный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Multilayer aluminum foil bag"
-* #pac-0001-00130 "Alyuminiy folgali paket"
+* #pac-0001-00130 "Alyuminiy folga paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик из алюминиевой фольги"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aluminum foil bag"
-* #pac-0001-00131 "Laminatlangan alyuminiy folgali paket"
+  * ^designation[=].value = "Aluminum foil pouch"
+* #pac-0001-00131 "Laminatlangan alyuminiy folga paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик из алюминиевой фольги ламинированный"
   * ^designation[+].language = #en
@@ -664,62 +659,62 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Бумага"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paper"
-* #pac-0001-00133 "Qog'oz sumka"
+* #pac-0001-00133 "Qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет бумажный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paper bag"
-* #pac-0001-00134 "Qog'oz sumka ikki qavatli"
+* #pac-0001-00134 "Ikki qatlamli qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет бумажный двухслойный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Double layer paper bag"
-* #pac-0001-00135 "Ko'p qatlamli qog'oz sumka"
+* #pac-0001-00135 "Ko'p qatlamli qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет бумажный многослойный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Multilayer paper bag"
-* #pac-0001-00136 "Qog'oz sumka"
+* #pac-0001-00136 "Qog'oz paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик бумажный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Paper bag"
-* #pac-0001-00137 "Qog'ozli qadoq"
+  * ^designation[=].value = "Paper pouch"
+* #pac-0001-00137 "Qog'oz qadoq"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Упаковка бумажная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paper package"
-* #pac-0001-00138 "Laminatlangan plyonka va qog'ozli konteyner \"plastelin\""
+* #pac-0001-00138 "Laminatlangan plyonka va qog'ozdan konteyner \"plastiplen\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер из пленки и бумаги ламинированной \"пластиплен\""
   * ^designation[+].language = #en
   * ^designation[=].value = "Container made of film and laminated paper \"plastiplen\""
-* #pac-0001-00139 "Laminatlangan plyonka va qog'ozli konteyner \"poliform\""
+* #pac-0001-00139 "Laminatlangan plyonka va qog'ozdan konteyner \"poliform\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер из пленки и бумаги ламинированной \"полиформ\""
   * ^designation[+].language = #en
   * ^designation[=].value = "Container made of film and laminated paper \"poliform\""
-* #pac-0001-00140 "Laminatlangan qog'ozli paket"
+* #pac-0001-00140 "Laminatlangan qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет бумажный ламинированный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Laminated paper bag"
-* #pac-0001-00141 "Laminatlangan juftlangan qog'ozli paket"
+* #pac-0001-00141 "Juftlangan laminatlangan qog'oz paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет бумажный ламинированный спаренный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Double laminated paper bag"
-* #pac-0001-00142 "Laminatlangan qog'ozli paketcha"
+  * ^designation[=].value = "Paired laminated paper bag"
+* #pac-0001-00142 "Laminatlangan qog'oz paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик бумажный ламинированный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Laminated paper bag"
+  * ^designation[=].value = "Laminated paper pouch"
 * #pac-0001-00143 "Mumlangan qog'oz"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бумага парафинированная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Waxed paper"
-* #pac-0001-00144 "Qalay bonka"
+* #pac-0001-00144 "Qalay banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка жестяная"
   * ^designation[+].language = #en
@@ -733,13 +728,13 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет из комбинированного материала"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Composite bag"
+  * ^designation[=].value = "Combined material bag"
 * #pac-0001-00147 "Ko'p qatlamli birlashtirilgan materialdan tayyorlangan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет из комбинированного материала многослойного"
   * ^designation[+].language = #en
   * ^designation[=].value = "Package made of combined multilayer material"
-* #pac-0001-00148 "Termopayvandlangan birlashtirilgan meterialdan tayyorlangan paket"
+* #pac-0001-00148 "Issiqlikda payvandlanadigan birlashtirilgan materialdan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет из комбинированного термосвариваемого материала"
   * ^designation[+].language = #en
@@ -748,17 +743,17 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик из комбинированного материала"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Composite bag"
-* #pac-0001-00150 "Birlashtirilgan biriktirilgan materialdan tayyorlangan paketcha"
+  * ^designation[=].value = "Composite pouch"
+* #pac-0001-00150 "Birlashtirilgan materialdan juftlangan paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик из комбинированного материала спаренный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Double bag made of combined material"
+  * ^designation[=].value = "Paired combined material pouch"
 * #pac-0001-00151 "Ko'p qatlamli birlashtirilgan materialdan tayyorlangan paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик многослойный из комбинированного материала"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Multi-layer bag made of combined material"
+  * ^designation[=].value = "Multi-layer pouch made of combined material"
 * #pac-0001-00152 "Birlashtirilgan materialdan tayyorlangan tuba"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба из комбинированного материала"
@@ -769,42 +764,42 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Упаковка комбинированная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Combined packaging"
-* #pac-0001-00154 "buflen materialidan tayyorlangan termopayvandlangan paket"
+* #pac-0001-00154 "\"Buflen\" materialidan issiqlikda payvandlanadigan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет термосвариваемый из материала \"буфлен\""
   * ^designation[+].language = #en
   * ^designation[=].value = "Heat-sealable bag made of buflen material"
-* #pac-0001-00155 "buflen materialidan birlashtirilgan paketcha"
+* #pac-0001-00155 "\"Buflen\" birlashtirilgan materialidan paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик из комбинированного материала \"буфлен\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bag made of combined material \"buflen\""
-* #pac-0001-00156 "multifol materialidan tayyorlangan ko'p qatlamli paketcha"
+  * ^designation[=].value = "Pouch made of combined material \"buflen\""
+* #pac-0001-00156 "\"Multifol\" materialidan ko'p qatlamli paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет многослойный из материала \"мультифол\""
   * ^designation[+].language = #en
   * ^designation[=].value = "Multilayer bag made of \"multifol\" material"
-* #pac-0001-00157 "multifol materialidan birlashtirilgan paketcha"
+* #pac-0001-00157 "\"Multifol\" birlashtirilgan materialidan paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик из комбинированного материала \"мультифол\""
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bag of combined material \"multifol\""
-* #pac-0001-00158 "Dozalash klaponli aerozolli metall balon"
+  * ^designation[=].value = "Pouch of combined material \"multifol\""
+* #pac-0001-00158 "Dozalash klapanli aerozolli metall ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный металлический с клапаном дозирующего действия"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Metal aerosol balloon with metering valve"
-* #pac-0001-00159 "Dozalash klapon va mundshtukli aerozolli metall balon"
+  * ^designation[=].value = "Metal aerosol canister with metering valve"
+* #pac-0001-00159 "Dozalash klapan va mundshtukli aerozolli metall ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный металлический с клапаном дозирующего действия и мундштуком"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Metal aerosol balloon with metering valve and mouthpiece"
-* #pac-0001-00160 "Metall balon"
+  * ^designation[=].value = "Metal aerosol canister with metering valve and mouthpiece"
+* #pac-0001-00160 "Metall ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон металлический"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Metal balloon"
-* #pac-0001-00161 "Metall bonka"
+  * ^designation[=].value = "Metal canister"
+* #pac-0001-00161 "Metall banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка металлическая"
   * ^designation[+].language = #en
@@ -829,17 +824,17 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Ампула пластиковая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Plastic ampoule"
-* #pac-0001-00166 "Dozalash klapanli plastik balon"
+* #pac-0001-00166 "Dozalash klapanli plastik ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон пластиковый с клапаном дозирующего действия"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic balloon with dosing valve"
-* #pac-0001-00167 "Purkagichli plastik balon"
+  * ^designation[=].value = "Plastic canister with dosing valve"
+* #pac-0001-00167 "Purkagichli plastik ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон пластиковый с распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic balloon with spray"
-* #pac-0001-00168 "Plastik bonka"
+  * ^designation[=].value = "Plastic canister with spray"
+* #pac-0001-00168 "Plastik banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка пластиковая"
   * ^designation[+].language = #en
@@ -849,11 +844,11 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Бутылка пластиковая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Plastic bottle"
-* #pac-0001-00170 "Plastik shisha"
+* #pac-0001-00170 "Plastik butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль пластиковая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic bottle"
+  * ^designation[=].value = "Plastic large bottle"
 * #pac-0001-00171 "Uch kamerali plastik konteyner \"biofin\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый \"биофин\" трехкамерный"
@@ -864,16 +859,16 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Контейнер пластиковый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Plastic container"
-* #pac-0001-00173 "Plastik konteyner \"terufleks\""
+* #pac-0001-00173 "Uch qismli plastik konteyner \"Teruflex\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый \"теруфлекс\" строенный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic container \"teruflex\" built"
-* #pac-0001-00174 "To'rtga bo'lingan plastik konteyner \"terufleks\""
+  * ^designation[=].value = "Triple plastic container \"Teruflex\""
+* #pac-0001-00174 "To'rt qismli plastik konteyner \"Teruflex\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый \"теруфлекс\" счетверенный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic container \"teruflex\" quadruple"
+  * ^designation[=].value = "Quadruple plastic container \"Teruflex\""
 * #pac-0001-00175 "Plastik konteyner \"friflex\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый \"фрифлекс\""
@@ -894,27 +889,27 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Контейнер пластиковый с дозирующим устройством"
   * ^designation[+].language = #en
   * ^designation[=].value = "Plastic container with dosing device"
-* #pac-0001-00179 "Ikki bo'limli plastik konteyner"
+* #pac-0001-00179 "Juftlangan plastik konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый сдвоенный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Double plastic container"
-* #pac-0001-00180 "Plastik konteyner"
+* #pac-0001-00180 "Uch qismli plastik konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый строенный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Triple plastic container"
-* #pac-0001-00181 "Plazmaferez uchun plastik konteyner"
+* #pac-0001-00181 "Plazmaferez uchun uch qismli plastik konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый строенный для плазмафереза"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic container for plasmapheresis"
-* #pac-0001-00182 "To'rtga bo'lingan plastik konteyner"
+  * ^designation[=].value = "Triple plastic container for plasmapheresis"
+* #pac-0001-00182 "To'rt qismli plastik konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый счетверенный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Quad plastic container"
-* #pac-0001-00183 "Plazmaferez uchun to'rtga bo'lingan plastik konteyner"
+* #pac-0001-00183 "Plazmaferez uchun to'rt qismli plastik konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый счетверенный для плазмафереза"
   * ^designation[+].language = #en
@@ -929,12 +924,12 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Пакет пластиковый \"biofine\""
   * ^designation[+].language = #en
   * ^designation[=].value = "Plastic bag \"biofine\""
-* #pac-0001-00186 "Plastik qalam qutisi"
+* #pac-0001-00186 "Plastik penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пенал пластиковый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic pencil case"
-* #pac-0001-00187 "Plastik quvur"
+  * ^designation[=].value = "Plastic tablet container"
+* #pac-0001-00187 "Plastik tuba"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба пластиковая"
   * ^designation[+].language = #en
@@ -943,27 +938,27 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон пластиковый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic bottle"
+  * ^designation[=].value = "Plastic vial"
 * #pac-0001-00189 "Dozatorli plastik flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон пластиковый с дозирующим устройством"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic bottle with dispensing device"
+  * ^designation[=].value = "Plastic vial with dispensing device"
 * #pac-0001-00190 "Purkagichli plastik flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон пластиковый с распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic bottle with spray"
+  * ^designation[=].value = "Plastic vial with spray"
 * #pac-0001-00191 "To'q plastik flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон пластиковый темный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark plastic bottle"
+  * ^designation[=].value = "Dark plastic vial"
 * #pac-0001-00192 "Plastik flakon tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон-капельница пластиковая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic dropper bottle"
+  * ^designation[=].value = "Plastic dropper vial"
 * #pac-0001-00193 "Plastik shprits"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц пластиковый"
@@ -974,11 +969,6 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Шприц одноразовый пластиковый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Disposable plastic syringe"
-* #pac-0001-00195 "Penoplast konteyner"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Контейнер пенопластиковый"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Foam plastic container"
 * #pac-0001-00196 "Polivinilxloridli plastik konteyner \"viafleks\""
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер пластиковый из поливинилхлорида \"виафлекс\""
@@ -1003,8 +993,8 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон из поливинилхлорида"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Pvc bottle"
-* #pac-0001-00201 "Polivinilxlorid plyonkali paket"
+  * ^designation[=].value = "Pvc vial"
+* #pac-0001-00201 "Polivinilxlorid plyonkadan konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер из пленки поливинилхлорида"
   * ^designation[+].language = #en
@@ -1014,12 +1004,12 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Ампула полимерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polymer ampoule"
-* #pac-0001-00203 "Polimer bonka"
+* #pac-0001-00203 "Polimer banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка полимерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polymer jar"
-* #pac-0001-00204 "Birinchi ochilish nazoratili polimer bonka"
+* #pac-0001-00204 "Birinchi ochilish nazoratili polimer banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка полимерная с контролем первого вскрытия"
   * ^designation[+].language = #en
@@ -1034,11 +1024,11 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Бутылка полимерная с капельницей"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polymer bottle with dropper"
-* #pac-0001-00207 "Polimer shishasi"
+* #pac-0001-00207 "Polimer butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль полимерная"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer bottle"
+  * ^designation[=].value = "Polymer large bottle"
 * #pac-0001-00208 "Polimer konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер полимерный"
@@ -1063,62 +1053,62 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик полимерный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer bag"
-* #pac-0001-00213 "Polimer qalam qutisi"
+  * ^designation[=].value = "Polymer pouch"
+* #pac-0001-00213 "Polimer penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пенал полимерный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer pencil case"
-* #pac-0001-00214 "Granula xisoblagichli polimer qalam qutisi"
+  * ^designation[=].value = "Polymer tablet container"
+* #pac-0001-00214 "Granula xisoblagichli polimer penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пенал полимерный со счетчиком гранул"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer pencil case with granule counter"
+  * ^designation[=].value = "Polymer tablet container with granule counter"
 * #pac-0001-00215 "Polimer probirka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пробирка полимерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polymer test tube"
-* #pac-0001-00216 "Polimer quvur"
+* #pac-0001-00216 "Polimer tuba"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба полимерная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polymer tube"
-* #pac-0001-00217 "Polimer quvurcha tomizgich"
+* #pac-0001-00217 "Polimer tyubik-tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тюбик-капельница полимерная"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer dropper tube"
+  * ^designation[=].value = "Polymer dropper squeeze tube"
 * #pac-0001-00218 "Polimer flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полимерный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer bottle"
+  * ^designation[=].value = "Polymer vial"
 * #pac-0001-00219 "Dozalash nozulli purkagichli polimer flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полимерный с дозирующей насадкой-распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer bottle with dispensing spray nozzle"
+  * ^designation[=].value = "Polymer vial with dispensing spray nozzle"
 * #pac-0001-00220 "Dozalash nasosli polimer flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полимерный с дозирующим насосом"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer bottle with dosing pump"
+  * ^designation[=].value = "Polymer vial with dosing pump"
 * #pac-0001-00221 "Purkagichli polimer flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полимерный с распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer bottle with sprayer"
+  * ^designation[=].value = "Polymer vial with sprayer"
 * #pac-0001-00222 "To'q polimer flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полимерный темный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark polymer bottle"
+  * ^designation[=].value = "Dark polymer vial"
 * #pac-0001-00223 "Polimer flakon tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон-капельница полимерная"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polymer dropper bottle"
+  * ^designation[=].value = "Polymer dropper vial"
 * #pac-0001-00224 "Polimer plyonkali konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер из пленки полимерной"
@@ -1144,56 +1134,56 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Ампула полипропиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polypropylene ampoule"
-* #pac-0001-00229 "Polipropilen bonka"
+* #pac-0001-00229 "Polipropilen banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка полипропиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polypropylene jar"
-* #pac-0001-00230 "Polipropilen shisha"
+* #pac-0001-00230 "Polipropilen butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль полипропиленовая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polypropylene bottle"
+  * ^designation[=].value = "Polypropylene large bottle"
 * #pac-0001-00231 "Polipropilen paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет полипропиленовый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polypropylene bag"
-* #pac-0001-00232 "Polipropilen qalam qutisi"
+* #pac-0001-00232 "Polipropilen penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пенал полипропиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polypropylene pencil case"
-* #pac-0001-00233 "Polipropilen quvur"
+  * ^designation[=].value = "Polypropylene tablet container"
+* #pac-0001-00233 "Polipropilen tuba"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба полипропиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polypropylene tube"
-* #pac-0001-00234 "Polipropilen quvurcha tomizgich"
+* #pac-0001-00234 "Polipropilen tyubik-tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тюбик-капельница полипропиленовая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polypropylene dropper tube"
+  * ^designation[=].value = "Polypropylene dropper squeeze tube"
 * #pac-0001-00235 "Polipropilen flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полипропиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polypropylene bottle"
+  * ^designation[=].value = "Polypropylene vial"
 * #pac-0001-00236 "Dozalash pompasi bilan polipropilen shisha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полипропиленовый с дозирующим насосом"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polypropylene bottle with dosing pump"
+  * ^designation[=].value = "Polypropylene vial with dosing pump"
 * #pac-0001-00237 "To'q polipropilen flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон темного полипропилена"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark polypropylene bottle"
+  * ^designation[=].value = "Dark polypropylene vial"
 * #pac-0001-00238 "Polipropilen flakon tomizgichli"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон-капельница полипропиленовая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polypropylene dropper bottle"
+  * ^designation[=].value = "Polypropylene dropper vial"
 * #pac-0001-00239 "Polipropilen shprits"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц полипропиленовый"
@@ -1209,7 +1199,7 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Шприц одноразовый полипропиленовый с защитным устройством"
   * ^designation[+].language = #en
   * ^designation[=].value = "Disposable polypropylene syringe with a protective device"
-* #pac-0001-00242 "Polistirolli bonka"
+* #pac-0001-00242 "Polistirolli banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка полистироловая"
   * ^designation[+].language = #en
@@ -1219,16 +1209,16 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Контейнер полистироловый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polystyrene container"
-* #pac-0001-00244 "Polistirol qalam qutisi"
+* #pac-0001-00244 "Polistirol penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пенал полистироловый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polystyrene pencil case"
+  * ^designation[=].value = "Polystyrene tablet container"
 * #pac-0001-00245 "Polistirolli flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полистироловый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polystyrene bottle"
+  * ^designation[=].value = "Polystyrene vial"
 * #pac-0001-00246 "Polietilen ampula"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ампула полиэтиленовая"
@@ -1239,17 +1229,17 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Ампула полиэтиленовая спаянная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Welded polyethylene ampoule"
-* #pac-0001-00248 "Polietilen balon"
+* #pac-0001-00248 "Polietilen ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene cylinder"
-* #pac-0001-00249 "Polietilen bonka"
+  * ^designation[=].value = "Polyethylene canister"
+* #pac-0001-00249 "Polietilen banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка полиэтиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polyethylene jar"
-* #pac-0001-00250 "Tomizgich qopqoqli polietilen bonka"
+* #pac-0001-00250 "Tomizgich qopqoqli polietilen banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка полиэтиленовая с крышкой-капельницей"
   * ^designation[+].language = #en
@@ -1264,16 +1254,16 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Бутылка полиэтиленовая с распылителем"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polyethylene bottle with spray"
-* #pac-0001-00253 "Polietilen shisha"
+* #pac-0001-00253 "Polietilen butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль полиэтиленовая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene bottle"
-* #pac-0001-00254 "Tomizgichli polietilen shisha"
+  * ^designation[=].value = "Polyethylene large bottle"
+* #pac-0001-00254 "Tomizgichli polietilen butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль полиэтиленовая с капельницей"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene bottle with dropper"
+  * ^designation[=].value = "Polyethylene large bottle with dropper"
 * #pac-0001-00255 "Polietilen konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер полиэтиленовый"
@@ -1283,8 +1273,8 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic bag"
-* #pac-0001-00257 "Ikki qavatli polietilen paket"
+  * ^designation[=].value = "Polyethylene bag"
+* #pac-0001-00257 "Ikki qatlamli polietilen paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет полиэтиленовый двухслойный"
   * ^designation[+].language = #en
@@ -1299,62 +1289,62 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Пакет полиэтиленовый термосвариваемый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Heat sealable polyethylene bag"
-* #pac-0001-00260 "Ikki qavatli polietilen paket"
+* #pac-0001-00260 "Ikki qatlamli polietilen paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик полиэтиленовый двухслойный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Double layer polyethylene bag"
-* #pac-0001-00261 "Polietilen qalam qutisi"
+  * ^designation[=].value = "Double layer polyethylene pouch"
+* #pac-0001-00261 "Polietilen penal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пенал полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene pencil case"
-* #pac-0001-00262 "Polietilen quvur"
+  * ^designation[=].value = "Polyethylene tablet container"
+* #pac-0001-00262 "Polietilen tuba"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Туба полиэтиленовая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polyethylene tube"
-* #pac-0001-00263 "Polietilen tomizgich quvur"
+* #pac-0001-00263 "Polietilen tyubik-tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тюбик-капельница полиэтиленовая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene dropper tube"
+  * ^designation[=].value = "Polyethylene dropper squeeze tube"
 * #pac-0001-00264 "Polietilen flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene bottle"
+  * ^designation[=].value = "Polyethylene vial"
 * #pac-0001-00265 "Dozatorli polietilen flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полиэтиленовый с дозирующим устройством"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene bottle with dispensing device"
+  * ^designation[=].value = "Polyethylene vial with dispensing device"
 * #pac-0001-00266 "Dozator va purkagichli polietilen flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полиэтиленовый с дозирующим устройством и распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene bottle with dosing device and sprayer"
+  * ^designation[=].value = "Polyethylene vial with dosing device and sprayer"
 * #pac-0001-00267 "Purkagichli polietilen flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полиэтиленовый с распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene bottle with spray"
+  * ^designation[=].value = "Polyethylene vial with spray"
 * #pac-0001-00268 "Purkagichli nur o'tkazmaydigan polietilen flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полиэтиленовый светонепроницаемый с распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Lightproof polyethylene bottle with sprayer"
+  * ^designation[=].value = "Lightproof polyethylene vial with sprayer"
 * #pac-0001-00269 "Polietilen flakon tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон-капельница полиэтиленовая"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene dropper bottle"
+  * ^designation[=].value = "Polyethylene dropper vial"
 * #pac-0001-00270 "Bir martalik polietilen shprits"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Шприц одноразовый полиэтиленовый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Disposable polyethylene syringe"
-* #pac-0001-00271 "Polietilentereftalat bonka"
+* #pac-0001-00271 "Polietilentereftalat banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка из полиэтилентерефталата"
   * ^designation[+].language = #en
@@ -1364,11 +1354,11 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Бутылка из полиэтилентерефталата"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polyethylene terephthalate bottle"
-* #pac-0001-00273 "Polietilentereftalat shisha"
+* #pac-0001-00273 "Polietilentereftalat butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль из полиэтилентерефталата"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene terephthalate bottle"
+  * ^designation[=].value = "Polyethylene terephthalate large bottle"
 * #pac-0001-00274 "Polietilentereftalat paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет полиэтилентерефталатный"
@@ -1378,33 +1368,28 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик полиэтиленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene bag"
+  * ^designation[=].value = "Polyethylene pouch"
 * #pac-0001-00276 "Polietilentereftalat flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон из полиэтилентерефталата"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene terephthalate bottle"
-* #pac-0001-00277 "Polietilentereftalat flakon"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Флакон полиэтилентерефталатный"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene terephthalate bottle"
+  * ^designation[=].value = "Polyethylene terephthalate vial"
 * #pac-0001-00278 "Purkagichli polietilentereftalat flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полиэтилентерефталатный с распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Polyethylene terephthalate bottle with sprayer"
+  * ^designation[=].value = "Polyethylene terephthalate vial with sprayer"
 * #pac-0001-00279 "Nurdan himoyalangan polietilentereftalat flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон полиэтилентерефталатный светозащищенный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Light-protected polyethylene terephthalate bottle"
+  * ^designation[=].value = "Light-protected polyethylene terephthalate vial"
 * #pac-0001-00280 "To'q polietilentereftalat flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон темного полиэтилентерефталата"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Bottle of dark polyethylene terephthalate"
-* #pac-0001-00281 "Ikki qatlamli polietilen paket"
+  * ^designation[=].value = "Vial of dark polyethylene terephthalate"
+* #pac-0001-00281 "Ikki qatlamli silikon paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет силиконовый двухслойный"
   * ^designation[+].language = #en
@@ -1414,36 +1399,36 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Контейнер стальной"
   * ^designation[+].language = #en
   * ^designation[=].value = "Steel container"
-* #pac-0001-00283 "Shishali aerozolli balon"
+* #pac-0001-00283 "Shisha aerozol ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный стеклянный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Glass aerosol can"
-* #pac-0001-00284 "Doimiy harakat klaponli shishali aerozol balon"
+  * ^designation[=].value = "Glass aerosol canister"
+* #pac-0001-00284 "Uzluksiz ishlovchi klapanli shisha aerozol ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон аэрозольный стеклянный с клапаном непрерывного действия"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Aerosol glass container with continuous valve"
-* #pac-0001-00285 "Dozalash nasosli shisha balon"
+  * ^designation[=].value = "Glass aerosol canister with continuous valve"
+* #pac-0001-00285 "Dozalovchi nasosli shisha ballon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Баллон стеклянный с дозирующим насосом"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Glass bottle with dosing pump"
-* #pac-0001-00286 "Shishali butilka"
+  * ^designation[=].value = "Glass canister with dosing pump"
+* #pac-0001-00286 "Shisha butilka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутылка стеклянная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glass bottle"
-* #pac-0001-00287 "Shisha shisha"
+* #pac-0001-00287 "Shisha butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль стеклянная"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Glass bottle"
-* #pac-0001-00288 "Shishali flakon"
+  * ^designation[=].value = "Glass large bottle"
+* #pac-0001-00288 "Shisha flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон стеклянный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Glass bottle"
+  * ^designation[=].value = "Glass vial"
 * #pac-0001-00289 "To'q shishali ampula"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ампула темного стекла"
@@ -1454,36 +1439,36 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[=].value = "Ампула темного стекла с оплеткой"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dark glass ampoule with braid"
-* #pac-0001-00291 "To'q shishali bonka"
+* #pac-0001-00291 "To'q shishali banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка темного стекла"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dark glass jar"
-* #pac-0001-00292 "Vintli bo'yinli to'q shishali bonka"
+* #pac-0001-00292 "Vintli bo'yinli to'q shishali banka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Банка темного стекла с винтовой горловиной"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dark glass jar with screw neck"
-* #pac-0001-00293 "To'q shishali butilka"
+* #pac-0001-00293 "To'q rangli shisha butilka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутылка темного стекла"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dark glass bottle"
-* #pac-0001-00294 "To'q shishali butilka tomizgich"
+* #pac-0001-00294 "To'q rangli shisha tomizgich-butilka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутылка-капельница темного стекла"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dark glass dropper bottle"
-* #pac-0001-00295 "To'q shishali shisha"
+* #pac-0001-00295 "To'q rangli shisha butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль темного стекла"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark glass bottle"
-* #pac-0001-00296 "Ishqalangan probkali to'q shishali shisha"
+  * ^designation[=].value = "Dark glass large bottle"
+* #pac-0001-00296 "Ishqalab moslangan tiqinli to'q rangli shisha butil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Бутыль темного стекла с притертой пробкой"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark glass bottle with ground stopper"
+  * ^designation[=].value = "Dark glass large bottle with ground stopper"
 * #pac-0001-00297 "To'q shishali konteyner"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контейнер темного стекла"
@@ -1498,42 +1483,42 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон темного стекла"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark glass bottle"
+  * ^designation[=].value = "Dark glass vial"
 * #pac-0001-00300 "Vint bo'yinli to'q shishali flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон темного стекла с винтовой горловиной"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark glass bottle with screw neck"
+  * ^designation[=].value = "Dark glass vial with screw neck"
 * #pac-0001-00301 "Dozator purkagichli to'q shishali flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон темного стекла с дозатором-распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark glass bottle with spray dispenser"
+  * ^designation[=].value = "Dark glass vial with spray dispenser"
 * #pac-0001-00302 "Dozatorli to'q shishali flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон темного стекла с дозирующим устройством"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark glass bottle with dispenser"
+  * ^designation[=].value = "Dark glass vial with dispenser"
 * #pac-0001-00303 "Nozul purkagichli to'q shishali flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон темного стекла с насадкой-распылителем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark glass bottle with spray nozzle"
+  * ^designation[=].value = "Dark glass vial with spray nozzle"
 * #pac-0001-00304 "To'q shishali flakon tomizgich"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон-капельница темного стекла"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Dark glass dropper bottle"
+  * ^designation[=].value = "Dark glass dropper vial"
 * #pac-0001-00305 "Steklomass flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон из стекломасс"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Glass bottle"
+  * ^designation[=].value = "Glass mass vial"
 * #pac-0001-00306 "Farfor flakon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флакон фарфоровый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Porcelain bottle"
+  * ^designation[=].value = "Porcelain vial"
 * #pac-0001-00307 "Selofan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет целлофановый"
@@ -1543,13 +1528,13 @@ Description: "Primary package types (units of primary package) in the DMED syste
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет цефленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Plastic bag"
+  * ^designation[=].value = "Seflen bag"
 * #pac-0001-00309 "Seflen paketcha"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакетик цефленовый"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Zeflen bag"
-* #pac-0001-00310 "tatrafan plyonkali paket"
+  * ^designation[=].value = "Zeflen pouch"
+* #pac-0001-00310 "\"Tatrafan\" plyonkadan paket"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пакет из пленки \"татрафан\""
   * ^designation[+].language = #en

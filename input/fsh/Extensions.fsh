@@ -62,12 +62,13 @@ Context: InventoryItem, SupplyRequest, Device
 Extension: SupplyDeliveryReturnReason
 Id: return-reason
 Title: "Supply Delivery Return Reason"
-Description: "Return reason as free text for supplied item line in return transactions."
+Description: "Reason a supplied item is returned, coded from the DMED return reasons. For the reason `other`, a short explanation, when DMED has one, goes in `text`."
 Context: SupplyDelivery.suppliedItem
 * ^status = #draft
 * ^experimental = true
-* value[x] only string
 * value[x] 1..1 MS
+* value[x] only CodeableConcept
+* valueCodeableConcept from DMEDSupplyDeliveryReturnReasonVS (required)
 
 Extension: AdmissionOrigin
 Id: admission-origin

@@ -125,7 +125,7 @@ Misollar: [example-dmed-supply-delivery-transfer](SupplyDelivery-example-dmed-su
 | Bajarilayotgan talabnoma qatori | - | [DMEDSupplyRequest](#requesting-stock)ga havola | `basedOn` |
 | Zaxira chiqayotgan ombordagi partiya | - | [DMEDInventoryItem](#recording-a-stock-lot)ga havola | `suppliedItem.itemReference` |
 | Ko'chirilgan miqdor | [UnitOfPackageVS](ValueSet-unit-of-package-vs.html) | `40` `unit-of-primary-package-cs#pac-0001-00002` (Ampula) | `suppliedItem.quantity` |
-| Qaytarish sababi | - | `Damaged ampoules found on receipt` ([qaytarish misoli](SupplyDelivery-example-dmed-supply-delivery-return.html)) | `suppliedItem.extension[returnReason]` |
+| Qaytarish sababi | [DMEDSupplyDeliveryReturnReasonVS](ValueSet-dmed-supplydelivery-return-reason-vs.html) | `dmed-supplydelivery-return-reason-cs#damaged` (Shikastlangan) ([qaytarish misoli](SupplyDelivery-example-dmed-supply-delivery-return.html)) | `suppliedItem.extension[returnReason]` |
 | Qabul qilish vaqti | - | `2026-10-28T14:30:00Z` | `occurrenceDateTime` |
 | Zaxira chiqayotgan ombor | - | [Location](#supporting-resources)ga havola | `extension[deliverFrom]` |
 | Qabul qiluvchi ombor | - | [Location](#supporting-resources)ga havola | `destination` |
