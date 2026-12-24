@@ -76,7 +76,8 @@ jobs:
           # scripts/_genonce.sh uses the same broken `curl -sSf tx.fhir.org` check and falls
           # back to `-tx n/a`, which disables terminology validation and floods QA
           # with spurious errors/warnings.
-          bash scripts/ci-publisher.sh -ig . -tx https://tx.fhir.org
+          set -o pipefail
+          bash scripts/ci-publisher.sh -ig . -tx https://tx.fhir.org 2>&1 | tee /tmp/pub.log
           echo "✅ IG built successfully"
 
       - name: Check QA report
@@ -136,6 +137,11 @@ jobs:
           fi
 
           echo "✅ QA check passed: $ERRORS errors (≤$MAX_ALLOWED_ERRORS) and $WARNINGS warnings (≤$MAX_ALLOWED_WARNINGS)"
+
+      - name: Show the end of the publisher log on failure
+        if: failure()
+        run: |
+          echo "::notice title=Publisher log::$(grep -nE '\([0-9:.]+ / [0-9:.]+, |Jekyll|jekyll|imeout|ailed|xception|rror' /tmp/pub.log | tail -25 | cut -c1-220 | tr '\n\r' ';;')"
 
       - name: Report QA totals and DMED warehouse findings
         if: always() && hashFiles('output/qa.json') != ''
